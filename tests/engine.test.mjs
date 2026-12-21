@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {indexData,validateData,pilotConstructs,rankSchemes,buildDesign,gradeFor,scoreProfile,designChecks,DEFERRED} from '../src/engine.mjs';
+import {indexData,validateData,pilotConstructs,rankSchemes,buildDesign,gradeFor,scoreProfile,designChecks,DEFERRED,changeMechanism,resizeCount,rubricErrors,gradeThreshold} from '../src/engine.mjs';
 const read=path=>JSON.parse(readFileSync(new URL('../data/'+path,import.meta.url),'utf8'));
-const kb=indexData({topics:read('topics.json'),constructs:read('reference/constructs.json').items,tools:read('reference/assessment_tools.json').items,matrix:read('reference/matching_matrix.json').items,curriculum:read('reference/curriculum.json').items,prototypes:read('reference/prototypes.json').items,profiles:read('scoring_profiles.json'),modules:read('modules.json'),relationships:read('relationships.json'),contexts:read('topic_contexts.json'),templates:read('tool_templates.json'),adapters:read('tool_adapters.json'),blueprints:read('question_blueprints.json'),deferred:read('deferred_constructs.json')});
+const kb=indexData({topics:read('topics.json'),constructs:read('reference/constructs.json').items,tools:read('reference/assessment_tools.json').items,matrix:read('reference/matching_matrix.json').items,curriculum:read('reference/curriculum.json').items,prototypes:read('reference/prototypes.json').items,profiles:read('scoring_profiles.json'),modules:read('modules.json'),relationships:read('relationships.json'),contexts:read('topic_contexts.json'),templates:read('tool_templates.json'),adapters:read('tool_adapters.json'),blueprints:read('question_blueprints.json'),deferred:read('deferred_constructs.json'),evidence:read('topic_evidence.json')});
 test('data contract: unique identities, matrix, modules, scoring',()=>assert.deepEqual(validateData(kb),[]));
 test('closed set and deferred constructs',()=>{assert.equal(rankSchemes(kb,'xyz',['C04']).length,0);for(const c of DEFERRED)assert.equal(rankSchemes(kb,'Fb',[c]).length,0);});
 test('each tool improves at least one dimension in pair; no × in covered schemes',()=>{for(const t of kb.topics){for(const c of t.recommended){const results=rankSchemes(kb,t.id,[c.id]);assert.ok(results.every(r=>r.tools.length===1&&r.vector.every(v=>v.fit!=='×')));}}});
@@ -24,4 +24,56 @@ test('source coverage and authored module policy',()=>{
  assert.ok(kb.modules.filter(m=>m.status==='generated_candidate_requires_review').every(m=>['◎','○'].includes(kb.fit[m.toolId+':'+m.constructId].fit)));
  assert.equal(new Set(kb.modules.map(m=>m.constructId)).size,14);
  console.log('candidate module combinations:',kb.modules.length,'topic/construct pairs:',new Set(kb.modules.map(m=>m.topicId+':'+m.constructId)).size);
+});
+
+test('all generated profiles have topical criteria, grade descriptions and candidate example answers',()=>{
+ for(const m of kb.modules){
+  const d=buildDesign(kb,{topicId:m.topicId,constructIds:[m.constructId],schemeId:m.toolId});
+  const p=d.modules[0].profile;
+  assert.ok(p.contextTarget,m.id);
+  assert.equal(p.anchors.length,5,m.id);
+  assert.equal(p.anchorStatus,'contextual_candidate',m.id);
+  assert.ok(p.levels.every(x=>x.description.length>15),m.id);
+  if(p.mechanism==='hierarchical')assert.ok(p.criteria.every(x=>x.one&&x.zero&&x.example),m.id);
+  assert.ok(p.anchors.every(x=>x.text&&!x.text.includes('數值測試')),m.id);
+ }
+});
+test('count mode independent evidence, grade bands, missing, resized thresholds',()=>{
+ const scheme=rankSchemes(kb,'Ba',['C03']).find(s=>s.ready),d=buildDesign(kb,{topicId:'Ba',constructIds:['C03'],schemeId:scheme.id}),m=d.modules[0];
+ const p=changeMechanism(m,'count');
+ assert.equal(scoreProfile(p,['0','1','0','1']).grade,'C');
+ assert.equal(scoreProfile(p,['1','?','0','1']).status,'pending');
+ assert.equal(scoreProfile(p,['0','0','0','0']).grade,'E');
+ const q=resizeCount(p,1);assert.equal(q.criteria.length,5);
+ assert.ok(rubricErrors(q,m.blocks).length>0);
+ q.criteria.at(-1).one='能辨識一項相關資訊';q.criteria.at(-1).zero='有效作答未呈現這項資訊';
+ assert.deepEqual(rubricErrors(q,m.blocks),[]);
+ assert.equal(scoreProfile(q,['1','1','1','1','1']).grade,'A');
+ q.levels[1].score=q.levels[0].score;
+ assert.ok(rubricErrors(q,m.blocks).some(e=>e.includes('遞減')));
+});
+test('four core + advanced: A only if all core and bonus; B distinct from A; 0–1 E',()=>{
+ const scheme=rankSchemes(kb,'Ba',['C03']).find(s=>s.ready),d=buildDesign(kb,{topicId:'Ba',constructIds:['C03'],schemeId:scheme.id}),p=changeMechanism(d.modules[0],'count_advanced');
+ assert.equal(scoreProfile(p,[1,1,1,1,1]).grade,'A');
+ assert.equal(scoreProfile(p,[1,1,1,1,0]).grade,'B');
+ assert.equal(scoreProfile(p,[1,1,0,1,1]).grade,'C');
+ assert.equal(scoreProfile(p,[1,0,1,0,1]).grade,'D');
+ assert.equal(scoreProfile(p,[1,0,0,0,1]).grade,'E');
+ assert.equal(scoreProfile(p,[1,1,1,1,'?']).status,'pending');
+ assert.match(gradeThreshold(p,p.levels[0]),/4 項基本證據皆達＋進階/);
+});
+test('edited design is isolated from source and count questions/thresholds synchronized',()=>{
+ const selection={topicId:'Ba',constructIds:['C03'],schemeId:'T03'};
+ const m=buildDesign(kb,selection).modules[0],p=changeMechanism(m,'count_advanced');
+ p.levels[0].description='教師自訂交通安全質性描述';
+ p.anchors[0].text='教師自訂的作答示範';
+ p.criteria[0].label='教師自訂交通證據';
+ const blocks=m.blocks.map(b=>({id:b.id,title:b.title,prompt:b.prompt}));
+ blocks[0].prompt='教師自訂交通題幹';
+ const edited=buildDesign(kb,{...selection,edits:{[m.editKey]:{profile:p,blocks}}}).modules[0];
+ assert.match(edited.blocks[0].prompt,/自訂交通題幹/);assert.match(edited.blocks.at(-1).prompt,/自訂交通證據/);
+ assert.match(edited.profile.levels[0].description,/自訂交通安全/);
+ assert.match(edited.profile.anchors[0].text,/自訂的作答/);
+ assert.notEqual(buildDesign(kb,selection).modules[0].blocks[0].prompt,edited.blocks[0].prompt);
+ assert.equal(kb.profile.C03.mechanism,'hierarchical');
 });

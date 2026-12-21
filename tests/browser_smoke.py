@@ -17,6 +17,7 @@ with sync_playwright() as p:
  page.locator('[data-action=scheme][data-value="T03+T10"]').click()
  page.locator('[data-action=next]').click()
  assert page.locator('select[data-scenario]').count()==2
+ page.locator('[data-edit-module="Fb-C04-T03"][data-edit-path="blocks.0.prompt"]').fill('教師自訂：疾病對生活會有什麼影響？')
  page.locator('select[data-scenario="Fb-C12-T10"]').select_option('transit')
  page.locator('[data-action=next]').click()
  page.locator('#sim-Fb-C04-T03-0').select_option('1')
@@ -28,10 +29,11 @@ with sync_playwright() as p:
  assert 'A 級 · 5 分' in page.locator('#result-Fb-C12-T10').inner_text()
  page.locator('[data-action=next]').click()
  assert '大眾運輸' in page.locator('#paper-preview').inner_text()
+ assert '教師自訂：疾病對生活會有什麼影響？' in page.locator('#paper-preview').inner_text()
  page.locator('[data-action=tab][data-value=teacher]').click()
  assert page.locator('#paper-preview .rubric-table').count()==2
  page.locator('[data-action=tab][data-value=quality]').click()
- assert page.locator('#paper-preview').inner_text().count('結構通過')==7
+ assert page.locator('#paper-preview').inner_text().count('結構通過')==8
  page.locator('[data-action=confirm]').click()
  assert '教師已確認本次設計內容' in page.locator('.notice').inner_text()
  with page.expect_download() as dl:
