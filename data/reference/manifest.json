@@ -1,0 +1,32 @@
+[
+  {
+    "source_kb": "KB01.txt",
+    "path": "references/constructs.json",
+    "git_blob_sha": "5446ab658ff5f9c1c841b9098f7d156e1745e753",
+    "sha256": "27c75e0c3754d0e3d7044a9ab0ef40567e73adddc340b576d68dc2c1d07a7bdc"
+  },
+  {
+    "source_kb": "KB01.txt",
+    "path": "references/curriculum.json",
+    "git_blob_sha": "8236979b9da08966262f754e2d3e1bf6db39c4fb",
+    "sha256": "2bf01228ac46c283d444a9c2f23829e802032838b2f9fa2c88bf353d81e02431"
+  },
+  {
+    "source_kb": "KB02.txt",
+    "path": "references/matching_matrix.json",
+    "git_blob_sha": "d8cb0b942fdbbd448ab6f3bb4262223f52977b1e",
+    "sha256": "ecdbee966b6ff0d1fef808c8c3863b12f36d45dc0f8db03457ec50a034d917c8"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "references/assessment_tools.json",
+    "git_blob_sha": "23392fcd063a24ddd08a8b7fef4e2bbec2473ba3",
+    "sha256": "89073bfd54988a1e300c6db5ccb2a1b70d3e2ecd8f90e2aec6d9453ae1dc8fec"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "references/prototypes.json",
+    "git_blob_sha": "1bd075db2c1960cd9d0fef0d143e8d58a304432c",
+    "sha256": "c04d8d4ce58e336902a67308962a5acc6d72b5e397b348d5a8b2acfd75335836"
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "Aa",
+    "number": 1,
+    "curriculum": "生長、發育、老化與死亡",
+    "name": "健康老化",
+    "recommended": [
+      {
+        "id": "C09",
+        "description": "認同老年人的尊嚴與自主"
+      },
+      {
+        "id": "C17",
+        "description": "理解長者生活感受與需求"
+      },
+      {
+        "id": "C06",
+        "description": "體會維持健康生活的益處"
+      },
+      {
+        "id": "C08",
+        "description": "評價尊重長者自主的行動"
+      },
+      {
+        "id": "C12",
+        "description": "願意採取指定的友善關懷行動"
+      }
+    ],
+    "extended": [
+      "C04",
+      "C07",
+      "C10",
+      "C14",
+      "C16"
+    ],
+    "reminder": "不以年齡推論失能，不要求揭露家人疾病。以長者生活情境或個人生命態度為依據。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Ba",
+    "number": 2,
+    "curriculum": "安全教育與急救",
+    "name": "行人交通安全",
+    "recommended": [
+      {
+        "id": "C03",
+        "description": "察覺自身步行交通風險"
+      },
+      {
+        "id": "C04",
+        "description": "體察事故對生活的影響"
+      },
+      {
+        "id": "C07",
+        "description": "辨識安全通行的困難或支持條件"
+      },
+      {
+        "id": "C12",
+        "description": "願意採取指定安全通行行動"
+      },
+      {
+        "id": "C15",
+        "description": "對指定安全行動的把握"
+      }
+    ],
+    "extended": [
+      "C06",
+      "C08",
+      "C10",
+      "C16",
+      "C17"
+    ],
+    "reminder": "不要求冒險演練，不以交通法規背誦或事故經驗評定情意。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Bb",
+    "number": 3,
+    "curriculum": "藥物教育",
+    "name": "用藥安全",
+    "recommended": [
+      {
+        "id": "C03",
+        "description": "察覺自己遇到不安全用藥情境的可能性"
+      },
+      {
+        "id": "C06",
+        "description": "體會向適當專業人員確認用藥資訊的益處"
+      },
+      {
+        "id": "C07",
+        "description": "辨識採取指定安全行動的條件"
+      },
+      {
+        "id": "C12",
+        "description": "願意採取指定安全行動"
+      },
+      {
+        "id": "C15",
+        "description": "對詢問或求助的把握"
+      }
+    ],
+    "extended": [
+      "C04",
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C16"
+    ],
+    "reminder": "不提供未確認藥品資訊或個人醫療建議；不轉回成癮物質引誘的原示例。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Ca",
+    "number": 4,
+    "curriculum": "健康環境",
+    "name": "空氣污染與健康",
+    "recommended": [
+      {
+        "id": "C03",
+        "description": "察覺自身暴露相關健康風險"
+      },
+      {
+        "id": "C04",
+        "description": "體察空氣污染對生活的影響"
+      },
+      {
+        "id": "C06",
+        "description": "體會適切防護行動的益處"
+      },
+      {
+        "id": "C07",
+        "description": "辨識防護行動的條件"
+      },
+      {
+        "id": "C12",
+        "description": "願意採取指定防護行動"
+      }
+    ],
+    "extended": [
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C15",
+      "C17"
+    ],
+    "reminder": "不自行提供空氣品質數值、醫學因果或即時監測資訊；需要時請教師提供經確認材料。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Da",
+    "number": 5,
+    "curriculum": "個人衛生與保健",
+    "name": "健康姿勢",
+    "recommended": [
+      {
+        "id": "C16",
+        "description": "察覺自身姿勢、身體感受及生活習慣"
+      },
+      {
+        "id": "C06",
+        "description": "體會適切姿勢調整的個人益處"
+      },
+      {
+        "id": "C07",
+        "description": "辨識調整姿勢的困難與支持條件"
+      },
+      {
+        "id": "C12",
+        "description": "願意採取指定調整行動"
+      },
+      {
+        "id": "C15",
+        "description": "對執行指定調整行動的把握"
+      }
+    ],
+    "extended": [
+      "C03",
+      "C04",
+      "C08",
+      "C14"
+    ],
+    "reminder": "不以外貌、身體差異、疼痛有無或醫療診斷判等。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Db",
+    "number": 6,
+    "curriculum": "性教育",
+    "name": "青春期身心變化的調適",
+    "recommended": [
+      {
+        "id": "C16",
+        "description": "察覺自身身心感受與生活需求"
+      },
+      {
+        "id": "C09",
+        "description": "認同尊重成長差異的價值"
+      },
+      {
+        "id": "C17",
+        "description": "理解他人成長過程的感受與需求"
+      },
+      {
+        "id": "C07",
+        "description": "辨識調適或求助的條件"
+      },
+      {
+        "id": "C15",
+        "description": "對指定安全調適或求助行動的把握"
+      }
+    ],
+    "extended": [
+      "C04",
+      "C06",
+      "C08",
+      "C10",
+      "C12",
+      "C14"
+    ],
+    "reminder": "不要求揭露私人身體、性經驗或發育狀況；不以發育速度或性別判等。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Ea",
+    "number": 7,
+    "curriculum": "人與食物",
+    "name": "食品安全",
+    "recommended": [
+      {
+        "id": "C03",
+        "description": "察覺自己遇到食品安全問題的可能性"
+      },
+      {
+        "id": "C06",
+        "description": "體會指定安全選購或保存行動的利益"
+      },
+      {
+        "id": "C07",
+        "description": "辨識安全行動的困難及支持條件"
+      },
+      {
+        "id": "C08",
+        "description": "評價具體食品安全行動"
+      },
+      {
+        "id": "C10",
+        "description": "比較安全、價格及便利等價值"
+      }
+    ],
+    "extended": [
+      "C04",
+      "C05",
+      "C09",
+      "C12",
+      "C15",
+      "C16"
+    ],
+    "reminder": "聚焦食品安全而非原味覺飲食習慣示例，不自行提供未核實的食安數值或法規。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Eb",
+    "number": 8,
+    "curriculum": "健康消費",
+    "name": "健康產品廣告辨識",
+    "recommended": [
+      {
+        "id": "C03",
+        "description": "察覺自己受不實或誤導健康廣告影響的可能性"
+      },
+      {
+        "id": "C06",
+        "description": "體會查證健康產品資訊的益處"
+      },
+      {
+        "id": "C08",
+        "description": "評價查證後再選購的行動"
+      },
+      {
+        "id": "C10",
+        "description": "比較健康、價格、同儕流行等價值"
+      },
+      {
+        "id": "C15",
+        "description": "對指定查證行動的把握"
+      }
+    ],
+    "extended": [
+      "C04",
+      "C07",
+      "C09",
+      "C12",
+      "C14",
+      "C16"
+    ],
+    "reminder": "評量情意而非廣告辨識答對率；不自行認定特定產品違法、療效或安全性。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Fa",
+    "number": 9,
+    "curriculum": "健康心理",
+    "name": "自我認同與自我接納",
+    "recommended": [
+      {
+        "id": "C16",
+        "description": "察覺自身感受、需求與自我看法"
+      },
+      {
+        "id": "C09",
+        "description": "認同尊重個人差異及自我價值"
+      },
+      {
+        "id": "C10",
+        "description": "比較外界期待與個人價值"
+      },
+      {
+        "id": "C08",
+        "description": "評價善待自己的具體行動"
+      },
+      {
+        "id": "C14",
+        "description": "基於個人認同採取指定自我關懷行動"
+      }
+    ],
+    "extended": [
+      "C06",
+      "C07",
+      "C12",
+      "C15",
+      "C17"
+    ],
+    "reminder": "不以自尊高低、人格、情緒正負或診斷判等；不要求揭露創傷；聚焦自我接納而非原壓力反應示例。",
+    "source": "KB08 V1.5"
+  },
+  {
+    "id": "Fb",
+    "number": 10,
+    "curriculum": "健康促進與疾病預防",
+    "name": "傳染病預防",
+    "recommended": [
+      {
+        "id": "C03",
+        "description": "察覺本人遭遇傳染病相關健康風險的可能性"
+      },
+      {
+        "id": "C04",
+        "description": "體察疾病對生活的影響"
+      },
+      {
+        "id": "C06",
+        "description": "體會指定預防行動的益處"
+      },
+      {
+        "id": "C07",
+        "description": "辨識採取預防行動的條件"
+      },
+      {
+        "id": "C12",
+        "description": "願意採取指定預防行動"
+      }
+    ],
+    "extended": [
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C15",
+      "C17"
+    ],
+    "reminder": "不自行提供疾病傳播數據、疫苗政策或醫療建議；不要求病史，避免污名化。",
+    "source": "KB08 V1.5"
+  }
+]

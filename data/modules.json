@@ -1,0 +1,300 @@
+[
+  {
+    "id": "Fb-C04-T03",
+    "topicId": "Fb",
+    "constructId": "C04",
+    "toolId": "T03",
+    "objective": "體會假想健康事件對本人生活的影響與主觀嚴重程度。",
+    "mode": "聚焦模式",
+    "core": [
+      "S3 假想後果",
+      "S4 分面向影響與嚴重程度"
+    ],
+    "omit": [
+      "S1 健康現況（與本構念評分獨立）",
+      "S2 未來個人風險（與本構念評分獨立）"
+    ],
+    "added": [
+      "條件差異分析，以提供最高等級必要證據"
+    ],
+    "profileId": "C04",
+    "sources": [
+      "KB02 T03×C04 ◎",
+      "KB06 T03 聚焦規則",
+      "KB07 C04",
+      "KB09 雙層表"
+    ],
+    "scenarios": [
+      {
+        "id": "rest",
+        "label": "假想居家休息",
+        "vars": {
+          "situation": "假設你因感染一種常見呼吸道傳染病而需要在家休息，暫時不能照常參與學校活動。"
+        }
+      },
+      {
+        "id": "pause",
+        "label": "假想暫停團體活動",
+        "vars": {
+          "situation": "假設你因感染一種常見呼吸道傳染病，暫時無法參加原本期待的團體活動。"
+        }
+      }
+    ],
+    "blocks": [
+      {
+        "id": "impact",
+        "type": "impactTable",
+        "role": "score",
+        "title": "想像未來的生活影響",
+        "prompt": "{{situation}} 對你生活的各個面向可能有什麼影響？請寫下原因，再勾選對你而言的嚴重程度。",
+        "rows": [
+          "心情／情緒",
+          "人際互動",
+          "生活／學習"
+        ],
+        "options": [
+          "非常嚴重",
+          "嚴重",
+          "普通",
+          "不嚴重",
+          "非常不嚴重"
+        ]
+      },
+      {
+        "id": "change",
+        "type": "text",
+        "role": "score",
+        "title": "生活條件的差異",
+        "prompt": "如果生活條件、支持資源或後果有所改變，對你的影響與主觀嚴重程度會怎樣不同？請說明理由。若認為不會改變，也可以解釋原因。",
+        "lines": 3
+      }
+    ]
+  },
+  {
+    "id": "Fb-C12-T10",
+    "topicId": "Fb",
+    "constructId": "C12",
+    "toolId": "T10",
+    "objective": "了解學生在指定未來時間與情境，採取指定預防行動的自陳意願。",
+    "mode": "完整模式",
+    "core": [
+      "S1 原創事件",
+      "S2 第一想法",
+      "S3 四格行動",
+      "S4 理由"
+    ],
+    "omit": [],
+    "added": [
+      "獨立五級意願量尺（原有故事與選擇作為背景，不代替意願）"
+    ],
+    "profileId": "C12",
+    "sources": [
+      "KB02 T10×C12 ◎",
+      "KB06 T10 完整樣板",
+      "KB07 C12",
+      "KB09"
+    ],
+    "scenarios": [
+      {
+        "id": "class",
+        "label": "教室情境",
+        "vars": {
+          "situation": "想像未來一週，在教室中你遇到有人咳嗽的情境。",
+          "time": "未來一週",
+          "context": "在教室中遇到有人咳嗽時",
+          "action": "戴口罩"
+        }
+      },
+      {
+        "id": "transit",
+        "label": "搭車情境",
+        "vars": {
+          "situation": "想像未來一週，你搭乘大眾運輸時遇到有人咳嗽。",
+          "time": "未來一週",
+          "context": "搭乘大眾運輸時遇到有人咳嗽",
+          "action": "戴口罩"
+        }
+      }
+    ],
+    "blocks": [
+      {
+        "id": "thought",
+        "type": "text",
+        "role": "background",
+        "title": "我的第一個想法",
+        "prompt": "{{situation}} 你的第一個感受或想法是什麼？",
+        "lines": 2
+      },
+      {
+        "id": "sequence",
+        "type": "sequence",
+        "role": "background",
+        "title": "我可能採取的行動",
+        "prompt": "用文字或簡圖呈現自己的想法或行動順序，可以寫尚未決定或不採取行動。",
+        "count": 4
+      },
+      {
+        "id": "why",
+        "type": "text",
+        "role": "background",
+        "title": "我的理由",
+        "prompt": "你為什麼會有這樣的想法或選擇？",
+        "lines": 2
+      },
+      {
+        "id": "intent",
+        "type": "choice",
+        "role": "score",
+        "title": "未來的行動意願",
+        "prompt": "在{{time}}，{{context}}，你有多願意{{action}}？請勾選一項真實想法。",
+        "options": [
+          "非常願意",
+          "願意",
+          "意願中等",
+          "不太願意",
+          "完全不願意",
+          "目前還無法判斷"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Ea-C07-T04",
+    "topicId": "Ea",
+    "constructId": "C07",
+    "toolId": "T04",
+    "objective": "辨識自己執行指定食品安全行動的困難或支持條件及其具體影響。",
+    "mode": "完整模式＋新增補充提問",
+    "core": [
+      "S1 日常情境",
+      "S2 五級認同",
+      "S3 個人理由"
+    ],
+    "omit": [],
+    "added": [
+      "三項必要障礙證據，獨立於認同背景欄評分"
+    ],
+    "profileId": "C07",
+    "sources": [
+      "KB02 T04×C07 ○（須新增補充提問）",
+      "KB06 T04 三欄樣板",
+      "KB07 C07",
+      "KB09"
+    ],
+    "scenarios": [
+      {
+        "id": "shop",
+        "label": "便利商店選購",
+        "vars": {
+          "situation": "想像你去便利商店購買一份包裝食品。",
+          "action": "購買前查看包裝上的有效日期"
+        }
+      },
+      {
+        "id": "market",
+        "label": "超市選購",
+        "vars": {
+          "situation": "想像你在超市選購一份包裝食品。",
+          "action": "購買前查看包裝上的有效日期"
+        }
+      }
+    ],
+    "blocks": [
+      {
+        "id": "review",
+        "type": "recognitionTable",
+        "role": "background",
+        "title": "我對這個行動的看法",
+        "prompt": "{{situation}} 你對「{{action}}」的認同程度如何？",
+        "options": [
+          "完全不認同",
+          "較不認同",
+          "中等",
+          "認同",
+          "非常認同"
+        ]
+      },
+      {
+        "id": "factor",
+        "type": "text",
+        "role": "score",
+        "title": "我的困難或支持條件",
+        "prompt": "對你而言，哪些生活條件可能讓你難以或比較容易在{{action}}？若覺得沒有困難，請說明支持你的條件。",
+        "lines": 2
+      },
+      {
+        "id": "effect",
+        "type": "text",
+        "role": "score",
+        "title": "條件如何影響我",
+        "prompt": "上述條件可能怎樣影響你的具體想法、反應或選擇？請說明。",
+        "lines": 3
+      },
+      {
+        "id": "difference",
+        "type": "text",
+        "role": "score",
+        "title": "條件改變後",
+        "prompt": "若其中某個條件改變，你執行這項行動的難易會如何改變？為什麼？若認為不會改變，也請說明理由。",
+        "lines": 3
+      }
+    ]
+  },
+  {
+    "id": "Ea-C15-T08",
+    "topicId": "Ea",
+    "constructId": "C15",
+    "toolId": "T08",
+    "objective": "了解自己在一項具體挑戰情境中完成指定食品安全行動的自陳把握。",
+    "mode": "完整模式",
+    "core": [
+      "S1 挑戰情境",
+      "S2 單一行動中性問句",
+      "S3 五級把握量尺"
+    ],
+    "omit": [],
+    "added": [],
+    "profileId": "C15",
+    "sources": [
+      "KB02 T08×C15 ◎",
+      "KB06 T08 樣板",
+      "KB07 C15 中性問句與中等把握（優先於舊措辭）",
+      "KB09"
+    ],
+    "scenarios": [
+      {
+        "id": "rush",
+        "label": "趕時間購物",
+        "vars": {
+          "challenge": "你購買包裝食品時趕著離開",
+          "action": "在購買前查看包裝上的有效日期"
+        }
+      },
+      {
+        "id": "friend",
+        "label": "朋友催促",
+        "vars": {
+          "challenge": "朋友在你選購包裝食品時催促你趕快結帳",
+          "action": "在購買前查看包裝上的有效日期"
+        }
+      }
+    ],
+    "blocks": [
+      {
+        "id": "confidence",
+        "type": "choice",
+        "role": "score",
+        "title": "我的行動把握",
+        "prompt": "假設{{challenge}}，你有多大把握{{action}}？請勾選一項。",
+        "options": [
+          "非常有把握",
+          "有把握",
+          "中等把握",
+          "較沒把握",
+          "完全沒把握",
+          "目前還無法判斷"
+        ]
+      }
+    ]
+  }
+]
