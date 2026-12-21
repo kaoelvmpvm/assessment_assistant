@@ -25,3 +25,17 @@
 - 品質摘要是資料結構及數值確認；完整V01–V15、13筆反向判讀、四組相鄰作答與真實評分一致性不可偽自動化。
 - 現在以選單及預設情境做固定設計，不允許未審查自由文字直接填進正式卷，避免題目與規準脫節。
 - 若新增題型，只擴充 block schema、渲染器與對應測試；決策流程及矩陣演算法保持獨立。
+
+## Beta 0.2：以資料驅動擴充
+
+六庫設計詳見 README。正式資料與原始研究檔案分離：
+- `data/research/` 是凍結來源（28 個 JSON，清冊）；原始研究符號及定義不改。
+- `data/topics.json` 固定十主題及 KB08 推薦；`data/relationships.json` 為完整 10×17 狀態矩陣，不將探索當推薦。
+- `data/topic_contexts.json` 為每主題可替代的候選情境，共用參數：situation、problem、action、challenge、value、conflict、other、participation、period、topic。每項需留存來源與版本，特別注意情境有效性、隱私、可理解性。
+- `data/tool_templates.json` 保留核心區塊、來源與適配轉化要求；`data/tool_adapters.json` 為實際題幹/型態配接，核心 S 欄均可追溯。replaceDirectCore 只在目標對象完全相同時合併直接量尺。
+- `data/question_blueprints.json` 依 KB07 必要證據拆成 14 個題組；直接量尺以 profile 選項為唯一來源。新增題幹後核對每項必要證據不受背景題干擾。
+- `data/scoring_profiles.json`：9 階層式、5 直接量尺；3 暫緩另存。新階層的 numeric_only 表示只有數值狀態示例，不能當作實際語意錨例。原兩個階層試作錨例也僅適用原情境。
+- `data/modules.json` 是手工特例／優先覆寫清單，不需要把 533 組組合全部重複寫成 JSON。compileModules 依關係層級、原矩陣及模板生成同一結果。C02 為額外自陳參與候選，其餘探索配對不出卷。只有 ◎、○ 轉化；△ 必須另開發後方可新增手工模組。
+- 網頁資料庫總覽支援查看、匯出及暫時編輯主題情境。正式維護在 repo 修改候選 JSON，執行驗證與重新產生離線版後提交。尚無介面化永久寫入或多人版本控制。
+
+新增主題情境後，建議先建立針對實際題型的五級語意錨例與相鄰級判例，再由不同教師獨立判讀。若適配或題組仍不合理，應保持候選、下架配對或回到研究規準檢核，不以數值測試取代內容審查。

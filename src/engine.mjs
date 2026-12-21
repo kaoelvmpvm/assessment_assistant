@@ -3,7 +3,43 @@ export const FIT=Object.freeze({'×':0,'△':1,'○':2,'◎':3});
 export const DEFERRED=new Set(['C01','C11','C13']);
 export const GRADES=['A','B','C','D','E'];
 const unique=a=>new Set(a).size===a.length;
+/** Compile a candidate module from a reviewed source relationship and authored data.
+ * No AI, network, free-text generation, or fit-score mutation. */
+export function compileModules(data){
+ const modules=[...data.modules], existing=new Set(modules.map(m=>m.id));
+ if(!data.relationships)return modules;
+ const map=(a,k='id')=>Object.fromEntries(a.map(x=>[x[k],x]));
+ const contexts=map(data.contexts),blueprints=map(data.blueprints),adapters=map(data.adapters),templates=map(data.templates),profiles=map(data.profiles);
+ for(const r of data.relationships){
+  // Exploratory pairings remain searchable but cannot automatically produce a worksheet.
+  // C02 is a deliberately reviewed expansion: self-reported willingness to participate only.
+  if(r.tier==='deferred'||(r.tier==='exploratory'&&r.constructId!=='C02'))continue;
+  const p=profiles[r.constructId], bp=blueprints[r.constructId], context=contexts[r.topicId];
+  if(!p||!bp||!context)throw new Error('缺少模組資料 '+r.topicId+'/'+r.constructId);
+  for(const fit of data.matrix.filter(x=>x.construct_id===r.constructId&&['◎','○'].includes(x.fit))){
+   const toolId=fit.tool_id,id=r.topicId+'-'+r.constructId+'-'+toolId;
+   if(existing.has(id))continue;
+   const a=adapters[toolId], t=templates[toolId];
+   if(!a||!t)throw new Error('缺少工具模板 '+toolId);
+   const adaptation=t.construct_adaptations.find(x=>x.construct_id===r.constructId);
+   const scoreBlocks=bp.blocks.map(b=>{const {scale,...rest}=b;return {...rest,...(scale==='profile'?{options:p.options.map(o=>o.label)}:{})};});
+   const replace=a.replaceDirectCore[r.constructId];
+   const blocks=a.blocks.map(b=>{if(b.id===replace&&p.mechanism==='direct'){return {...scoreBlocks[0],id:b.id,sourceBlock:b.id};}return {...b};});
+   if(!replace)blocks.push(...scoreBlocks);
+   if(p.mechanism==='direct')blocks.push({id:'feedback',type:'text',role:'background',title:'個人理由（回饋用）',prompt:'若你願意，請簡短說明選擇此程度的理由；不以理由篇幅加減分。',lines:2});
+   modules.push({id,topicId:r.topicId,constructId:r.constructId,toolId,profileId:p.id,objective:r.tier==='priority'?r.description:p.requiredEvidence,
+    status:'generated_candidate_requires_review',recommendationTier:r.tier,mode:'完整模式（候選轉化）',
+    core:t.core_blocks.map(b=>b.id+' '+b.label),omit:[],
+    added:[adaptation?.adaptation||'依構念必要證據新增獨立提問', '背景欄不計分；主要欄依 KB07 給分。'],
+    sources:['KB02 '+toolId+'×'+r.constructId+' '+fit.fit,'KB06／'+t.researchFile,'KB07 '+r.constructId,'KB08 '+r.tier,'KB09 雙層表','Beta 0.2：參數化候選題目，尚待語意校準'],
+    scenarios:context.scenarios,blocks});
+   existing.add(id);
+  }
+ }
+ return modules;
+}
 export function indexData(data){
+ data={...data,seedModules:data.modules,modules:compileModules(data)};
  const map=(a,k='id')=>Object.fromEntries(a.map(x=>[x[k],x]));
  return {...data, topic:map(data.topics), construct:map(data.constructs), tool:map(data.tools),
    fit:map(data.matrix.map(x=>({...x,id:x.tool_id+':'+x.construct_id}))),
@@ -45,6 +81,15 @@ export function validateData(kb){
  check(kb.topics.length===10&&unique(kb.topics.map(x=>x.id)),'固定十主題');
  check(kb.constructs.length===17&&unique(kb.constructs.map(x=>x.id)),'17構念');
  check(kb.tools.length===10&&unique(kb.tools.map(x=>x.id)),'10工具');
+ if(kb.relationships){
+  check(kb.relationships.length===170&&unique(kb.relationships.map(r=>r.topicId+':'+r.constructId)),'170筆主題構念關係');
+  check(kb.relationships.every(r=>kb.topic[r.topicId]&&kb.construct[r.constructId]&&['priority','extended','exploratory','deferred'].includes(r.tier)&&(DEFERRED.has(r.constructId)===(r.tier==='deferred'))),'主題構念關係合法');
+  check(kb.contexts.length===10&&unique(kb.contexts.map(x=>x.id))&&kb.contexts.every(x=>kb.topic[x.id]),'十個情境庫');
+  check(kb.templates.length===10&&kb.adapters.length===10&&unique(kb.templates.map(t=>t.id))&&unique(kb.adapters.map(t=>t.id))&&kb.templates.every(t=>kb.tool[t.id]&&kb.adapters.some(a=>a.id===t.id&&t.core_blocks.every(b=>a.blocks.some(x=>x.sourceBlock===b.id)))),'十種工具及所有核心欄');
+  check(kb.profiles.length===14&&kb.blueprints.length===14&&unique(kb.profiles.map(p=>p.id))&&unique(kb.blueprints.map(b=>b.constructId))&&kb.profiles.every(p=>kb.construct[p.id]&&!DEFERRED.has(p.id)&&kb.blueprints.some(b=>b.constructId===p.id)),'14種可用構念計分與題組');
+  check(kb.deferred.length===3&&kb.deferred.every(p=>DEFERRED.has(p.construct_id)),'3種暫緩規準');
+  check(kb.relationships.filter(r=>['priority','extended'].includes(r.tier)||r.constructId==='C02').every(r=>kb.modules.some(m=>m.topicId===r.topicId&&m.constructId===r.constructId)),'推薦、延伸與C02候選覆蓋');
+ }
  check(kb.matrix.length===170&&unique(kb.matrix.map(x=>x.tool_id+':'+x.construct_id)),'170筆唯一矩陣');
  check(kb.curriculum.length===6&&kb.prototypes.length===12,'6課綱學習表現與12原型');
  for(const row of kb.matrix){
@@ -67,6 +112,7 @@ export function validateData(kb){
  }
  for(const m of kb.modules){
   const p=kb.profile[m.profileId];
+  if(m.status==='generated_candidate_requires_review'){check(kb.templates.find(t=>t.id===m.toolId)?.core_blocks.every(c=>m.blocks.some(b=>b.sourceBlock===c.id)), '候選模組核心欄映射 '+m.id);}
   check(!!kb.topic[m.topicId]&&!!kb.construct[m.constructId]&&!!kb.tool[m.toolId]&&!!p&&p.id===m.constructId,'模組引用 '+m.id);
   check(!DEFERRED.has(m.constructId)&&kb.fit[m.toolId+':'+m.constructId]?.fit!=='×','模組適配 '+m.id);
   check(m.scenarios.length>0&&m.blocks.some(b=>b.role==='score')&&unique(m.blocks.map(b=>b.id)),'情境與必要得分欄 '+m.id);
@@ -122,7 +168,7 @@ export function buildDesign(kb,selection){
   const blocks=m.blocks.map(b=>({...b,number:++no,prompt:substitute(b.prompt,scenario.vars)}));
   return {...m,scenarioId:scenario.id,scenarioName:scenario.label,profile:kb.profile[m.profileId],blocks,fit:v.fit,toolName:kb.tool[m.toolId].name,constructName:kb.construct[m.constructId].name_zh,scoreNumbers:blocks.filter(b=>b.role==='score').map(b=>b.number)};
  });
- return {version:'0.1.0-beta',topic:kb.topic[topicId],scheme,modules,questionCount:no,scoredCount:modules.flatMap(m=>m.blocks).filter(b=>b.role==='score').length,
+ return {version:'0.2.0-beta',topic:kb.topic[topicId],scheme,modules,questionCount:no,scoredCount:modules.flatMap(m=>m.blocks).filter(b=>b.role==='score').length,
   status:'候選草案／人工品質審查未完成',selection:{topicId,constructIds:[...constructIds],schemeId,scenarios:Object.fromEntries(modules.map(m=>[m.id,m.scenarioId]))}};
 }
 export function designChecks(design){

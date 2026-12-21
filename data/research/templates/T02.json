@@ -1,0 +1,193 @@
+{
+  "template_id": "T02",
+  "version": "1.0",
+  "name": "個人健康狀態與因應反思樣板",
+  "source_tool_name": "壓力與我",
+  "source": {
+    "analysis_file": "T02_壓力與我_完整分析.md",
+    "printed_pages": "135–136",
+    "location": "印刷頁132–148；原PDF頁19–35；工具頁135，規準頁136（原PDF頁22、23）。",
+    "sections": [
+      "一、原始工具資料與結構",
+      "三、核心評量構念與適用性",
+      "四、去情境化與評分機制"
+    ],
+    "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+  },
+  "purpose": "回顧近期自我狀態、因應及影響",
+  "primary_prototypes": [
+    "P09",
+    "P08"
+  ],
+  "auxiliary_prototypes": [
+    "P03",
+    "P06"
+  ],
+  "core_blocks": [
+    {
+      "id": "S1",
+      "label": "近期個人經驗",
+      "response_type": "stimulus",
+      "prompt": "回想〔可安全回顧的時窗與生活狀況〕。",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "label": "自身反應",
+      "response_type": "open",
+      "prompt": "在這段時間，你的身體、情緒、想法或行為有什麼變化？",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "label": "因應與主觀效果",
+      "response_type": "mixed",
+      "prompt": "你曾採取哪些方式因應？各自對你有何效果？",
+      "required": true
+    },
+    {
+      "id": "S4",
+      "label": "來源與影響程度",
+      "response_type": "mixed",
+      "prompt": "哪些因素與這些變化有關？你覺得影響程度如何？",
+      "required": true
+    },
+    {
+      "id": "S5",
+      "label": "影響意義及原因",
+      "response_type": "open",
+      "prompt": "這些影響對你是正向、負向、混合或尚不確定？為什麼？",
+      "required": true
+    }
+  ],
+  "replaceable_slots": [
+    "回顧時窗",
+    "生活狀況",
+    "相關反應面向",
+    "策略數量",
+    "效果錨點",
+    "影響程度錨點"
+  ],
+  "default_design": "原工具四題；可合併S1為指示，程度量尺分別錨定效果與影響，不要求固定策略數。",
+  "construct_adaptations": [
+    {
+      "construct_id": "C04",
+      "fit": "○",
+      "source_reason": "Q3直接評壓力來源對自己的影響程度，Q4問正負；但強烈影響可能是正向，並非明確的健康問題嚴重性。",
+      "required_evidence": "具體後果、生活意義、主觀嚴重程度；按目標辨識深廣度。",
+      "adaptation": "加入指定後果的主觀嚴重程度及生活理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C05",
+      "fit": "△",
+      "source_reason": "可保留來源、影響與反思結構，增加未來健康問題的可能性及後果評定；不能將壓力強度當威脅。",
+      "required_evidence": "罹患可能性與嚴重程度的整合判斷。",
+      "adaptation": "分別取得可能性和嚴重性，再蒐集整合威脅理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C06",
+      "fit": "○",
+      "source_reason": "Q2請回顧調適方式的效果，提供已感受的益處；未要求預期採取特定保護行動的利益。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "adaptation": "S3分開實際效果及預期採取指定行動的益處。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C07",
+      "fit": "○",
+      "source_reason": "Q1與Q3可能提到妨礙調適的因素，但壓力來源並不必然是採取調適行動的障礙。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "adaptation": "S4另問行動阻礙，不把健康問題來源直接當障礙。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C08",
+      "fit": "△",
+      "source_reason": "Q4評壓力影響的正負，非對調適行動的評價；可改成對特定調適行動的評價及理由。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "adaptation": "將評價對準特定健康行動本身，取得方向及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C09",
+      "fit": "△",
+      "source_reason": "Q4理由可能延伸至個人重視的生活價值，但要新增健康價值認同與理由。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "adaptation": "另問單一健康價值的重要性、認同及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C12",
+      "fit": "△",
+      "source_reason": "Q2是回顧已用方法，可新增未來何時願意採取指定方法，並獨立評分。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "adaptation": "另問未來指定時間與情境中採取特定行動的意願。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C15",
+      "fit": "△",
+      "source_reason": "可沿用Q2的程度欄改問在指定障礙下能否做到調適方法；效果分數不能當信心。",
+      "required_evidence": "對能否做到特定行動的信心，可依難度蒐集。",
+      "adaptation": "S3另設指定障礙下能否完成的信心，與效果評定分開。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C16",
+      "fit": "◎",
+      "source_reason": "Q1明問自身生理、心理、行為，Q3與Q4分析來源與影響，Q2反思因應；規準直接檢視多面向自我覺察。",
+      "required_evidence": "自身內在狀態與行為、選擇的連結。",
+      "adaptation": "S2–S5保留反應、因素及因應關係。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    }
+  ],
+  "excluded_constructs": [
+    "C01",
+    "C02",
+    "C03",
+    "C10",
+    "C11",
+    "C13",
+    "C14",
+    "C17"
+  ],
+  "scoring_handoff": {
+    "historical_logic_and_issue": "原四題分項計分偏重完整性；程度圈數非題分，缺答及零值需分開。",
+    "new_rubric_status": "pending_stage5",
+    "rule": "不得沿用原等級界線；逐條留存證據，不合併構念，不自行設定A–E。"
+  },
+  "original_example": {
+    "topic": "睡眠健康",
+    "stimulus": "回顧近期一個普通上學日的休息狀況（可用非敏感經驗）。",
+    "focus": "反應、因應及其影響",
+    "c": "C16",
+    "status": "本專案原創示例，僅供示範，非完整學生卷"
+  },
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不可把壓力小、效果高視為覺察高",
+    "不可把回顧策略效果當自我效能",
+    "不要求公開敏感經驗"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
+}

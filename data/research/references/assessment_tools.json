@@ -1,0 +1,1121 @@
+{
+  "version": "2.0",
+  "items": [
+    {
+      "id": "T01",
+      "name": "天使與惡魔",
+      "primary_prototypes": [
+        "P07",
+        "P08"
+      ],
+      "auxiliary_prototypes": [
+        "P02",
+        "P09"
+      ],
+      "source": {
+        "analysis_file": "T1_天使與惡魔_完整分析.md",
+        "printed_pages_legacy": "116–117",
+        "location_in_latest_analysis": "工具頁116、規準頁117；原分析指向印刷頁114–117",
+        "source_namespace": "T01",
+        "source_references": [
+          {
+            "local_id": "S01",
+            "reference": "OECD (2023). Innovating Assessments to Measure and Support Complex Skills：概念評量架構。",
+            "url": "https://www.oecd.org/en/publications/innovating-assessments-to-measure-and-support-complex-skills_e5f3e341-en/full-report/component-13.html"
+          },
+          {
+            "local_id": "S02",
+            "reference": "Osgood, C. E., Suci, G. J., & Tannenbaum, P. H. (1957). The Measurement of Meaning. University of Illinois Press.",
+            "url": "https://books.google.com/books/about/The_Measurement_of_Meaning.html?id=Qj8GeUrKZdAC"
+          },
+          {
+            "local_id": "S03",
+            "reference": "ETS (2022). Best Practices for Constructed-Response Scoring.",
+            "url": "https://doi.org/10.1002/ets2.12358"
+          },
+          {
+            "local_id": "S04",
+            "reference": "University of Edinburgh. Reflection Toolkit: What? So what? Now what?（說明 Borton 與 Driscoll 架構）。",
+            "url": "https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL. What is SEL?（自我覺察）。",
+            "url": "https://casel.org/what-is-sel/"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute. Perceived Severity（含 HBM 自覺威脅）。",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute. Perceived Barriers to Self-Management and Preventive Behaviors.",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute. Perceived Benefits.",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute. Perceived Vulnerability.",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I. Constructing a Theory of Planned Behavior Questionnaire.",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf"
+          },
+          {
+            "local_id": "S11",
+            "reference": "University of Waterloo. Bloom’s Taxonomy Learning Activities and Assessments（情意領域分類；Krathwohl et al., 1964）。",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy-learning-activities-and-assessments"
+          }
+        ]
+      },
+      "template_name": "情境式健康影響覺察",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T02",
+      "name": "壓力與我",
+      "primary_prototypes": [
+        "P09",
+        "P08"
+      ],
+      "auxiliary_prototypes": [
+        "P03",
+        "P06"
+      ],
+      "source": {
+        "analysis_file": "T02_壓力與我_完整分析.md",
+        "printed_pages_legacy": "135–136",
+        "location_in_latest_analysis": "印刷頁132–148；原PDF頁19–35；工具頁135，規準頁136（原PDF頁22、23）。",
+        "source_namespace": "T02",
+        "source_references": [
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S04",
+            "reference": "University of Edinburgh（網頁，年份未確認），Reflection Toolkit: What? So what? Now what?",
+            "url": "https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what",
+            "scope": "結構化反思；本研究僅類比功能，非原設計者採用此模式的證明。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S12",
+            "reference": "Sullivan, G. M., & Artino, A. R., Jr.（2013），Analyzing and Interpreting Data From Likert-Type Scales",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3886444/",
+            "scope": "有序認同／程度題項與多題量表的區別。亦支持對有序評定選項的審慎解讀。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S15",
+            "reference": "Yan, T.（2024），Self-Report Measures. The Cambridge Handbook of Research Methods and Statistics for the Social and Behavioral Sciences",
+            "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-research-methods-and-statistics-for-the-social-and-behavioral-sciences/selfreport-measures/986E194236AE24E1DAE792431971F760",
+            "scope": "自陳題項的資料來源、理解及回憶／判斷限制。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "個人健康狀態與因應反思樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T03",
+      "name": "眼疾與人生",
+      "primary_prototypes": [
+        "P11",
+        "P08"
+      ],
+      "auxiliary_prototypes": [
+        "P06",
+        "P07"
+      ],
+      "source": {
+        "analysis_file": "T03_眼疾與人生_完整分析.md",
+        "printed_pages_legacy": "152",
+        "location_in_latest_analysis": "印刷頁149–163；原PDF頁36–50；工具頁152，規準頁152（原PDF頁39、39）。",
+        "source_namespace": "T03",
+        "source_references": [
+          {
+            "local_id": "S01",
+            "reference": "OECD（2023），Innovating Assessments to Measure and Support Complex Skills",
+            "url": "https://doi.org/10.1787/e5f3e341-en",
+            "scope": "評量任務與構念證據對應；情境式任務設計。"
+          },
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S15",
+            "reference": "Yan, T.（2024），Self-Report Measures. The Cambridge Handbook of Research Methods and Statistics for the Social and Behavioral Sciences",
+            "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-research-methods-and-statistics-for-the-social-and-behavioral-sciences/selfreport-measures/986E194236AE24E1DAE792431971F760",
+            "scope": "自陳題項的資料來源、理解及回憶／判斷限制。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "自覺罹患性與多面向嚴重性樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T04",
+      "name": "味覺之旅",
+      "primary_prototypes": [
+        "P07",
+        "P08"
+      ],
+      "auxiliary_prototypes": [
+        "P01",
+        "P09"
+      ],
+      "source": {
+        "analysis_file": "T04_味覺之旅_完整分析.md",
+        "printed_pages_legacy": "167",
+        "location_in_latest_analysis": "印刷頁164–175；原PDF頁51–62；工具頁167，規準頁167（原PDF頁54、54）。",
+        "source_namespace": "T04",
+        "source_references": [
+          {
+            "local_id": "S01",
+            "reference": "OECD（2023），Innovating Assessments to Measure and Support Complex Skills",
+            "url": "https://doi.org/10.1787/e5f3e341-en",
+            "scope": "評量任務與構念證據對應；情境式任務設計。"
+          },
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S04",
+            "reference": "University of Edinburgh（網頁，年份未確認），Reflection Toolkit: What? So what? Now what?",
+            "url": "https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what",
+            "scope": "結構化反思；本研究僅類比功能，非原設計者採用此模式的證明。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S12",
+            "reference": "Sullivan, G. M., & Artino, A. R., Jr.（2013），Analyzing and Interpreting Data From Likert-Type Scales",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3886444/",
+            "scope": "有序認同／程度題項與多題量表的區別。亦支持對有序評定選項的審慎解讀。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "健康生活習慣認同與理由樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T05",
+      "name": "愛情青春夢",
+      "primary_prototypes": [
+        "P08",
+        "P09"
+      ],
+      "auxiliary_prototypes": [
+        "P01",
+        "P10",
+        "P07"
+      ],
+      "source": {
+        "analysis_file": "T05_愛情青春夢_完整分析.md",
+        "printed_pages_legacy": "179–180",
+        "location_in_latest_analysis": "印刷頁176–192；原PDF頁63–79；工具頁179，規準頁180（原PDF頁66、67）。",
+        "source_namespace": "T05",
+        "source_references": [
+          {
+            "local_id": "S01",
+            "reference": "OECD（2023），Innovating Assessments to Measure and Support Complex Skills",
+            "url": "https://doi.org/10.1787/e5f3e341-en",
+            "scope": "評量任務與構念證據對應；情境式任務設計。"
+          },
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S04",
+            "reference": "University of Edinburgh（網頁，年份未確認），Reflection Toolkit: What? So what? Now what?",
+            "url": "https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what",
+            "scope": "結構化反思；本研究僅類比功能，非原設計者採用此模式的證明。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S12",
+            "reference": "Sullivan, G. M., & Artino, A. R., Jr.（2013），Analyzing and Interpreting Data From Likert-Type Scales",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3886444/",
+            "scope": "有序認同／程度題項與多題量表的區別。亦支持對有序評定選項的審慎解讀。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S16",
+            "reference": "Witteman, H. O., et al.（2021），Clarifying Values: An Updated and Expanded Systematic Review and Meta-Analysis",
+            "url": "https://doi.org/10.1177/0272989X211037946",
+            "scope": "價值澄清的比較與取捨原理；醫療決策研究僅作任務類比，不是國中學習單效度證據。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "價值觀認同與多層面影響反思樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T06",
+      "name": "為愛表述",
+      "primary_prototypes": [
+        "P07",
+        "P08"
+      ],
+      "auxiliary_prototypes": [
+        "P01",
+        "P09"
+      ],
+      "source": {
+        "analysis_file": "T06_為愛表述_完整分析.md",
+        "printed_pages_legacy": "195–196",
+        "location_in_latest_analysis": "印刷頁193–205；原PDF頁80–92；工具頁195，規準頁196（原PDF頁82、83）。",
+        "source_namespace": "T06",
+        "source_references": [
+          {
+            "local_id": "S01",
+            "reference": "OECD（2023），Innovating Assessments to Measure and Support Complex Skills",
+            "url": "https://doi.org/10.1787/e5f3e341-en",
+            "scope": "評量任務與構念證據對應；情境式任務設計。"
+          },
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S04",
+            "reference": "University of Edinburgh（網頁，年份未確認），Reflection Toolkit: What? So what? Now what?",
+            "url": "https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what",
+            "scope": "結構化反思；本研究僅類比功能，非原設計者採用此模式的證明。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S12",
+            "reference": "Sullivan, G. M., & Artino, A. R., Jr.（2013），Analyzing and Interpreting Data From Likert-Type Scales",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3886444/",
+            "scope": "有序認同／程度題項與多題量表的區別。亦支持對有序評定選項的審慎解讀。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "情境行為認同與健康要素辨識樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T07",
+      "name": "與愛同行",
+      "primary_prototypes": [
+        "P01",
+        "P05",
+        "P08"
+      ],
+      "auxiliary_prototypes": [
+        "P07",
+        "P06"
+      ],
+      "source": {
+        "analysis_file": "T07_與愛同行_完整分析.md",
+        "printed_pages_legacy": "208–209",
+        "location_in_latest_analysis": "印刷頁206–220；原PDF頁93–107；工具頁208，規準頁209（原PDF頁95、96）。",
+        "source_namespace": "T07",
+        "source_references": [
+          {
+            "local_id": "S01",
+            "reference": "OECD（2023），Innovating Assessments to Measure and Support Complex Skills",
+            "url": "https://doi.org/10.1787/e5f3e341-en",
+            "scope": "評量任務與構念證據對應；情境式任務設計。"
+          },
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S12",
+            "reference": "Sullivan, G. M., & Artino, A. R., Jr.（2013），Analyzing and Interpreting Data From Likert-Type Scales",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3886444/",
+            "scope": "有序認同／程度題項與多題量表的區別。亦支持對有序評定選項的審慎解讀。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S15",
+            "reference": "Yan, T.（2024），Self-Report Measures. The Cambridge Handbook of Research Methods and Statistics for the Social and Behavioral Sciences",
+            "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-research-methods-and-statistics-for-the-social-and-behavioral-sciences/selfreport-measures/986E194236AE24E1DAE792431971F760",
+            "scope": "自陳題項的資料來源、理解及回憶／判斷限制。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "價值認同與行動意向一致性樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T08",
+      "name": "為愛發聲",
+      "primary_prototypes": [
+        "P04",
+        "P06"
+      ],
+      "auxiliary_prototypes": [
+        "P03",
+        "P05"
+      ],
+      "source": {
+        "analysis_file": "T08_為愛發聲_完整分析.md",
+        "printed_pages_legacy": "223–224",
+        "location_in_latest_analysis": "印刷頁221–231；原PDF頁108–118；工具頁223，規準頁224（原PDF頁110、111）。",
+        "source_namespace": "T08",
+        "source_references": [
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S12",
+            "reference": "Sullivan, G. M., & Artino, A. R., Jr.（2013），Analyzing and Interpreting Data From Likert-Type Scales",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3886444/",
+            "scope": "有序認同／程度題項與多題量表的區別。亦支持對有序評定選項的審慎解讀。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S15",
+            "reference": "Yan, T.（2024），Self-Report Measures. The Cambridge Handbook of Research Methods and Statistics for the Social and Behavioral Sciences",
+            "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-research-methods-and-statistics-for-the-social-and-behavioral-sciences/selfreport-measures/986E194236AE24E1DAE792431971F760",
+            "scope": "自陳題項的資料來源、理解及回憶／判斷限制。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "特定健康行動信心自陳樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T09",
+      "name": "扭轉霸凌",
+      "primary_prototypes": [
+        "P07",
+        "P08"
+      ],
+      "auxiliary_prototypes": [
+        "P05"
+      ],
+      "source": {
+        "analysis_file": "T09_扭轉霸凌_完整分析.md",
+        "printed_pages_legacy": "234–235",
+        "location_in_latest_analysis": "印刷頁232–239；原PDF頁119–126；工具頁234，規準頁235（原PDF頁121、122）。",
+        "source_namespace": "T09",
+        "source_references": [
+          {
+            "local_id": "S01",
+            "reference": "OECD（2023），Innovating Assessments to Measure and Support Complex Skills",
+            "url": "https://doi.org/10.1787/e5f3e341-en",
+            "scope": "評量任務與構念證據對應；情境式任務設計。"
+          },
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "情境關懷表達與協助意向樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    },
+    {
+      "id": "T10",
+      "name": "生命交叉路",
+      "primary_prototypes": [
+        "P07",
+        "P08"
+      ],
+      "auxiliary_prototypes": [
+        "P09",
+        "P05"
+      ],
+      "source": {
+        "analysis_file": "T10_生命交叉路_完整分析.md",
+        "printed_pages_legacy": "243–244",
+        "location_in_latest_analysis": "印刷頁240–255；原PDF頁127–142；工具頁243，規準頁244（原PDF頁130、131）。",
+        "source_namespace": "T10",
+        "source_references": [
+          {
+            "local_id": "S01",
+            "reference": "OECD（2023），Innovating Assessments to Measure and Support Complex Skills",
+            "url": "https://doi.org/10.1787/e5f3e341-en",
+            "scope": "評量任務與構念證據對應；情境式任務設計。"
+          },
+          {
+            "local_id": "S03",
+            "reference": "ETS（2022），Best Practices for Constructed-Response Scoring",
+            "url": "https://doi.org/10.1002/ets2.12358",
+            "scope": "建構反應、評分規準與效度論證。"
+          },
+          {
+            "local_id": "S04",
+            "reference": "University of Edinburgh（網頁，年份未確認），Reflection Toolkit: What? So what? Now what?",
+            "url": "https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what",
+            "scope": "結構化反思；本研究僅類比功能，非原設計者採用此模式的證明。"
+          },
+          {
+            "local_id": "S05",
+            "reference": "CASEL（2020），CASEL’s SEL Framework",
+            "url": "https://casel.org/casel.sel-framework-11-2020/",
+            "scope": "自我覺察與社會覺察能力面向。"
+          },
+          {
+            "local_id": "S06",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Severity",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+            "scope": "健康問題及後果的嚴重性；與威脅構念的關係。"
+          },
+          {
+            "local_id": "S07",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Barriers to Self-Management and Preventive Behaviors",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-barriers",
+            "scope": "特定行動的主觀困難與阻礙。"
+          },
+          {
+            "local_id": "S08",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Benefits",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-benefits",
+            "scope": "特定保護行動的預期利益，與自我效能區分。"
+          },
+          {
+            "local_id": "S09",
+            "reference": "National Cancer Institute（網頁，年份未確認），Perceived Vulnerability",
+            "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-vulnerability",
+            "scope": "個人風險可能性的主觀估計。"
+          },
+          {
+            "local_id": "S10",
+            "reference": "Ajzen, I.（1991），The Theory of Planned Behavior",
+            "url": "https://doi.org/10.1016/0749-5978(91)90020-T",
+            "scope": "對特定行為的態度、行為意向與實際行為的區別。"
+          },
+          {
+            "local_id": "S11",
+            "reference": "Krathwohl, Bloom & Masia（1964），情意領域教育目標分類；University of Waterloo 教學中心（網頁，年份未確認）Bloom’s Taxonomy",
+            "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy",
+            "scope": "接受、回應、價值評定、組織及內化；教學目標分類並非統一量表。"
+          },
+          {
+            "local_id": "S13",
+            "reference": "Bandura, A.（2006），Guide for Constructing Self-Efficacy Scales",
+            "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+            "scope": "特定行動的能力信念；須區分能做到與願意做，按行動難度設計。"
+          },
+          {
+            "local_id": "S14",
+            "reference": "Ryan, R. M., & Deci, E. L.（2000），Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+            "scope": "內在動機、自主認同及行為調節。"
+          },
+          {
+            "local_id": "S17",
+            "reference": "National Cancer Institute（2005），Theory at a Glance: Application to Health Promotion and Health Behavior (2nd ed.)",
+            "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf",
+            "scope": "HBM罹患性、嚴重性、利益、障礙、自我效能及威脅架構。"
+          },
+          {
+            "local_id": "S18",
+            "reference": "Bolger, N., Davis, A., & Rafaeli, E.（2003），Diary Methods: Capturing Life as It Is Lived",
+            "url": "https://doi.org/10.1146/annurev.psych.54.101601.145030",
+            "scope": "跨時間日誌與單次回顧的差別。"
+          },
+          {
+            "local_id": "S19",
+            "reference": "Ajzen, I.（年份未確認），Constructing a Theory of Planned Behavior Questionnaire",
+            "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+            "scope": "行為態度、意向題目須對準具體行為、脈絡及時間。"
+          }
+        ]
+      },
+      "template_name": "情境第一想法－行動－價值動機樣板",
+      "status": "研究分析初稿，未經新工具施測與信效度驗證"
+    }
+  ]
+}

@@ -30,4 +30,21 @@ test('offline build and six-stage render/interaction smoke',async()=>{
  click('confirm');assert.match(view(),/教師已確認本次設計內容/);
  click('go','1');click('topic','Ea');click('next');click('construct','C07');click('construct','C15');click('next');click('scheme','T04+T08');click('next');click('next');click('next');click('tab','teacher');
  assert.match(view(),/中等把握/);assert.doesNotMatch(view(),/一半把握/);
+ // New topic through six stages, including candidate rubric and output.
+ click('go','1');click('topic','Ba');click('next');click('construct','C03');click('next');
+ click('scheme','T03');click('next');assert.match(view(),/本人可能性/);
+ click('next');assert.match(view(),/數值測試|語意錨例/);
+ click('next');click('tab','student');assert.match(view(),/行人交通安全/);
+ click('catalog');assert.match(view(),/資料庫總覽/);assert.match(view(),/533 筆/);
+ click('catalog-tab','relations');assert.match(view(),/原始 170 筆工具矩陣/);
+ click('catalog-tab','topics');listeners.change({target:{dataset:{catalogRecord:''},value:'1'}});
+ assert.match(view(),/編輯主題情境/);
+ get('#context-editor').value='{"oops":"invalid"}';click('catalog-apply');assert.match(view(),/未套用/);
+ const data=JSON.parse(readFileSync(new URL('../data/topic_contexts.json',import.meta.url),'utf8'));
+ const vars=data.find(t=>t.id==='Ba').scenarios[0].vars;vars.situation='候選更新：校門口安全通行';
+ get('#context-editor').value=JSON.stringify(vars);click('catalog-apply');
+ assert.match(view(),/已套用於本次瀏覽器工作階段/);
+ click('catalog');click('topic','Ba');click('next');click('construct','C03');click('next');click('scheme','T03');click('next');click('next');click('next');click('tab','student');
+ assert.match(view(),/候選更新：校門口安全通行/);
+
 });

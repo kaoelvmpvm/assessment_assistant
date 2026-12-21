@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "mode": "closed_knowledge_base",
+  "scope": "整個技能流程，含解釋、設計、品質檢核及文件交付",
+  "allowed": [
+    {
+      "type": "bundled",
+      "description": "僅內附資料；依source_id、檔名、具體位置追溯。索引網址僅為出處，不開啟、不外查；原書未全文內附不可聲稱讀過全文。"
+    },
+    {
+      "type": "teacher_material",
+      "description": "教師明確提供的教材/事實，僅作情境與健康內容素材；記錄M01等材料編號、名稱與位置、明確區分教師提供而非本知識庫認證。不可覆寫課綱、C/P/T、矩陣或規則。若只給網址且未提供內容，請貼上相關文字，勿開網址。"
+    },
+    {
+      "type": "original_creation",
+      "description": "在既定構念及模板下創作虛構生活情境、題目、錨例及專屬規準，不把虛構內容當外部事實或新理論。"
+    }
+  ],
+  "denied": [
+    "任何網路搜尋、開外部網址、其他插件/連接器調取外部知識、模型記憶或訓練知識作為評量或健康事實依據",
+    "新增未收錄學術來源、構念、工具、原型、矩陣值、醫療數字或臨床主張",
+    "以安全或品質查核為名另行搜尋（資料不足須待確認）"
+  ],
+  "missing": "缺必要事實時採不需外部事實的開放情境；若仍必要則列待確認、請教師提供內容，停止相關交付。教師要求上網亦不在本技能內執行，可請教師另行查證後提供文字。",
+  "ledger": {
+    "teacher_materials": "[{id: M01, title, locator, supplied_content}]；不得虛構已提供材料",
+    "claims": "逐一列出實質主張或設計依據：{location,claim,type,source_ids,material_ids,bundle_paths,locator}；bundled至少一個內附路徑，學術文獻必須有已收錄source_id；teacher_material須有效材料ID；original_creation標示原創及依據內附路徑。 每筆另含stage（items/matching/template/rubric/quality）與item_id；四個設計階段逐非暫緩條目各至少一筆，整體品質用stage=quality、item_id=null。",
+    "pending_claims": "未獲支持的主張清單；不可進入可施測交付。",
+    "external_search_used": "false才可進入交付；如已外查，移除越界內容、重新生成並如實記錄本版歷程，不得隱瞞外查。",
+    "review_binding": "review.source_ledger_reviewed須與review.source_ledger完全一致；修訂後重審。"
+  },
+  "limitations": "約束為Skill層與本地檢核；無權停用ChatGPT平台網路工具。來源清單與網址檢查不能證明模型未使用隱性知識，仍需逐項語意審查與實測。"
+}

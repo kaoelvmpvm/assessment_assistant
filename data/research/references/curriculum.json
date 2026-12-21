@@ -1,0 +1,43 @@
+{
+  "version": "2.0",
+  "source": {
+    "id": "S01",
+    "author": "教育部（2018）",
+    "title": "十二年國民基本教育課程綱要：健康與體育領域",
+    "url": "https://edu.law.moe.gov.tw/LawContentSearch.aspx?id=GL001774",
+    "scope": "課綱六項學習表現；另見國教院課綱彙整。"
+  },
+  "verification": "沿用V1課綱文字，未重新查核官方原文",
+  "items": [
+    {
+      "code": "2a-IV-1",
+      "domain": "健康覺察",
+      "statement": "關注健康議題本土、國際現況與趨勢。"
+    },
+    {
+      "code": "2a-IV-2",
+      "domain": "健康覺察",
+      "statement": "自主思考健康問題所造成的威脅感與嚴重性。"
+    },
+    {
+      "code": "2a-IV-3",
+      "domain": "健康覺察",
+      "statement": "深切體會健康行動的自覺利益與障礙。"
+    },
+    {
+      "code": "2b-IV-1",
+      "domain": "健康正向態度",
+      "statement": "堅守健康的生活規範、態度與價值觀。"
+    },
+    {
+      "code": "2b-IV-2",
+      "domain": "健康正向態度",
+      "statement": "樂於實踐健康促進的生活型態。"
+    },
+    {
+      "code": "2b-IV-3",
+      "domain": "健康正向態度",
+      "statement": "充分地肯定自我健康行動的信心與效能感。"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "template_id": "T10",
+  "version": "1.0",
+  "name": "情境第一想法－行動－價值動機樣板",
+  "source_tool_name": "生命交叉路",
+  "source": {
+    "analysis_file": "T10_生命交叉路_完整分析.md",
+    "printed_pages": "243–244",
+    "location": "印刷頁240–255；原PDF頁127–142；工具頁243，規準頁244（原PDF頁130、131）。",
+    "sections": [
+      "一、原始工具資料與結構",
+      "三、核心評量構念與適用性",
+      "四、去情境化與評分機制"
+    ],
+    "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+  },
+  "purpose": "由第一想法、行動序列及理由理解健康價值",
+  "primary_prototypes": [
+    "P07",
+    "P08"
+  ],
+  "auxiliary_prototypes": [
+    "P09",
+    "P05"
+  ],
+  "core_blocks": [
+    {
+      "id": "S1",
+      "label": "具體健康情境",
+      "response_type": "stimulus",
+      "prompt": "呈現〔需要做健康決定的生活情境〕。",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "label": "第一想法",
+      "response_type": "open",
+      "prompt": "如果你在場，第一個感受或想法是什麼？",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "label": "圖文行動序列",
+      "response_type": "sequence",
+      "prompt": "用文字或簡圖依序呈現你可能採取的安全行動。",
+      "required": true
+    },
+    {
+      "id": "S4",
+      "label": "行動理由",
+      "response_type": "open",
+      "prompt": "你為什麼想這樣做？哪些個人信念、感受或價值影響了你的選擇？",
+      "required": true
+    }
+  ],
+  "replaceable_slots": [
+    "健康情境",
+    "角色",
+    "行動框數",
+    "健康信念與操作定義",
+    "安全行動原則",
+    "文字／圖像方式"
+  ],
+  "default_design": "原四格圖文；可依內容調整框數，文字和圖像證據等價。",
+  "construct_adaptations": [
+    {
+      "construct_id": "C02",
+      "fit": "○",
+      "source_reason": "四格作法可顯示危急事件的回應傾向，但未測參與健康促進活動。",
+      "required_evidence": "願意提出問題、觀點或參與適切活動；若宣稱已參與，須觀察或紀錄。",
+      "adaptation": "獨立蒐集主動回應或參與意願；若目標是實際參與須另有觀察。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C04",
+      "fit": "○",
+      "source_reason": "理由可能提生命及時間緊迫等嚴重後果，但未要求對自身健康問題的嚴重度評定。",
+      "required_evidence": "具體後果、生活意義、主觀嚴重程度；按目標辨識深廣度。",
+      "adaptation": "加入指定後果的主觀嚴重程度及生活理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C06",
+      "fit": "○",
+      "source_reason": "「自助互助」及行動動機可能呈現急救的預期好處，但未明問採取行動對本人的利益。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "adaptation": "指定健康行動，另問個人預期利益或已感受到的效果，兩者分開。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C07",
+      "fit": "○",
+      "source_reason": "第一想法及理由可能寫害怕或擔心能力不足，未直接問採取安全協助的障礙。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "adaptation": "指定健康行動，另問具體內外障礙及其影響。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C08",
+      "fit": "○",
+      "source_reason": "動機可能肯定急救行動的價值及正面結果，但未要求明確正負行為態度評定。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "adaptation": "將評價對準特定健康行動本身，取得方向及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C09",
+      "fit": "◎",
+      "source_reason": "原規準直接分析生命可貴、時間寶貴等信念；行動動機可提供價值肯定質性證據，不能推穩定內化。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "adaptation": "S4明確價值重要性及個人認同理由。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C10",
+      "fit": "△",
+      "source_reason": "可增設自我安全與救助他人的價值衝突，要求在安全前提下作選擇及說明取捨。",
+      "required_evidence": "辨識不同價值、比較、取捨及排序理由。",
+      "adaptation": "設合理價值衝突，另問比較、排序、取捨及理由，容許折衷。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C12",
+      "fit": "◎",
+      "source_reason": "情境直接問「你會怎麼做」，四格作法呈現條件性行動意向；須區別寫出流程與實際執行。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "adaptation": "S3區分可能方法與本人願採取的行動，指定情境。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C14",
+      "fit": "○",
+      "source_reason": "「為什麼我會這麼做」可能出現自主認同生命價值等理由；未區分外控與自主認同，不能獨立測得認同調節。",
+      "required_evidence": "個人重視行動意義，且將其視為自己的選擇理由。",
+      "adaptation": "S4區分自主價值認同及外在要求。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C15",
+      "fit": "○",
+      "source_reason": "規準以描述自我保護、求援、急救推論有把握做到，但原題未直接問個人能力信念；正確流程與信心不同。",
+      "required_evidence": "對能否做到特定行動的信心，可依難度蒐集。",
+      "adaptation": "在S3後另設指定障礙下信心評定，行動序列本身不足。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C16",
+      "fit": "◎",
+      "source_reason": "「我心中第一個想法」及「為什麼我會這麼做」直接要求內在想法及其與行動的關係，可取得情境式自我覺察證據。",
+      "required_evidence": "自身內在狀態與行為、選擇的連結。",
+      "adaptation": "S2與S4說明感受想法如何影響S3選擇。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C17",
+      "fit": "○",
+      "source_reason": "行動動機可能同理傷病者或家人，但原題未明問他人的觀點及需求。",
+      "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "adaptation": "另問他人觀點、感受、需求及情境依據，容許合理差異。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    }
+  ],
+  "excluded_constructs": [
+    "C01",
+    "C03",
+    "C05",
+    "C11",
+    "C13"
+  ],
+  "scoring_handoff": {
+    "historical_logic_and_issue": "原價值信念及行動證據聯合判定可能重疊；新規準分項，信心另設。",
+    "new_rubric_status": "pending_stage5",
+    "rule": "不得沿用原等級界線；逐條留存證據，不合併構念，不自行設定A–E。"
+  },
+  "original_example": {
+    "topic": "校園安全",
+    "stimulus": "看見同學跌倒後表示需要幫忙，但現場仍有滑倒危險。",
+    "focus": "第一想法及安全求助選擇背後的健康價值",
+    "c": "C09",
+    "status": "本專案原創示例，僅供示範，非完整學生卷"
+  },
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不得以寫出策略推論有把握做到",
+    "不可評美術能力或要求一定親自處理危險",
+    "不得混同行動意向與實際技能"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
+}

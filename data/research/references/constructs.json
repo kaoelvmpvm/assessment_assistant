@@ -1,0 +1,289 @@
+{
+  "version": "2.0",
+  "items": [
+    {
+      "id": "C01",
+      "name_zh": "接受與關注",
+      "name_en": "Receiving",
+      "purpose": "了解學生是否願意留意、接收健康議題的相關資訊，並關注其現況與發展。",
+      "domain": "健康覺察",
+      "theory": "Krathwohl 等人（1964）情意領域教育目標分類",
+      "curriculum_mapping_original": "2a-Ⅳ-1",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-1",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C02",
+      "name_zh": "回應與參與",
+      "name_en": "Responding",
+      "purpose": "了解學生是否願意主動回應健康議題，並參與相關討論與活動。",
+      "domain": "健康正向態度",
+      "theory": "Krathwohl 等人（1964）情意領域教育目標分類",
+      "curriculum_mapping_original": "2a-Ⅳ-1、2b-Ⅳ-2",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-1",
+          "role": "candidate"
+        },
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C03",
+      "name_zh": "自覺罹患性",
+      "name_en": "Perceived Susceptibility",
+      "purpose": "了解學生主觀認為自己遭遇特定健康問題或罹患疾病的可能性。",
+      "domain": "健康覺察",
+      "theory": "健康信念模式（HBM）",
+      "curriculum_mapping_original": "2a-Ⅳ-2",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C04",
+      "name_zh": "自覺嚴重性",
+      "name_en": "Perceived Severity",
+      "purpose": "了解學生對健康問題及其生理、心理、社會等層面後果嚴重程度的體會。",
+      "domain": "健康覺察",
+      "theory": "健康信念模式（HBM）",
+      "curriculum_mapping_original": "2a-Ⅳ-2",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C05",
+      "name_zh": "自覺威脅",
+      "name_en": "Perceived Threat",
+      "purpose": "綜合學生對健康問題的自覺罹患性與嚴重性，了解其感受到的健康威脅。",
+      "domain": "健康覺察",
+      "theory": "健康信念模式（HBM）",
+      "curriculum_mapping_original": "2a-Ⅳ-2",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C06",
+      "name_zh": "自覺利益",
+      "name_en": "Perceived Benefits",
+      "purpose": "了解學生是否體會採取特定健康行動所能帶來的好處及正向影響。",
+      "domain": "健康覺察",
+      "theory": "健康信念模式（HBM）",
+      "curriculum_mapping_original": "2a-Ⅳ-3",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-3",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C07",
+      "name_zh": "自覺障礙",
+      "name_en": "Perceived Barriers",
+      "purpose": "了解學生是否體會採取健康行動時可能面臨的困難、成本及阻礙。",
+      "domain": "健康覺察",
+      "theory": "健康信念模式（HBM）",
+      "curriculum_mapping_original": "2a-Ⅳ-3",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-3",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C08",
+      "name_zh": "行為態度",
+      "name_en": "Attitude toward the Behavior",
+      "purpose": "了解學生對採取特定健康行動所持有的正向或負向評價。",
+      "domain": "健康正向態度",
+      "theory": "Ajzen（1991）計畫行為理論（TPB）",
+      "curriculum_mapping_original": "2b-Ⅳ-1",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C09",
+      "name_zh": "價值評定",
+      "name_en": "Valuing",
+      "purpose": "了解學生是否認同、肯定特定健康規範、態度與價值的重要性。",
+      "domain": "健康正向態度",
+      "theory": "Krathwohl 等人（1964）情意領域教育目標分類",
+      "curriculum_mapping_original": "2b-Ⅳ-1",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C10",
+      "name_zh": "價值組織",
+      "name_en": "Organization",
+      "purpose": "了解學生面對不同或相互衝突的價值時，如何進行比較、取捨及建立價值優先順序。",
+      "domain": "健康正向態度",
+      "theory": "Krathwohl 等人（1964）情意領域教育目標分類",
+      "curriculum_mapping_original": "2b-Ⅳ-1",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C11",
+      "name_zh": "價值內化",
+      "name_en": "Characterization by a Value or Value Complex",
+      "purpose": "了解學生是否將健康價值內化為穩定的生活原則，並持續以此引導個人行為。",
+      "domain": "健康正向態度",
+      "theory": "Krathwohl 等人（1964）情意領域教育目標分類",
+      "curriculum_mapping_original": "2b-Ⅳ-1、2b-Ⅳ-2",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "candidate"
+        },
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C12",
+      "name_zh": "行為意向",
+      "name_en": "Behavioral Intention",
+      "purpose": "了解學生未來採取特定健康行動的意願、打算及行動傾向。",
+      "domain": "健康正向態度",
+      "theory": "Ajzen（1991）計畫行為理論（TPB）",
+      "curriculum_mapping_original": "2b-Ⅳ-2",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C13",
+      "name_zh": "內在動機",
+      "name_en": "Intrinsic Motivation",
+      "purpose": "了解學生是否因健康活動本身所帶來的興趣、愉悅感或滿足感，而樂於參與。",
+      "domain": "健康正向態度",
+      "theory": "Ryan 與 Deci（2000）自我決定理論（SDT）",
+      "curriculum_mapping_original": "2b-Ⅳ-2",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C14",
+      "name_zh": "認同調節",
+      "name_en": "Identified Regulation",
+      "purpose": "了解學生是否因認同健康行動的價值與重要性，而自主選擇實踐該行動。",
+      "domain": "健康正向態度",
+      "theory": "Ryan 與 Deci（2000）自我決定理論（SDT）",
+      "curriculum_mapping_original": "2b-Ⅳ-2",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C15",
+      "name_zh": "自我效能",
+      "name_en": "Self-efficacy",
+      "purpose": "了解學生對自己能夠完成特定健康行動、因應相關困難的信心與把握程度。",
+      "domain": "健康正向態度",
+      "theory": "Bandura 社會認知理論（SCT）、健康信念模式（HBM）",
+      "curriculum_mapping_original": "2b-Ⅳ-3",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-3",
+          "role": "candidate"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C16",
+      "name_zh": "自我覺察",
+      "name_en": "Self-awareness",
+      "purpose": "了解學生是否能體察自身的情緒、想法、價值觀，以及這些因素對個人行為的影響。",
+      "domain": "健康覺察",
+      "theory": "CASEL 社會情緒學習架構（SEL）",
+      "curriculum_mapping_original": "2a-Ⅳ-2、2a-Ⅳ-3（輔助）",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-2",
+          "role": "candidate"
+        },
+        {
+          "code": "2a-IV-3",
+          "role": "supporting"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    },
+    {
+      "id": "C17",
+      "name_zh": "社會覺察",
+      "name_en": "Social Awareness",
+      "purpose": "了解學生是否能理解他人的觀點、感受與需求，並展現同理及關懷的態度。",
+      "domain": "健康正向態度",
+      "theory": "CASEL 社會情緒學習架構（SEL）",
+      "curriculum_mapping_original": "2b-Ⅳ-1（輔助）",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "supporting"
+        }
+      ],
+      "status": "研究操作化分類，非官方構念分類"
+    }
+  ]
+}

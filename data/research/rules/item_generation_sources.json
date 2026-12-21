@@ -1,0 +1,177 @@
+{
+  "version": "1.0",
+  "policy": "龍老師觀點最高實務權重；課綱、測量合理性與倫理為硬限制。含公開文字或摘要，非系統性文獻回顧。規則及例句是本專案轉化，非作者背書。",
+  "items": [
+    {
+      "id": "L01",
+      "tier": "highest_practitioner",
+      "author": "龍芝寧",
+      "title": "真愛青春頌—性教育教學模組",
+      "url": "https://ericdata.com/File/PDF/J1244/408746.pdf",
+      "locator": "台灣性學學刊23(1)，印刷110–111頁，尤第111頁二至四節；年份未另核。公開文字可讀，截圖未成功。",
+      "finding": "配合國中生發展，情境源於青少年生活；開放多元評量、觀察與學習單回饋，檢視教學目標。"
+    },
+    {
+      "id": "L02",
+      "tier": "highest_practitioner",
+      "author": "龍芝寧",
+      "title": "學校性教育的課程與教學",
+      "url": "https://tw.classf0001.uschoolnet.com/css000000090/css000000090436/cm7kfile-1392192204-9849-9491.pdf",
+      "locator": "（四）性教育教學評量；PDF第11頁附近；年份未確認。公開文字可讀，截圖未成功。",
+      "finding": "教學前中後皆可評量；明確評量項目，質量並重，重視情意態度與學習歷程；可用自然情境觀察、訪談、反思、日誌等。"
+    },
+    {
+      "id": "L03",
+      "tier": "highest_practitioner_example",
+      "author": "龍芝寧（設計者）",
+      "title": "情意－藥物情境覺察：天使與惡魔",
+      "url": null,
+      "locator": "既有原始示例T01，印刷114–117頁；114評量與教學對照、115評量目標、117評分指引。素養導向課室評量資源建置暨推廣計畫。",
+      "finding": "內在想法、反應與健康影響；以質性證據廣深度理解覺察，而非直接加總量尺。"
+    },
+    {
+      "id": "L04",
+      "tier": "highest_practitioner_example",
+      "author": "吳佳穎、龍芝寧、洪靜怡（共同設計）",
+      "title": "情意－飲食口味習慣覺察：味覺之旅",
+      "url": null,
+      "locator": "既有原始示例T04，印刷164–175頁，工具及指引167頁。共同設計不可全歸為龍老師個人論述。",
+      "finding": "生活飲食情境、主觀評價與理由，涉及健康、行為與個人需求；評價方向與理由面向不可混為分數。"
+    },
+    {
+      "id": "L05",
+      "tier": "practitioner_context",
+      "author": "龍芝寧",
+      "title": "健康促進向前行－健康促進學校素養導向健康教學",
+      "url": "https://hps.hphe.ntnu.edu.tw/news/newsletter/article-detail/34-164",
+      "locator": "僅可取得搜尋摘要；全文未成功開啟，不作單獨核心依據。",
+      "finding": "摘要提及有覺察的決定、承諾、意願與能力。"
+    },
+    {
+      "id": "G01",
+      "tier": "curriculum_constraint",
+      "author": "教育部",
+      "title": "十二年國民基本教育課程綱要：健康與體育領域",
+      "url": "https://edu.law.moe.gov.tw/LawContentSearch.aspx?id=GL001774",
+      "locator": "官方條文索引及現行V2.0課綱資料；本次未逐字重校附件。",
+      "finding": "六項國中情意學習表現；構念編碼與映射為本研究操作化，非官方分類。"
+    },
+    {
+      "id": "G02",
+      "tier": "classroom_standard",
+      "author": "素養導向課室評量資源建置暨推廣計畫",
+      "title": "國中健康教育評量示例",
+      "url": "https://dpcca.rcpet.edu.tw/",
+      "locator": "既有教材印刷114、132、176、206、232頁評量重點說明；非龍老師個人著作。",
+      "finding": "健康覺察著重關注、影響因素與內在想法；健康正向態度著重信念、價值、自我效能。通用標準應轉化為主題證據。"
+    },
+    {
+      "id": "A01",
+      "tier": "academic",
+      "author": "Mislevy, R. J.",
+      "title": "Implications of Evidence-Centered Design for Educational Testing (2006)",
+      "url": "https://doi.org/10.1111/j.1745-3992.2006.00075.x",
+      "locator": "論文公開摘要。",
+      "finding": "先明確欲支持的推論及證據，再設計任務。"
+    },
+    {
+      "id": "A02",
+      "tier": "academic",
+      "author": "OECD",
+      "title": "Innovating Assessments to Measure and Support Complex Skills (2023)",
+      "url": "https://www.oecd.org/en/publications/innovating-assessments-to-measure-and-support-complex-skills_e5f3e341-en/full-report/component-13.html",
+      "locator": "概念評量架構章。",
+      "finding": "構念主張、證據、任務的連結，以及領域專業與測量限制。"
+    },
+    {
+      "id": "A03",
+      "tier": "academic",
+      "author": "Krathwohl, Bloom & Masia (1964)；University of Waterloo教學中心",
+      "title": "Taxonomy of Educational Objectives: Handbook II, Affective Domain；Bloom's Taxonomy",
+      "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/blooms-taxonomy-learning-activities-and-assessments",
+      "locator": "大學教學中心整理；原著未重讀。",
+      "finding": "接受、回應、價值評定、組織、內化；不是所有構念的共用五級評分尺。"
+    },
+    {
+      "id": "A04",
+      "tier": "academic_institution",
+      "author": "National Cancer Institute",
+      "title": "Perceived Severity（Health Belief Model）",
+      "url": "https://cancercontrol.cancer.gov/brp/research/constructs/perceived-severity",
+      "locator": "官方研究構念網頁。",
+      "finding": "區分罹患可能性、嚴重性、威脅、利益及障礙；恐懼程度不等於覺察品質。"
+    },
+    {
+      "id": "A05",
+      "tier": "academic",
+      "author": "Icek Ajzen",
+      "title": "Constructing a Theory of Planned Behavior Questionnaire",
+      "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+      "locator": "第1–2頁文字；年份未確認。",
+      "finding": "行為態度、意向分開；具體行為以對象、行動、脈絡、時間界定。"
+    },
+    {
+      "id": "A06",
+      "tier": "academic",
+      "author": "Bandura, A.",
+      "title": "Guide for Constructing Self-Efficacy Scales (2006)",
+      "url": "https://www.emerald.com/books/edited-volume/18068/chapter-abstract/101339715/Guide-for-Constructing-Self-Efficacy-Scales",
+      "locator": "出版社摘要及Imperial College London教學評估說明：https://www.imperial.ac.uk/education-research/evaluation/what-can-i-evaluate/self-efficacy/",
+      "finding": "特定行動及難度的能力信念，不以意願替代。"
+    },
+    {
+      "id": "A07",
+      "tier": "academic",
+      "author": "Ryan, R. M., & Deci, E. L.",
+      "title": "Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions (2000)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10620381/",
+      "locator": "論文摘要。",
+      "finding": "活動本身的興趣與基於個人價值的自主調節有別。"
+    },
+    {
+      "id": "A08",
+      "tier": "academic",
+      "author": "Ryan, R. M., & Deci, E. L.",
+      "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being (2000)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+      "locator": "論文摘要。",
+      "finding": "自主、勝任與關係需求；不能把服從當自主認同。"
+    },
+    {
+      "id": "A09",
+      "tier": "academic_institution",
+      "author": "CASEL",
+      "title": "What Is the CASEL Framework?",
+      "url": "https://casel.org/fundamentals-of-sel/what--is-the-casel-framework/",
+      "locator": "官方架構。",
+      "finding": "自我覺察為自身情緒、想法與價值及其行為關聯；社會覺察為他人觀點、感受及脈絡。"
+    },
+    {
+      "id": "A10",
+      "tier": "measurement_guidance",
+      "author": "Pew Research Center",
+      "title": "Writing Survey Questions",
+      "url": "https://www.pewresearch.org/writing-survey-questions/",
+      "locator": "方法指引。",
+      "finding": "問題清楚、單一、避免引導；考量年齡及社會期許。"
+    },
+    {
+      "id": "A11",
+      "tier": "measurement_guidance",
+      "author": "AERA, APA, NCME",
+      "title": "Standards for Educational and Psychological Testing (2014)",
+      "url": "https://www.testingstandards.net/",
+      "locator": "官方介紹與公開標準摘錄。",
+      "finding": "效度針對分數的特定解釋與用途；理論支持不等於新工具已有驗證。"
+    },
+    {
+      "id": "A12",
+      "tier": "measurement_guidance",
+      "author": "CASEL",
+      "title": "Making SEL Assessment Work",
+      "url": "https://casel.org/making-sel-assessment-work/",
+      "locator": "官方文章。",
+      "finding": "成長、優勢與回饋取向；不將情意作為人格診斷或高風險標籤。"
+    }
+  ]
+}

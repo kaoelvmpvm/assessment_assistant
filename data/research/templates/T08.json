@@ -1,0 +1,170 @@
+{
+  "template_id": "T08",
+  "version": "1.0",
+  "name": "特定健康行動信心自陳樣板",
+  "source_tool_name": "為愛發聲",
+  "source": {
+    "analysis_file": "T08_為愛發聲_完整分析.md",
+    "printed_pages": "223–224",
+    "location": "印刷頁221–231；原PDF頁108–118；工具頁223，規準頁224（原PDF頁110、111）。",
+    "sections": [
+      "一、原始工具資料與結構",
+      "三、核心評量構念與適用性",
+      "四、去情境化與評分機制"
+    ],
+    "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+  },
+  "purpose": "獨立蒐集具體健康行動的能力信念",
+  "primary_prototypes": [
+    "P04",
+    "P06"
+  ],
+  "auxiliary_prototypes": [
+    "P03",
+    "P05"
+  ],
+  "core_blocks": [
+    {
+      "id": "S1",
+      "label": "健康行動及情境",
+      "response_type": "stimulus",
+      "prompt": "界定〔可安全執行的具體行動〕及合理障礙。",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "label": "能力信念陳述",
+      "response_type": "statement",
+      "prompt": "每項以『即使遇到〔障礙〕，我仍能完成〔行動〕』呈現。",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "label": "逐項信心程度",
+      "response_type": "ordinal",
+      "prompt": "你有多少把握能做到？使用有明確零信心及高信心錨點的評定。",
+      "required": true
+    }
+  ],
+  "replaceable_slots": [
+    "具體健康行動",
+    "障礙與難度",
+    "情境",
+    "項目數",
+    "信心錨點",
+    "不適用及缺答標記"
+  ],
+  "default_design": "新工具建議明確0%到100%端點或序位等級；不是統計概率；原八題與20%起點不直接移用。",
+  "construct_adaptations": [
+    {
+      "construct_id": "C02",
+      "fit": "○",
+      "source_reason": "第7、8題的願意交友、陪伴可提供回應傾向線索，未測活動參與。",
+      "required_evidence": "願意提出問題、觀點或參與適切活動；若宣稱已參與，須觀察或紀錄。",
+      "adaptation": "獨立蒐集主動回應或參與意願；若目標是實際參與須另有觀察。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C06",
+      "fit": "△",
+      "source_reason": "可沿用自陳題組，改成協助行動對自己的預期好處及其程度；原把握度非利益。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "adaptation": "指定健康行動，另問個人預期利益或已感受到的效果，兩者分開。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C07",
+      "fit": "△",
+      "source_reason": "可新增各項安全協助行動面臨的阻礙及主觀困難度，不由低信心推定障礙內容。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "adaptation": "指定健康行動，另問具體內外障礙及其影響。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C08",
+      "fit": "△",
+      "source_reason": "需更換題幹與錨點為對採取指定安全協助行動的正負評價；原信心非態度。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "adaptation": "將評價對準特定健康行動本身，取得方向及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C09",
+      "fit": "○",
+      "source_reason": "第5、7、8題願意接納與陪伴可能反映關懷價值認同，但未直接評價值認同。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "adaptation": "另問單一健康價值的重要性、認同及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C12",
+      "fit": "○",
+      "source_reason": "第3、5、7、8題我會／我願意是意向措辭，但要求評「把握程度」，不能直接取得清楚的意向分數；應分列意向題及時間。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "adaptation": "另設意願欄，不能將S3信心直接轉成意向。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C15",
+      "fit": "◎",
+      "source_reason": "題首明確要求做到的把握，且第1、4、6題為能／能夠等能力語句，直接蒐集信心；第2、3、5、7、8題混合知識與意向，原總分不能當純自我效能。",
+      "required_evidence": "對能否做到特定行動的信心，可依難度蒐集。",
+      "adaptation": "S2每項只一個可做到的行動，障礙合理，S3只問信心。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C17",
+      "fit": "○",
+      "source_reason": "第1、4、5、6題涉及同理、覺察及傾聽，但評的是自認能／願意做到，非直接呈現理解他人感受的證據。",
+      "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "adaptation": "另設具體當事人觀點與需求開放欄；信心不能證明同理。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    }
+  ],
+  "excluded_constructs": [
+    "C01",
+    "C03",
+    "C04",
+    "C05",
+    "C10",
+    "C11",
+    "C13",
+    "C14",
+    "C16"
+  ],
+  "scoring_handoff": {
+    "historical_logic_and_issue": "原按讚數分級；最低有效作答與E級界線可能不相容，重建零值及缺答處理。",
+    "new_rubric_status": "pending_stage5",
+    "rule": "不得沿用原等級界線；逐條留存證據，不合併構念，不自行設定A–E。"
+  },
+  "original_example": {
+    "topic": "防止網路騷擾",
+    "stimulus": "即使朋友催促你轉傳不當訊息，仍可先停下並向可信任成人求助。",
+    "focus": "在壓力下完成指定安全行動的信心",
+    "c": "C15",
+    "status": "本專案原創示例，僅供示範，非完整學生卷"
+  },
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不得把知道、願意、覺得有用當作能做到",
+    "不得把漏答當零信心",
+    "不得鼓勵學生涉入危險現場"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
+}

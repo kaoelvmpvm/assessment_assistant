@@ -1,0 +1,207 @@
+{
+  "template_id": "T05",
+  "version": "1.0",
+  "name": "價值觀認同與多層面影響反思樣板",
+  "source_tool_name": "愛情青春夢",
+  "source": {
+    "analysis_file": "T05_愛情青春夢_完整分析.md",
+    "printed_pages": "179–180",
+    "location": "印刷頁176–192；原PDF頁63–79；工具頁179，規準頁180（原PDF頁66、67）。",
+    "sections": [
+      "一、原始工具資料與結構",
+      "三、核心評量構念與適用性",
+      "四、去情境化與評分機制"
+    ],
+    "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+  },
+  "purpose": "從價值立場理解自我及關係、社會影響",
+  "primary_prototypes": [
+    "P08",
+    "P09"
+  ],
+  "auxiliary_prototypes": [
+    "P01",
+    "P10",
+    "P07"
+  ],
+  "core_blocks": [
+    {
+      "id": "S1",
+      "label": "健康價值立場",
+      "response_type": "stimulus",
+      "prompt": "呈現多個貼近生活、各自清楚的〔價值陳述〕。",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "label": "價值認同評定",
+      "response_type": "ordinal",
+      "prompt": "你對這項價值的重要性或立場有何看法？",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "label": "多層面反思",
+      "response_type": "open",
+      "prompt": "這項立場對你的想法、感受、與他人的關係或其他相關生活面向有何影響？為什麼？",
+      "required": true
+    }
+  ],
+  "replaceable_slots": [
+    "健康議題",
+    "價值陳述",
+    "相關角色",
+    "影響層面",
+    "認同錨點",
+    "情境數量"
+  ],
+  "default_design": "原四類陳述、四級認同；可調整數量並提供不確定表達。",
+  "construct_adaptations": [
+    {
+      "construct_id": "C03",
+      "fit": "△",
+      "source_reason": "可加入在指定關係樣態中個人遭遇健康問題的機率及理由；原題不問可能性程度。",
+      "required_evidence": "個人主觀風險與自身習慣、處境或暴露因素的連結。",
+      "adaptation": "加入個人罹患可能性及自身生活依據的獨立欄。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C04",
+      "fit": "○",
+      "source_reason": "三層面影響可包含心理或社會後果，但沒有嚴重程度評定。",
+      "required_evidence": "具體後果、生活意義、主觀嚴重程度；按目標辨識深廣度。",
+      "adaptation": "加入指定後果的主觀嚴重程度及生活理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C05",
+      "fit": "△",
+      "source_reason": "以健康風險情境替換原愛情觀並新增個人可能性與嚴重性；不能由多層面敘述直接推威脅。",
+      "required_evidence": "罹患可能性與嚴重程度的整合判斷。",
+      "adaptation": "分別取得可能性和嚴重性，再蒐集整合威脅理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C06",
+      "fit": "○",
+      "source_reason": "認同及影響可能包含建立健康關係的好處，但原題未明確指向特定保護性行動。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "adaptation": "指定健康行動，另問個人預期利益或已感受到的效果，兩者分開。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C07",
+      "fit": "○",
+      "source_reason": "他人反對、外界壓力等可能揭露健康抉擇障礙，但未要求描述採取指定健康行動的困難。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "adaptation": "指定健康行動，另問具體內外障礙及其影響。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C08",
+      "fit": "△",
+      "source_reason": "認同的是愛情觀而非明確行為；可改為對採取指定健康行動的評價。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "adaptation": "將評價對準特定健康行動本身，取得方向及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C09",
+      "fit": "◎",
+      "source_reason": "四種價值觀各自直接要求認同程度及影響理由，可蒐集個人價值認同；需注意混合陳述且原規準不以正向價值方向評等。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "adaptation": "S1拆成單一健康價值，S2、S3取得認同程度與意義。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C10",
+      "fit": "○",
+      "source_reason": "不同愛情觀可引出價值衝突與比較，但未要求相互排序或在衝突中作選擇。",
+      "required_evidence": "辨識不同價值、比較、取捨及排序理由。",
+      "adaptation": "S3增設明確比較、排序與取捨理由，允許折衷。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C12",
+      "fit": "△",
+      "source_reason": "可增設在指定關係中未來願意採取何種健康行動；原題不測意向。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "adaptation": "另問未來指定時間與情境中採取特定行動的意願。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C14",
+      "fit": "△",
+      "source_reason": "可新增「為何自己願意採取指定健康行動」，區分自主價值認同與他人壓力。",
+      "required_evidence": "個人重視行動意義，且將其視為自己的選擇理由。",
+      "adaptation": "另問實踐原因，辨識自主認同、外在要求及混合動機。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C16",
+      "fit": "◎",
+      "source_reason": "要求個人認同、期待與自我層面的感受及影響，直接蒐集內在價值及自我反思證據。",
+      "required_evidence": "自身內在狀態與行為、選擇的連結。",
+      "adaptation": "S3明確自身感受、價值及行為影響。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C17",
+      "fit": "○",
+      "source_reason": "人我與社會面向可能涵蓋伴侶或重要他人的觀點，但原題要求的是對自己的影響，並非直接同理他人。",
+      "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "adaptation": "另問他人觀點、感受、需求及情境依據，容許合理差異。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    }
+  ],
+  "excluded_constructs": [
+    "C01",
+    "C02",
+    "C11",
+    "C13",
+    "C15"
+  ],
+  "scoring_handoff": {
+    "historical_logic_and_issue": "原依自我、人我、社會面向及深度；B/C/D可能重疊，需重訂。",
+    "new_rubric_status": "pending_stage5",
+    "rule": "不得沿用原等級界線；逐條留存證據，不合併構念，不自行設定A–E。"
+  },
+  "original_example": {
+    "topic": "健康心理",
+    "stimulus": "休息和完成課業都重要，但有時需要取捨。",
+    "focus": "個人健康休息價值及其生活意義",
+    "c": "C09",
+    "status": "本專案原創示例，僅供示範，非完整學生卷"
+  },
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不得用接受特定價值的方向代替反思深度",
+    "不可將多價值混在同一認同陳述",
+    "不得要求曾有私人經驗"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
+}

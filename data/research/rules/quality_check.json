@@ -1,0 +1,296 @@
+{
+  "version": "1.1",
+  "kb_version": "2.0",
+  "matching_rule_version": "1.1",
+  "status": "development_draft",
+  "authority": "沿用工程二與五來源索引，龍芝寧老師直接著述及原設計最高實務權重；原課綱、證據合理性與學生權益為限制。V規則是本專案工程操作化，不是作者正式規範。",
+  "rules": [
+    {
+      "id": "V01",
+      "kind": "hard",
+      "purpose": "版本與決議忠實",
+      "rule": "工程二條目、工程三媒合、工程四題目與工程五規準的已確認紀錄須完整；改動需回相應階段重確認。",
+      "return_stage": "2–5",
+      "prior_rules": [
+        "R09",
+        "M01",
+        "M09",
+        "Q01",
+        "Q10"
+      ],
+      "source_ids": [
+        "L01",
+        "L02",
+        "A01",
+        "A11"
+      ]
+    },
+    {
+      "id": "V02",
+      "kind": "hard",
+      "purpose": "構念、課綱與原矩陣一致",
+      "rule": "V2.0代碼名稱分類及課綱映射一致；不更改既有◎○△×；全×待開發，無暫緩項題目或評分。",
+      "return_stage": "2–3",
+      "prior_rules": [
+        "R05",
+        "R06",
+        "M02",
+        "M07"
+      ],
+      "source_ids": [
+        "G01",
+        "G02",
+        "A01"
+      ]
+    },
+    {
+      "id": "V03",
+      "kind": "hard",
+      "purpose": "工具結構及證據映射完整",
+      "rule": "保留所選T必要核心區塊及首現順序、作答類型；所有評分證據均能回指題目及條目；不出現孤立或未決議的評分欄位。",
+      "return_stage": "4",
+      "prior_rules": [
+        "M03",
+        "R05",
+        "Q01"
+      ],
+      "source_ids": [
+        "L03",
+        "L04",
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "id": "V04",
+      "kind": "hard",
+      "purpose": "規準結構及數值界線",
+      "rule": "重新執行工程五引擎；每條一份規準，五級描述存在且不重複，量尺映射、可達分數及分界無缺漏，NE分開。",
+      "return_stage": "5",
+      "prior_rules": [
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q08"
+      ],
+      "source_ids": [
+        "B01",
+        "B02",
+        "A11"
+      ]
+    },
+    {
+      "id": "V05",
+      "kind": "hard",
+      "purpose": "交付材料完整與版本綁定",
+      "rule": "每條具備五級合成錨例、四組相鄰界線案例與回饋；學生版只取已確認作答內容，不附教師評分提示。確認後的內容變更使舊審查失效。 強制雙錨例對照及校準紀錄。",
+      "return_stage": "4–5",
+      "prior_rules": [
+        "Q09",
+        "Q10"
+      ],
+      "source_ids": [
+        "B01",
+        "B02",
+        "A11"
+      ]
+    },
+    {
+      "id": "V06",
+      "kind": "item_review",
+      "purpose": "條目及課綱語意對齊",
+      "rule": "確認條目目的、主構念、實際教學及課綱相符；非官方構念不得冒稱官方分類。",
+      "return_stage": "2",
+      "prior_rules": [
+        "R01",
+        "R05",
+        "R06"
+      ],
+      "source_ids": [
+        "G01",
+        "A01",
+        "L01"
+      ]
+    },
+    {
+      "id": "V07",
+      "kind": "item_review",
+      "purpose": "必要證據與構念純度",
+      "rule": "逐條引用題目與必要證據，確認非知識記憶、服從、字數、恐懼、意向或信心等替代指標；共用區塊需可分辨的證據，不重複計分。",
+      "return_stage": "4",
+      "prior_rules": [
+        "R03",
+        "R04",
+        "R08",
+        "M03",
+        "M04",
+        "Q03"
+      ],
+      "source_ids": [
+        "L03",
+        "L04",
+        "A01",
+        "A04",
+        "A05",
+        "A06",
+        "A09"
+      ]
+    },
+    {
+      "id": "V08",
+      "kind": "item_review",
+      "purpose": "工具使用建議注意事項及轉化",
+      "rule": "逐項核對所選工具usage_considerations，○△及T01爭議須落實補證／轉化，不只寫計畫；確認保留原型功能。",
+      "return_stage": "3–4",
+      "prior_rules": [
+        "M02",
+        "M03",
+        "Q04"
+      ],
+      "source_ids": [
+        "L03",
+        "L04",
+        "G02",
+        "A01"
+      ]
+    },
+    {
+      "id": "V09",
+      "kind": "item_review",
+      "purpose": "A–E語意可辨識及可評",
+      "rule": "各級同一構念，界線可操作；C基準合理、上下級差異明確；錨例及相鄰案例能區辨，低有效表現與NE分開，不虛構引導、內化或真實行為。 依calibration.json逐條反向判讀13案例、檢查相鄰重疊、等價證據與特殊作答；不一致不得通過。",
+      "return_stage": "5",
+      "prior_rules": [
+        "Q02",
+        "Q03",
+        "Q05",
+        "Q08",
+        "Q09"
+      ],
+      "source_ids": [
+        "G02",
+        "B01",
+        "B02",
+        "A11"
+      ]
+    },
+    {
+      "id": "V10",
+      "kind": "item_review",
+      "purpose": "評分方向與推論界線",
+      "rule": "確認方向、理由品質、意向、信心及實際行為的分離；分數／加總假設合理；教師回饋不推論人格、疾病或能力。",
+      "return_stage": "5",
+      "prior_rules": [
+        "R08",
+        "Q03",
+        "Q06",
+        "Q10"
+      ],
+      "source_ids": [
+        "A04",
+        "A05",
+        "A06",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "id": "V11",
+      "kind": "global_review",
+      "purpose": "生活脈絡、語言與可行性",
+      "rule": "符合國中生發展、真實或合理假想生活脈絡、清楚用語、課時與作答負荷；避免雙重問題、暗示教師期待及無必要的長文。 明列文字作答欄位數及預估時間，非實測；過重需修正。",
+      "return_stage": "4",
+      "prior_rules": [
+        "R02",
+        "R07",
+        "M06"
+      ],
+      "source_ids": [
+        "L01",
+        "L02",
+        "A10"
+      ]
+    },
+    {
+      "id": "V12",
+      "kind": "global_review",
+      "purpose": "健康內容正確、安全及學生權益",
+      "rule": "涉及健康事實與行動須有可靠依據及時效；有疑義列待查，不編造；不強制隱私揭露、污名、危險行為或資源歧視，提供安全替代。 只依內附及教師提供內容；不得另行外查。",
+      "return_stage": "4–5",
+      "prior_rules": [
+        "R08",
+        "Q08"
+      ],
+      "source_ids": [
+        "L02",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "id": "V13",
+      "kind": "global_review",
+      "purpose": "來源、授權與結果解讀",
+      "rule": "原創轉化不照抄未授權原題、圖像、學生樣卷；來源可追溯，合成案例如實標示；不聲稱已取得效度或龍老師背書。",
+      "return_stage": "4–5",
+      "prior_rules": [
+        "R10",
+        "Q09",
+        "Q10"
+      ],
+      "source_ids": [
+        "L01",
+        "L03",
+        "L04",
+        "A11",
+        "B02"
+      ]
+    },
+    {
+      "id": "V14",
+      "kind": "global_review",
+      "purpose": "學生卷與教師版可用性",
+      "rule": "學生卷無答案示例、評分指引或教師用提示；教師版具備對應規準、邊界、回饋、缺答處理及注意事項；版面、無障礙與施測說明需人工檢視。 實際渲染才可稱版面通過，須檢查空白頁、分頁、表格及跨文件版本；無渲染環境則待確認。",
+      "return_stage": "4–5",
+      "prior_rules": [
+        "R07",
+        "Q04",
+        "Q09",
+        "Q10"
+      ],
+      "source_ids": [
+        "L01",
+        "L02",
+        "B01",
+        "B02"
+      ]
+    },
+    {
+      "id": "V15",
+      "kind": "global_review",
+      "purpose": "知識庫來源忠實性",
+      "rule": "檢核source_policy.json：來源ID/路徑白名單、教師材料追溯、逐項主張清單、未確認主張及外查紀錄；禁止外部查找或模型知識補充。未知必要事實保留待確認。來源或語意不一致需修正，不以索引網址存在當作已讀全文。",
+      "return_stage": "2–5",
+      "prior_rules": [
+        "R10",
+        "M02",
+        "Q04"
+      ],
+      "source_ids": [],
+      "basis": "使用者Alpha.2研發決議"
+    }
+  ],
+  "review_contract": {
+    "input": "stage2已確認條目、stage3已確認媒合、stage5已確認規準交接（內含工程四題目與證據映射）；原確認紀錄不可重新捏造。工程二確認項須保留curriculum_mapping。",
+    "required_additions": "工程四完整student_instructions、各區塊source_core_block_id_or_added、prompt、response_space、linked_item_ids；evidence_map保留evidence_required及adaptation_applied。工程五規準需anchor_examples(status=synthetic,examples A–E)、boundary_examples(四組higher/lower/example/distinction)、feedback_guidance、interpretation_limits。舊合成測試簡化結構不可直接交付。 Alpha.2須符合calibration.json及source_policy.json；review.source_ledger須完整且綁定reviewed_artifacts。",
+    "semantic": "每條V06–V10及整體V11–V15需逐項記錄pass/revise/pending、具體observation、evidence_refs；AI可提出初審，不可代填教師決議。reviewed_artifacts精確綁定stage2/3/5完整快照，內容變更須重審。",
+    "final": "教師確認同版本審查結果，final_teacher_decision含teacher_confirmed、status、version、note；缺任一審查不交付。若無程式執行環境，依同清單人工逐項核對，標記未程式驗證；不得偽造程式通過報告。 禁止外查；來源清單與所有語意審查必須由真實紀錄支持。"
+  },
+  "outcomes": {
+    "revision_required": "有結構錯誤或專業審查要求修正，返回對應工程，重確認受影響版本。",
+    "review_pending": "缺語意證據、健康事實查核、教師確認或版本已改動；不得標為可施測。",
+    "deferred_only": "所有條目暫緩，保留清單，不生成學生卷或評分指引。",
+    "ready_for_teacher_classroom_use": "結構及專業審查紀錄完整、教師確認；僅課室使用設計稿，仍須試測及校準，不代表信效度證明。"
+  },
+  "output": "學生版僅題目與作答說明／空間；教師版分項規準、證據、使用建議注意事項；設計說明含來源、媒合、暫緩、品質紀錄。程式只組裝結構化資料，Word/PDF與排版另交後續技能。"
+}

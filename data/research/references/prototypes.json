@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "items": [
+    {
+      "id": "P01",
+      "name_zh": "李克特式量尺",
+      "name_en": "Likert-type Scale",
+      "purpose": "提供具有順序的認同程度選項，例如非常同意至非常不同意，以蒐集學生對特定陳述的態度、信念及價值認同程度。"
+    },
+    {
+      "id": "P02",
+      "name_zh": "語意差異量表",
+      "name_en": "Semantic Differential Scale",
+      "purpose": "以具有相反意義的詞語作為量尺兩端，例如重要與不重要、愉快與不愉快，以評量學生對特定事物或健康行動的主觀評價。"
+    },
+    {
+      "id": "P03",
+      "name_zh": "數字評定量尺",
+      "name_en": "Numerical Rating Scale",
+      "purpose": "透過數字及程度錨點呈現個人主觀感受的強度，例如健康威脅感、擔憂程度、困難程度或愉悅程度。"
+    },
+    {
+      "id": "P04",
+      "name_zh": "自我效能量尺",
+      "name_en": "Self-efficacy Scale",
+      "purpose": "針對特定行動及不同難度或障礙情境，請學生評估自己能夠完成該行動的信心與把握程度。"
+    },
+    {
+      "id": "P05",
+      "name_zh": "行為意向評量",
+      "name_en": "Behavioral Intention Assessment",
+      "purpose": "透過意願、打算、計畫或未來採取行動的可能性等題項，了解學生實踐特定健康行動的傾向。"
+    },
+    {
+      "id": "P06",
+      "name_zh": "自陳問卷",
+      "name_en": "Self-report Questionnaire",
+      "purpose": "由學生自行陳述個人的感受、態度、信念、經驗或行為，以蒐集外部觀察不易直接取得的內在資訊。"
+    },
+    {
+      "id": "P07",
+      "name_zh": "情境式評量",
+      "name_en": "Scenario-based Assessment",
+      "purpose": "提供真實或模擬的生活情境，引導學生表達個人感受、價值判斷、行動選擇及可能的反應。"
+    },
+    {
+      "id": "P08",
+      "name_zh": "開放式反應評量",
+      "name_en": "Constructed-response Assessment",
+      "purpose": "不預先限定學生的回答內容，讓學生自行組織文字、語言或圖像，再依評分規準分析其想法、理由及表現。"
+    },
+    {
+      "id": "P09",
+      "name_zh": "結構式反思評量",
+      "name_en": "Structured Reflection",
+      "purpose": "透過具有組織與順序的引導問題，協助學生回顧個人經驗、體察內在感受、分析影響因素及反思自身想法。"
+    },
+    {
+      "id": "P10",
+      "name_zh": "價值澄清評量",
+      "name_en": "Values Clarification",
+      "purpose": "透過價值選擇、比較、排序、取捨與理由說明等任務，引導學生辨識自己所重視的價值，以及面對價值衝突時的選擇。"
+    },
+    {
+      "id": "P11",
+      "name_zh": "健康信念問卷",
+      "name_en": "Health Belief Questionnaire",
+      "purpose": "依據健康信念模式設計題項，評量學生的自覺罹患性、自覺嚴重性、自覺利益、自覺障礙及其他相關健康信念。"
+    },
+    {
+      "id": "P12",
+      "name_zh": "行為與反思紀錄",
+      "name_en": "Behavior and Reflection Log",
+      "purpose": "透過跨時間的生活紀錄及自我反思，蒐集學生的健康行動、內在感受、實踐障礙、態度變化及持續實踐情形。"
+    }
+  ]
+}

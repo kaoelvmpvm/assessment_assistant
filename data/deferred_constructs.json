@@ -1,0 +1,69 @@
+[
+  {
+    "construct_id": "C01",
+    "name": "接受與關注",
+    "domain": "健康覺察",
+    "kind": "deferred",
+    "criterion": "等待既有工具開發",
+    "level_descriptions": null,
+    "limits": "保留條目，不產生評分。",
+    "required_evidence": "主動想了解的面向與理由；如對應2a-IV-1，須涵蓋適切的本土、國際現況及趨勢。",
+    "source_ids": [
+      "G01",
+      "A01",
+      "A02",
+      "A03",
+      "L01",
+      "B01",
+      "B02",
+      "A11"
+    ],
+    "status": "waiting_for_development",
+    "reason": "原始矩陣全為×，保留構念但不自動出卷或計分"
+  },
+  {
+    "construct_id": "C11",
+    "name": "價值內化",
+    "domain": "健康正向態度",
+    "kind": "deferred",
+    "criterion": "等待既有工具開發",
+    "level_descriptions": null,
+    "limits": "不以單節作答推論價值內化；不產生評分。",
+    "required_evidence": "跨時間、跨可比情境的行動與自我反思，顯示原則穩定引導選擇。",
+    "source_ids": [
+      "G01",
+      "A01",
+      "A02",
+      "A03",
+      "L02",
+      "A11",
+      "B01",
+      "B02"
+    ],
+    "status": "waiting_for_development",
+    "reason": "原始矩陣全為×，保留構念但不自動出卷或計分"
+  },
+  {
+    "construct_id": "C13",
+    "name": "內在動機",
+    "domain": "健康正向態度",
+    "kind": "deferred",
+    "criterion": "等待既有工具開發",
+    "level_descriptions": null,
+    "limits": "不產生評分。",
+    "required_evidence": "活動本身的樂趣、好奇、興趣。",
+    "source_ids": [
+      "G01",
+      "A01",
+      "A02",
+      "A07",
+      "A08",
+      "L01",
+      "B01",
+      "B02",
+      "A11"
+    ],
+    "status": "waiting_for_development",
+    "reason": "原始矩陣全為×，保留構念但不自動出卷或計分"
+  }
+]

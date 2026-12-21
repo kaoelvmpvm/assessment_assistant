@@ -1,0 +1,1362 @@
+[
+  {
+    "topicId": "Aa",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C03",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C04",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C05",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C06",
+    "tier": "priority",
+    "description": "體會維持健康生活的益處",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C07",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C08",
+    "tier": "priority",
+    "description": "評價尊重長者自主的行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C09",
+    "tier": "priority",
+    "description": "認同老年人的尊嚴與自主",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C10",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C12",
+    "tier": "priority",
+    "description": "願意採取指定的友善關懷行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C14",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C15",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C16",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C17",
+    "tier": "priority",
+    "description": "理解長者生活感受與需求",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C03",
+    "tier": "priority",
+    "description": "察覺自身步行交通風險",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C04",
+    "tier": "priority",
+    "description": "體察事故對生活的影響",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C05",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C06",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C07",
+    "tier": "priority",
+    "description": "辨識安全通行的困難或支持條件",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C08",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C09",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C10",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C12",
+    "tier": "priority",
+    "description": "願意採取指定安全通行行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C14",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C15",
+    "tier": "priority",
+    "description": "對指定安全行動的把握",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C16",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C17",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C03",
+    "tier": "priority",
+    "description": "察覺自己遇到不安全用藥情境的可能性",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C04",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C05",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C06",
+    "tier": "priority",
+    "description": "體會向適當專業人員確認用藥資訊的益處",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C07",
+    "tier": "priority",
+    "description": "辨識採取指定安全行動的條件",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C08",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C09",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C10",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C12",
+    "tier": "priority",
+    "description": "願意採取指定安全行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C14",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C15",
+    "tier": "priority",
+    "description": "對詢問或求助的把握",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C16",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C17",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C03",
+    "tier": "priority",
+    "description": "察覺自身暴露相關健康風險",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C04",
+    "tier": "priority",
+    "description": "體察空氣污染對生活的影響",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C05",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C06",
+    "tier": "priority",
+    "description": "體會適切防護行動的益處",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C07",
+    "tier": "priority",
+    "description": "辨識防護行動的條件",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C08",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C09",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C10",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C12",
+    "tier": "priority",
+    "description": "願意採取指定防護行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C14",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C15",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C16",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C17",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C03",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C04",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C05",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C06",
+    "tier": "priority",
+    "description": "體會適切姿勢調整的個人益處",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C07",
+    "tier": "priority",
+    "description": "辨識調整姿勢的困難與支持條件",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C08",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C09",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C10",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C12",
+    "tier": "priority",
+    "description": "願意採取指定調整行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C14",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C15",
+    "tier": "priority",
+    "description": "對執行指定調整行動的把握",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C16",
+    "tier": "priority",
+    "description": "察覺自身姿勢、身體感受及生活習慣",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C17",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C03",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C04",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C05",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C06",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C07",
+    "tier": "priority",
+    "description": "辨識調適或求助的條件",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C08",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C09",
+    "tier": "priority",
+    "description": "認同尊重成長差異的價值",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C10",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C12",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C14",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C15",
+    "tier": "priority",
+    "description": "對指定安全調適或求助行動的把握",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C16",
+    "tier": "priority",
+    "description": "察覺自身身心感受與生活需求",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C17",
+    "tier": "priority",
+    "description": "理解他人成長過程的感受與需求",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C03",
+    "tier": "priority",
+    "description": "察覺自己遇到食品安全問題的可能性",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C04",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C05",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C06",
+    "tier": "priority",
+    "description": "體會指定安全選購或保存行動的利益",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C07",
+    "tier": "priority",
+    "description": "辨識安全行動的困難及支持條件",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C08",
+    "tier": "priority",
+    "description": "評價具體食品安全行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C09",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C10",
+    "tier": "priority",
+    "description": "比較安全、價格及便利等價值",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C12",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C14",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C15",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C16",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C17",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C03",
+    "tier": "priority",
+    "description": "察覺自己受不實或誤導健康廣告影響的可能性",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C04",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C05",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C06",
+    "tier": "priority",
+    "description": "體會查證健康產品資訊的益處",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C07",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C08",
+    "tier": "priority",
+    "description": "評價查證後再選購的行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C09",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C10",
+    "tier": "priority",
+    "description": "比較健康、價格、同儕流行等價值",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C12",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C14",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C15",
+    "tier": "priority",
+    "description": "對指定查證行動的把握",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C16",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C17",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C03",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C04",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C05",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C06",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C07",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C08",
+    "tier": "priority",
+    "description": "評價善待自己的具體行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C09",
+    "tier": "priority",
+    "description": "認同尊重個人差異及自我價值",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C10",
+    "tier": "priority",
+    "description": "比較外界期待與個人價值",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C12",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C14",
+    "tier": "priority",
+    "description": "基於個人認同採取指定自我關懷行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C15",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C16",
+    "tier": "priority",
+    "description": "察覺自身感受、需求與自我看法",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C17",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C01",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C02",
+    "tier": "exploratory",
+    "description": "Beta 0.2 新增自陳參與／回應意願候選；非 KB08 推薦，須教師確認，不評實際參與。",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C03",
+    "tier": "priority",
+    "description": "察覺本人遭遇傳染病相關健康風險的可能性",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C04",
+    "tier": "priority",
+    "description": "體察疾病對生活的影響",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C05",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C06",
+    "tier": "priority",
+    "description": "體會指定預防行動的益處",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C07",
+    "tier": "priority",
+    "description": "辨識採取預防行動的條件",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C08",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C09",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C10",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C11",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C12",
+    "tier": "priority",
+    "description": "願意採取指定預防行動",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C13",
+    "tier": "deferred",
+    "description": "無既有適配工具，暫緩計分與出卷",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "blocked_no_tool"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C14",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C15",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C16",
+    "tier": "exploratory",
+    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
+    "moduleStatus": "exploration_only"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C17",
+    "tier": "extended",
+    "description": "KB08 延伸候選，需教師確認條目",
+    "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  }
+]

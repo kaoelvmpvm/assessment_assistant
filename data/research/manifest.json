@@ -1,0 +1,170 @@
+[
+  {
+    "source_kb": "KB01.txt",
+    "path": "references/constructs.json",
+    "git_blob_sha": "5446ab658ff5f9c1c841b9098f7d156e1745e753",
+    "sha256": "27c75e0c3754d0e3d7044a9ab0ef40567e73adddc340b576d68dc2c1d07a7bdc"
+  },
+  {
+    "source_kb": "KB01.txt",
+    "path": "references/curriculum.json",
+    "git_blob_sha": "8236979b9da08966262f754e2d3e1bf6db39c4fb",
+    "sha256": "2bf01228ac46c283d444a9c2f23829e802032838b2f9fa2c88bf353d81e02431"
+  },
+  {
+    "source_kb": "KB01.txt",
+    "path": "rules/item_generation.json",
+    "git_blob_sha": "c2bc35e44de78396502a276bcf5cac3bd82a6e7a",
+    "sha256": "b9df8f2f3f8f60847974896cb7c6f7f1e802f7483cf03deb58e7c083cfd83c1e"
+  },
+  {
+    "source_kb": "KB02.txt",
+    "path": "references/matching_matrix.json",
+    "git_blob_sha": "d8cb0b942fdbbd448ab6f3bb4262223f52977b1e",
+    "sha256": "ecdbee966b6ff0d1fef808c8c3863b12f36d45dc0f8db03457ec50a034d917c8"
+  },
+  {
+    "source_kb": "KB02.txt",
+    "path": "rules/tool_matching.json",
+    "git_blob_sha": "5c444252495f2ff4d241c4a0eaffe23cae9e138d",
+    "sha256": "88312bc7f87efee2e806506720f5c92e5f0b3fab2b65724bfd243ed65f175b29"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "references/assessment_tools.json",
+    "git_blob_sha": "23392fcd063a24ddd08a8b7fef4e2bbec2473ba3",
+    "sha256": "89073bfd54988a1e300c6db5ccb2a1b70d3e2ecd8f90e2aec6d9453ae1dc8fec"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "references/prototypes.json",
+    "git_blob_sha": "1bd075db2c1960cd9d0fef0d143e8d58a304432c",
+    "sha256": "c04d8d4ce58e336902a67308962a5acc6d72b5e397b348d5a8b2acfd75335836"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T01.json",
+    "git_blob_sha": "1eda3fce533a27ccd92e4c38733a330ec09e57ee",
+    "sha256": "8d2237b156f42983b1e5a016edeef42d333091d73a57d895aedda0ba290bf480"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T02.json",
+    "git_blob_sha": "c19c6371b09c3870f8a84e8c946cd38a65b60ce2",
+    "sha256": "b2c8aa0d55a95872ffe8e6a40f92e1a8a1dcd284df59530f94a414f7f9d20598"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T03.json",
+    "git_blob_sha": "95f2540b2770a4e989f7643800875ffa62e5d60a",
+    "sha256": "5cd7713e003749da0f3bf3c2c5672eed6cf89cca6b660838ad045488f216cb15"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T04.json",
+    "git_blob_sha": "4961875403a016c9fbfde6e37fc90bdb6213ca03",
+    "sha256": "94203cc4ff183036c83ba21dcaa1bfcd3c7e4e12b5b7caad7f50b9d5c1fecd75"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T05.json",
+    "git_blob_sha": "5e82bb5e64837c4d76b6aada7a53e7d0cde5fee2",
+    "sha256": "d17c08bc8e21f327ab5be3d750c3043e3fc74e7794493cd67e260e75ba035be0"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T06.json",
+    "git_blob_sha": "6f458f186115bd7a7abec3c227b647dc93a83714",
+    "sha256": "76f31a1f3ef197d7525001564686f3939ae593a120d7f98fffba9f409465616a"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T07.json",
+    "git_blob_sha": "6c6265ed84f64d4214a1fb7afbedb795f1213399",
+    "sha256": "ad2f060af50a34f252eb2304ea816ac2a12280d8f111cc2bc2ab14d042833185"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T08.json",
+    "git_blob_sha": "46f92f6d8d81f2a6f210ba7b1c15f0c57e0ced1e",
+    "sha256": "56e677455123490b2080d6abdde2faf0c0b72ecf9c343c07838580fcca936bdb"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T09.json",
+    "git_blob_sha": "0d3d19826855c54dcc6215fdd27437d392a4067b",
+    "sha256": "3c23b75c14b1e06e7a62a8bd4feb8b0ab05b39f10cd9594c022b4d68791858d8"
+  },
+  {
+    "source_kb": "KB03.txt",
+    "path": "templates/T10.json",
+    "git_blob_sha": "c8d99b391aba96e89d5ce6f79a7d01a1aa994b14",
+    "sha256": "b07708a12ce208ae2771941ee409da7e7c5e1a8548cfe56798e5ad2967fd6f7b"
+  },
+  {
+    "source_kb": "KB04.txt",
+    "path": "rubrics/construct_profiles.json",
+    "git_blob_sha": "5ab935dbf4cc5dc75f988a9526c095593fcdeec8",
+    "sha256": "aea7d00014ea1b2d46fef02e459db6a702629c2ca23a42b10f729330f8730ee7"
+  },
+  {
+    "source_kb": "KB04.txt",
+    "path": "rubrics/tool_schemes.json",
+    "git_blob_sha": "86746b9c469e586a9aa0445e0ba63f3aa5ca25ca",
+    "sha256": "16ce7b0fc8e0bcacc8763f3f728efc9e9eafc60a4df51f6172299d91e6ec63d0"
+  },
+  {
+    "source_kb": "KB04.txt",
+    "path": "rubrics/anchor_examples.json",
+    "git_blob_sha": "e402a9ac77ae2fac2af94c3618b3a3de65ec059c",
+    "sha256": "b679af4842547f05de427b99a671f4936ddd5a5c7cc62417c099d01a2c88f4f0"
+  },
+  {
+    "source_kb": "KB04.txt",
+    "path": "rules/scoring_generation.json",
+    "git_blob_sha": "380b57bae92fb704ff5a6adc71c2d330c2e4641e",
+    "sha256": "557ea3f0777a89fb2cd7ebec9d21b8158977af19eec452540ec69d36c46407f6"
+  },
+  {
+    "source_kb": "KB04.txt",
+    "path": "rules/calibration.json",
+    "git_blob_sha": "4ccbd055a944286fe459486e567d92ba4e857aff",
+    "sha256": "683601cffa75738b687a1f467f673d9f3a420a1f654386197ad2bea814eb77ee"
+  },
+  {
+    "source_kb": "KB04.txt",
+    "path": "rules/scoring_sources.json",
+    "git_blob_sha": "dd0a4363f9647e38ccb2e2fcb6f27cd612af36f6",
+    "sha256": "ea0f90b148e4eec21ab18c4468690318f1a4074e0cdf14f1948d21d0183e3bbf"
+  },
+  {
+    "source_kb": "KB05.txt",
+    "path": "rules/template_generation.json",
+    "git_blob_sha": "31268e021dc0e33f1a48e3bc67fbb661b0252c20",
+    "sha256": "1f8d8706fe8c2c38e9ba2f5e76341562d10b84e949121001fb90fa4492a9fc12"
+  },
+  {
+    "source_kb": "KB05.txt",
+    "path": "rules/quality_check.json",
+    "git_blob_sha": "ca7f7bd58e8d239cde9821101633f61ed2595e2e",
+    "sha256": "d9c0548a93f88ce976ef44e3717f586a416fb8147550c50dba0d48481ebe8760"
+  },
+  {
+    "source_kb": "KB05.txt",
+    "path": "rules/source_policy.json",
+    "git_blob_sha": "872a4e4375448e5e5a6b7b6c2cb939c541580d80",
+    "sha256": "52eedcdfbf5ed446faaef5e589c97154a7304af7546d3db40ecc80624d8de985"
+  },
+  {
+    "source_kb": "KB05.txt",
+    "path": "rules/item_generation_sources.json",
+    "git_blob_sha": "564f671015f5e56551ec6f37a03f796884f60818",
+    "sha256": "9d4890635f7ca5ff0661aa38ca61cfafa093919499c9d593b2bbc88a39e146b3"
+  },
+  {
+    "source_kb": "KB05.txt",
+    "path": "references/manifest.json",
+    "git_blob_sha": "3b29514592de55a5358372787c9267f6441def21",
+    "sha256": "c81bab36170ea25aff2a450b88d979ec6a350914a3b8df10791427b019b22919"
+  }
+]

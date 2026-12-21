@@ -1,0 +1,196 @@
+{
+  "template_id": "T09",
+  "version": "1.0",
+  "name": "情境關懷表達與協助意向樣板",
+  "source_tool_name": "扭轉霸凌",
+  "source": {
+    "analysis_file": "T09_扭轉霸凌_完整分析.md",
+    "printed_pages": "234–235",
+    "location": "印刷頁232–239；原PDF頁119–126；工具頁234，規準頁235（原PDF頁121、122）。",
+    "sections": [
+      "一、原始工具資料與結構",
+      "三、核心評量構念與適用性",
+      "四、去情境化與評分機制"
+    ],
+    "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+  },
+  "purpose": "由受影響者處境引出關懷及安全協助意向",
+  "primary_prototypes": [
+    "P07",
+    "P08"
+  ],
+  "auxiliary_prototypes": [
+    "P05"
+  ],
+  "core_blocks": [
+    {
+      "id": "S1",
+      "label": "受影響者處境",
+      "response_type": "stimulus",
+      "prompt": "以〔受影響者的生活情境〕呈現其處境，不使用真實同學個資。",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "label": "關懷表達",
+      "response_type": "open",
+      "prompt": "你認為對方可能有什麼感受或需求？你想如何回應他？",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "label": "具體安全協助",
+      "response_type": "open",
+      "prompt": "如果遇到類似情境，你願意採取什麼安全的協助方式？可說明限制或求助選擇。",
+      "required": true
+    }
+  ],
+  "replaceable_slots": [
+    "健康事件",
+    "角色",
+    "關懷價值",
+    "可行安全協助",
+    "情境／答題空間",
+    "未來脈絡"
+  ],
+  "default_design": "原一情境、關懷欄與多個協助欄；不以方法數越多越佳。",
+  "construct_adaptations": [
+    {
+      "construct_id": "C02",
+      "fit": "○",
+      "source_reason": "Q2的助人行動可顯示假想回應傾向，但不測實際參與或活動意願程度。",
+      "required_evidence": "願意提出問題、觀點或參與適切活動；若宣稱已參與，須觀察或紀錄。",
+      "adaptation": "獨立蒐集主動回應或參與意願；若目標是實際參與須另有觀察。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C04",
+      "fit": "○",
+      "source_reason": "Q1關懷可能提受霸凌者心理影響，但沒有學生對自身健康問題嚴重程度的明確評定；只是間接線索。",
+      "required_evidence": "具體後果、生活意義、主觀嚴重程度；按目標辨識深廣度。",
+      "adaptation": "加入指定後果的主觀嚴重程度及生活理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C06",
+      "fit": "△",
+      "source_reason": "可加問採取安全協助行動對自己有何利益，原題僅要求方法。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "adaptation": "指定健康行動，另問個人預期利益或已感受到的效果，兩者分開。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C07",
+      "fit": "△",
+      "source_reason": "可加問旁觀者想協助時的同儕壓力、害怕報復等個人障礙；原題不問。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "adaptation": "指定健康行動，另問具體內外障礙及其影響。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C08",
+      "fit": "○",
+      "source_reason": "關懷語言與協助方法可能反映反霸凌的正向態度，但不是對採取特定行動的明確正負評價。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "adaptation": "將評價對準特定健康行動本身，取得方向及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C09",
+      "fit": "○",
+      "source_reason": "Q1要求以同理尊重友善為基礎，可見價值表達；因已指定應說什麼，不等於獨立的價值認同程度。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "adaptation": "另問單一健康價值的重要性、認同及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C10",
+      "fit": "△",
+      "source_reason": "可加入安全、同儕關係與關懷等衝突，要求排序及理由。",
+      "required_evidence": "辨識不同價值、比較、取捨及排序理由。",
+      "adaptation": "設合理價值衝突，另問比較、排序、取捨及理由，容許折衷。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C12",
+      "fit": "◎",
+      "source_reason": "Q2直接要求假想情境下自己會如何協助，具條件性行動意向證據；因原規準也可能獎勵知道方法，宜增明確願意採取的程度，不能推實際行動。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "adaptation": "S3明確擬採取安全行動、意願與時間脈絡。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C14",
+      "fit": "△",
+      "source_reason": "若需測自主動機，另問願意協助的原因及是否出於自身認同，而非外在要求。",
+      "required_evidence": "個人重視行動意義，且將其視為自己的選擇理由。",
+      "adaptation": "另問實踐原因，辨識自主認同、外在要求及混合動機。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C15",
+      "fit": "○",
+      "source_reason": "Q2「可以做到」有主觀可行性線索，但不要求信心及障礙下完成能力的判斷；列方法數非自我效能。",
+      "required_evidence": "對能否做到特定行動的信心，可依難度蒐集。",
+      "adaptation": "另設具體安全行動及障礙的信心欄。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C17",
+      "fit": "◎",
+      "source_reason": "Q1明確要求同理、尊重、友善的關懷語言，直接提供情境中的社會覺察表達證據；非內在同理程度的完整量尺。",
+      "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "adaptation": "S2蒐集觀點取替、感受及需求依據，不只善意口號。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    }
+  ],
+  "excluded_constructs": [
+    "C01",
+    "C03",
+    "C05",
+    "C11",
+    "C13",
+    "C16"
+  ],
+  "scoring_handoff": {
+    "historical_logic_and_issue": "原關懷語言與方法數聯合判定，A空白，特殊組合及安全性待新規準。",
+    "new_rubric_status": "pending_stage5",
+    "rule": "不得沿用原等級界線；逐條留存證據，不合併構念，不自行設定A–E。"
+  },
+  "original_example": {
+    "topic": "友善校園",
+    "stimulus": "同學因口吃在分組報告時被嘲笑。",
+    "focus": "理解處境與關懷態度",
+    "c": "C17",
+    "status": "本專案原創示例，僅供示範，非完整學生卷"
+  },
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不可用協助方法數推論信心",
+    "不強迫實際揭露受害或獨自介入危險",
+    "不得補寫原空白A欄"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
+}

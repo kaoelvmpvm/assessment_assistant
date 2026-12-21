@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "label": "評分校準與特殊作答",
+  "rules": [
+    "依學生實際作答欄位生成五級完整合成錨例；若僅片段則明示其餘欄位相同，不把片段冒稱完整樣卷。",
+    "四組AB/BC/CD/DE每組均有higher_example、lower_example兩個不同真實可辨識的合成作答及distinction，不可只有判斷原則。",
+    "先隱去原指定等級，再依規準逐一判讀五級錨例及八個相鄰案例（共13個判讀紀錄）；逐一記錄case_id、expected_grade、observed_grade、rationale。另由教師共同校準；AI自我反向判讀非盲測獨立評分。",
+    "相鄰重疊反例：以短而充分與長而空泛作答、同等證據不同用語檢查不依篇幅；若同一份作答符合兩級或判讀不一致，返回工程五修正再確認。",
+    "等價證據：C03低風險、C04低嚴重性、C07無明顯障礙、C16準時就寢或其他健康行為均有可能高級。對C07 A/B明列無障礙等價規準及錨例，C–E亦明列等價路徑。C06低預期利益但有合理分析不自動低級。方向類C08/C09/C12及信心C15依目標方向與程度評，不將低認同強改高分；特殊情境與資源條件分開。",
+    "每條須有特殊作答測試：最低有效表現E、缺答/拒答、無法辨識或只有不足以評量目標的圈選、矛盾作答；適用時加等價條件及假想經驗。若單一程度量尺正是目標證據，完整選項可評，不一律因沒有理由判證據不足。",
+    "每條以實際問到的證據為準，不要求未問到的條件、行為或隱私作高級必要條件。禁止『優異／不足／落後』等固定學生標籤；五級以A–E及任務專屬表現描述。",
+    "相近多構念時以一個共同生活事件逐條說明不同評量證據，不跨構念加總。"
+  ],
+  "contract": {
+    "boundary_examples": "四筆higher/lower/higher_example/lower_example/distinction；example保留供相容（可等於higher_example）",
+    "reverse_review": "13筆 case_id=A/B/C/D/E、AB_high/AB_low/BC_high/BC_low/CD_high/CD_low/DE_high/DE_low；expected_grade由程式依ID推導；observed_grade、rationale；每筆一致才可通過結構檢查",
+    "stress_tests": "至少 low_valid, missing, insufficient, contradiction 四類，各type,example,decision,rationale；等價構念C03/C04/C06/C07/C16另有equivalent_condition，C07須另有A/B無障礙案例與A–E雙路徑文字。",
+    "disclosure": "程式僅驗證欄位與紀錄一致，語意與獨立校準待教師確認。"
+  }
+}

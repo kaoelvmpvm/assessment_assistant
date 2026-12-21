@@ -1,0 +1,205 @@
+{
+  "template_id": "T06",
+  "version": "1.0",
+  "name": "情境行為認同與健康要素辨識樣板",
+  "source_tool_name": "為愛表述",
+  "source": {
+    "analysis_file": "T06_為愛表述_完整分析.md",
+    "printed_pages": "195–196",
+    "location": "印刷頁193–205；原PDF頁80–92；工具頁195，規準頁196（原PDF頁82、83）。",
+    "sections": [
+      "一、原始工具資料與結構",
+      "三、核心評量構念與適用性",
+      "四、去情境化與評分機制"
+    ],
+    "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+  },
+  "purpose": "從具體行為認同及理由辨識健康要素與他人觀點",
+  "primary_prototypes": [
+    "P07",
+    "P08"
+  ],
+  "auxiliary_prototypes": [
+    "P01",
+    "P09"
+  ],
+  "core_blocks": [
+    {
+      "id": "S1",
+      "label": "具體行為情境",
+      "response_type": "stimulus",
+      "prompt": "呈現數個涉及〔角色與行為〕的生活互動。",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "label": "行為認同程度",
+      "response_type": "ordinal",
+      "prompt": "你如何評價情境中的這個具體行為？",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "label": "理由與觀點",
+      "response_type": "open",
+      "prompt": "你為什麼這樣想？當事人可能有什麼感受或需求？你從哪裡判斷？",
+      "required": true
+    }
+  ],
+  "replaceable_slots": [
+    "健康議題",
+    "角色及具體行為",
+    "情境數量",
+    "認同錨點",
+    "健康要素及操作定義"
+  ],
+  "default_design": "原七情境、五級認同，教師依情意條目挑選相關健康要素，不強制四種原要素。",
+  "construct_adaptations": [
+    {
+      "construct_id": "C03",
+      "fit": "△",
+      "source_reason": "若要測個人遭遇指定健康風險的可能性，可更換情境並增加機率提問；追求行為認同並非風險評估。",
+      "required_evidence": "個人主觀風險與自身習慣、處境或暴露因素的連結。",
+      "adaptation": "加入個人罹患可能性及自身生活依據的獨立欄。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C04",
+      "fit": "○",
+      "source_reason": "責任面向可能提到法律、人際或心理後果，但未評其嚴重程度。",
+      "required_evidence": "具體後果、生活意義、主觀嚴重程度；按目標辨識深廣度。",
+      "adaptation": "加入指定後果的主觀嚴重程度及生活理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C05",
+      "fit": "△",
+      "source_reason": "可設自身風險與後果兩種評定，原題沒有整合威脅證據。",
+      "required_evidence": "罹患可能性與嚴重程度的整合判斷。",
+      "adaptation": "分別取得可能性和嚴重性，再蒐集整合威脅理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C06",
+      "fit": "○",
+      "source_reason": "理由可能說明尊重及適切表達的好處，未直接問採取健康表達的自覺利益。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "adaptation": "指定健康行動，另問個人預期利益或已感受到的效果，兩者分開。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C07",
+      "fit": "○",
+      "source_reason": "同儕慫恿與過度追求可能引出健康表達障礙，但原題未問自己做到尊重時的困難。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "adaptation": "指定健康行動，另問具體內外障礙及其影響。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C08",
+      "fit": "◎",
+      "source_reason": "直接評定七個追求行為的認同程度並寫理由，可取得行為態度方向；需指定健康行動、勿將不健康行為的反對一律當量尺總分。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "adaptation": "S2指定單一健康行動、S3說明個人評價理由。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C09",
+      "fit": "○",
+      "source_reason": "理由可表達尊重、責任等價值的肯定，但評的是行為認同及要素數，不一定是對價值本身的認同程度。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "adaptation": "另問單一健康價值的重要性、認同及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C10",
+      "fit": "△",
+      "source_reason": "可在情境中加設喜歡對方與尊重界線的衝突，要求排序或取捨。",
+      "required_evidence": "辨識不同價值、比較、取捨及排序理由。",
+      "adaptation": "設合理價值衝突，另問比較、排序、取捨及理由，容許折衷。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C12",
+      "fit": "△",
+      "source_reason": "可要求若是追求者，未來願意改採何種指定健康表達行動；原題未直接問。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "adaptation": "另問未來指定時間與情境中採取特定行動的意願。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C14",
+      "fit": "△",
+      "source_reason": "可加問願意尊重對方界線的理由是否為自主認同，而非壓力；原題僅問評價原因。",
+      "required_evidence": "個人重視行動意義，且將其視為自己的選擇理由。",
+      "adaptation": "另問實踐原因，辨識自主認同、外在要求及混合動機。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C16",
+      "fit": "○",
+      "source_reason": "要求個人認同與原因，可能反映自身想法；但規準重點在四項情感要素，未直接評自身感受如何影響行為。",
+      "required_evidence": "自身內在狀態與行為、選擇的連結。",
+      "adaptation": "另問內在情緒、想法或價值如何影響自身選擇。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C17",
+      "fit": "◎",
+      "source_reason": "關懷、了解、尊重明確要求關注他人感受、意願與觀點，直接支持情境中的社會覺察；不等同實際同理行為。",
+      "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "adaptation": "S3必須提供他人觀點、需求與情境依據，不能只寫尊重。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    }
+  ],
+  "excluded_constructs": [
+    "C01",
+    "C02",
+    "C11",
+    "C13",
+    "C15"
+  ],
+  "scoring_handoff": {
+    "historical_logic_and_issue": "原依健康要素涵蓋分級；要素交疊及無理由缺答需重訂。",
+    "new_rubric_status": "pending_stage5",
+    "rule": "不得沿用原等級界線；逐條留存證據，不合併構念，不自行設定A–E。"
+  },
+  "original_example": {
+    "topic": "月經健康",
+    "stimulus": "同學注意到另一位同學需要生理用品，考慮以不同方式提供協助。",
+    "focus": "當事人可能的感受、需求與尊重",
+    "c": "C17",
+    "status": "本專案原創示例，僅供示範，非完整學生卷"
+  },
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不得以理由中出現關鍵詞自動判定健康要素",
+    "不得將認同選項加總為社會覺察",
+    "不能把他人感受說成確定事實"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
+}

@@ -1,0 +1,347 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "template_id": "T01",
+      "name": "質性廣深度",
+      "default_method": "holistic_or_analytic",
+      "logic": "內在想法與生活影響分開編碼，以關聯性、具體性及深度為主；面向覆蓋依條目事前決定。",
+      "warning": "選項方向獨立保留；原A級與其他等級可能重疊。",
+      "evidence_blocks": "S3、S4",
+      "source": {
+        "analysis_file": "T1_天使與惡魔_完整分析.md",
+        "printed_pages": "116–117",
+        "location": "工具頁116、規準頁117；原分析指向印刷頁114–117",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不可將主觀評價直接加總為自我覺察分數",
+        "不可用對邀約的好壞評價代替對健康行動的態度",
+        "不可強制生理心理社會每面向都出現"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原工具重視內容面向與深度，A/B/C條件可能交疊；新規準另建。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02",
+        "L03"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T02",
+      "name": "分項分析",
+      "default_method": "analytic",
+      "logic": "按反應、因應與效果、來源及意義逐項定義證據；只有同構念且合理的分項才可合計。",
+      "warning": "程度圈數不是題分；原0–12及其門檻不移用。",
+      "evidence_blocks": "S2–S5",
+      "source": {
+        "analysis_file": "T02_壓力與我_完整分析.md",
+        "printed_pages": "135–136",
+        "location": "印刷頁132–148；原PDF頁19–35；工具頁135，規準頁136（原PDF頁22、23）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不可把壓力小、效果高視為覺察高",
+        "不可把回顧策略效果當自我效能",
+        "不要求公開敏感經驗"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原四題分項計分偏重完整性；程度圈數非題分，缺答及零值需分開。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T03",
+      "name": "理由品質與多面向覺察",
+      "default_method": "analytic",
+      "logic": "分別記現況、可能性、嚴重性與理由；C05另記整合判斷。",
+      "warning": "高風險或高嚴重感不加分；缺勾不自動E。",
+      "evidence_blocks": "S1、S2、S4及新增整合欄",
+      "source": {
+        "analysis_file": "T03_眼疾與人生_完整分析.md",
+        "printed_pages": "152",
+        "location": "印刷頁149–163；原PDF頁36–50；工具頁152，規準頁152（原PDF頁39、39）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得要求病史或推論醫療診斷",
+        "不得將風險高、後果恐懼高直接當覺察高",
+        "不得任意相乘罹患性與嚴重性"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原以勾選及理由深廣度判定，深度及漏答界線待工程五校正。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T04",
+      "name": "理由面向與態度方向",
+      "default_method": "analytic",
+      "logic": "C16理由關聯與面向品質；C08方向與理由各列，不混為總分。",
+      "warning": "原A欄留白，保留歷史疑義；不依句數評分。",
+      "evidence_blocks": "S2、S3",
+      "source": {
+        "analysis_file": "T04_味覺之旅_完整分析.md",
+        "printed_pages": "167",
+        "location": "印刷頁164–175；原PDF頁51–62；工具頁167，規準頁167（原PDF頁54、54）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得將五點選項直接當覺察總分",
+        "理由句數不等於面向數",
+        "不可補寫原本空白A級"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原依理由面向覆蓋及完成情況，A欄留白；C08方向與C16覺察分開。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02",
+        "L04"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T05",
+      "name": "價值認同及多層面反思",
+      "default_method": "analytic",
+      "logic": "價值認同方向與自我／人我／社會的反思品質分開，按選定構念評。",
+      "warning": "深度要有可辨識例；原B/C/D重疊需重新定義。",
+      "evidence_blocks": "S2、S3",
+      "source": {
+        "analysis_file": "T05_愛情青春夢_完整分析.md",
+        "printed_pages": "179–180",
+        "location": "印刷頁176–192；原PDF頁63–79；工具頁179，規準頁180（原PDF頁66、67）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得用接受特定價值的方向代替反思深度",
+        "不可將多價值混在同一認同陳述",
+        "不得要求曾有私人經驗"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原依自我、人我、社會面向及深度；B/C/D可能重疊，需重訂。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T06",
+      "name": "健康要素編碼",
+      "default_method": "analytic",
+      "logic": "先定義各要素及典型、邊界、反例；C17依觀點理解與關懷證據，C08評方向。",
+      "warning": "不靠關鍵字、避免同義重複計數；原等級界線不移用。",
+      "evidence_blocks": "S2、S3",
+      "source": {
+        "analysis_file": "T06_為愛表述_完整分析.md",
+        "printed_pages": "195–196",
+        "location": "印刷頁193–205；原PDF頁80–92；工具頁195，規準頁196（原PDF頁82、83）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得以理由中出現關鍵詞自動判定健康要素",
+        "不得將認同選項加總為社會覺察",
+        "不能把他人感受說成確定事實"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原依健康要素涵蓋分級；要素交疊及無理由缺答需重訂。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T07",
+      "name": "雙軸一致性",
+      "default_method": "separate_profile",
+      "logic": "各列記價值認同與對應行動意向，保留兩個構念的分項等級及一致性描述。",
+      "warning": "不把認同＋意願相加為單一構念；若需整體描述另訂雙軸規約、不得稱為單一構念分數。",
+      "evidence_blocks": "S3、S4",
+      "source": {
+        "analysis_file": "T07_與愛同行_完整分析.md",
+        "printed_pages": "208–209",
+        "location": "印刷頁206–220；原PDF頁93–107；工具頁208，規準頁209（原PDF頁95、96）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得合計認同與意願成同一構念分數",
+        "不得將認同即推論已行動",
+        "不得使用連續否定造成誤讀"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原聯合考量認同及相符意向數；新題數改動不得移用等級界線。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T08",
+      "name": "信心量尺",
+      "default_method": "ordinal_or_numeric",
+      "logic": "每項只評指定行動與障礙下的信心；保留原始選項，教師確認數值與界線。",
+      "warning": "有效0不同於缺答；原最低8讚與E級疑義不移植；百分比不當成功機率。",
+      "evidence_blocks": "S3",
+      "source": {
+        "analysis_file": "T08_為愛發聲_完整分析.md",
+        "printed_pages": "223–224",
+        "location": "印刷頁221–231；原PDF頁108–118；工具頁223，規準頁224（原PDF頁110、111）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得把知道、願意、覺得有用當作能做到",
+        "不得把漏答當零信心",
+        "不得鼓勵學生涉入危險現場"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原按讚數分級；最低有效作答與E級界線可能不相容，重建零值及缺答處理。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T09",
+      "name": "關懷及協助意向雙軸",
+      "default_method": "separate_profile",
+      "logic": "依選定構念獨立評理解關懷與安全協助意願，方法具體性作補充。",
+      "warning": "原A空白，僅關懷／僅協助等組合須區分；方法數不等效能。",
+      "evidence_blocks": "S2、S3",
+      "source": {
+        "analysis_file": "T09_扭轉霸凌_完整分析.md",
+        "printed_pages": "234–235",
+        "location": "印刷頁232–239；原PDF頁119–126；工具頁234，規準頁235（原PDF頁121、122）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不可用協助方法數推論信心",
+        "不強迫實際揭露受害或獨自介入危險",
+        "不得補寫原空白A欄"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原關懷語言與方法數聯合判定，A空白，特殊組合及安全性待新規準。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T10",
+      "name": "想法－行動－動機分析",
+      "default_method": "analytic",
+      "logic": "第一想法、選擇及理由分項；信心必須新增獨立評定。",
+      "warning": "原聯合分級有重疊；不得從作法推論效能，圖文等價。",
+      "evidence_blocks": "S2、S3、S4",
+      "source": {
+        "analysis_file": "T10_生命交叉路_完整分析.md",
+        "printed_pages": "243–244",
+        "location": "印刷頁240–255；原PDF頁127–142；工具頁243，規準頁244（原PDF頁130、131）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得以寫出策略推論有把握做到",
+        "不可評美術能力或要求一定親自處理危險",
+        "不得混同行動意向與實際技能"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原價值信念及行動證據聯合判定可能重疊；新規準分項，信心另設。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    }
+  ]
+}

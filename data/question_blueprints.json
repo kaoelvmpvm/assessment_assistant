@@ -1,0 +1,346 @@
+[
+  {
+    "id": "C02",
+    "constructId": "C02",
+    "blocks": [
+      {
+        "id": "participate",
+        "title": "參與意願",
+        "prompt": "在這個主題的班級討論中，你有多願意「{{participation}}」？（只評意願，不評實際參與。）",
+        "type": "choice",
+        "role": "score",
+        "scale": "profile"
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C03",
+    "constructId": "C03",
+    "blocks": [
+      {
+        "id": "risk",
+        "title": "本人可能性",
+        "prompt": "假設考量{{period}}，你認為自己遇到「{{problem}}」的可能性如何？請寫出自己的主觀判斷，以及有哪些自己的生活條件支持這個判斷。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "riskchange",
+        "title": "條件與估計限制",
+        "prompt": "哪個生活條件若改變，會如何影響你對可能性的判斷？為什麼？若難以估計，也可以說明你還缺哪些資訊。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C04",
+    "constructId": "C04",
+    "blocks": [
+      {
+        "id": "consequence",
+        "title": "個人後果與嚴重程度",
+        "prompt": "假設你遇到「{{problem}}」，你預想可能有什麼後果？這會如何影響你的生活？對你而言有多嚴重，為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "severitychange",
+        "title": "條件差異",
+        "prompt": "如果生活條件、支持資源或後果有所改變，你覺得嚴重程度會如何不同？也可以說明為何不變。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C05",
+    "constructId": "C05",
+    "blocks": [
+      {
+        "id": "risk",
+        "title": "可能性",
+        "prompt": "在{{period}}，你認為自己遇到「{{problem}}」的可能性如何？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "severity",
+        "title": "嚴重性",
+        "prompt": "如果真的遇到同一問題，對你的生活而言有多嚴重？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "threat",
+        "title": "整體判斷",
+        "prompt": "綜合你對可能性和後果的看法，這個問題對你而言是否值得在意？請說明兩者如何影響你的整體判斷。哪個條件改變會讓判斷不同？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 4
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C06",
+    "constructId": "C06",
+    "blocks": [
+      {
+        "id": "benefit",
+        "title": "預期益處",
+        "prompt": "針對「{{action}}」這個行動，你預期對自己有什麼益處（也可以認為有限）？請說明行動與益處的關聯，以及它對你的意義。",
+        "type": "text",
+        "role": "score",
+        "lines": 4
+      },
+      {
+        "id": "benefitchange",
+        "title": "條件與限制",
+        "prompt": "在什麼條件下，這些益處對你可能改變、有限或不變？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C07",
+    "constructId": "C07",
+    "blocks": [
+      {
+        "id": "barriers",
+        "title": "困難或支持條件",
+        "prompt": "如果要「{{action}}」，你自己可能有哪些困難或支持條件？若覺得沒有明顯困難，也請說明自己的情況。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "influence",
+        "title": "對自己的影響",
+        "prompt": "這些條件會如何影響你的想法、反應或選擇？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "condition",
+        "title": "條件改變",
+        "prompt": "哪個條件若改變，會怎樣影響你採取行動的難易？為什麼？也可以合理說明為何不變。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C08",
+    "constructId": "C08",
+    "blocks": [
+      {
+        "id": "attitude",
+        "title": "行動評價",
+        "prompt": "不考慮你最後會不會真的採取行動，你對「{{action}}」這項行動本身的評價如何？",
+        "type": "choice",
+        "role": "score",
+        "scale": "profile"
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C09",
+    "constructId": "C09",
+    "blocks": [
+      {
+        "id": "value",
+        "title": "價值重要性",
+        "prompt": "不考慮你是否能做到，「{{value}}」這個價值對你個人有多重要？",
+        "type": "choice",
+        "role": "score",
+        "scale": "profile"
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C10",
+    "constructId": "C10",
+    "blocks": [
+      {
+        "id": "values",
+        "title": "兩項價值",
+        "prompt": "在這個情境中，「{{value}}」和「{{conflict}}」可能有衝突。你自己在意哪些價值？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "compare",
+        "title": "比較及選擇",
+        "prompt": "如果兩者難以同時兼顧，你會怎麼比較、選擇或折衷？請說明自己的理由。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "tradeoff",
+        "title": "條件和取捨",
+        "prompt": "如果條件改變（例如時間、支持方式或他人需求有所不同），你的選擇或取捨會改變嗎？請說明理由。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C12",
+    "constructId": "C12",
+    "blocks": [
+      {
+        "id": "intent",
+        "title": "未來行動意願",
+        "prompt": "在{{period}}，若再次遇到類似情境，你有多願意「{{action}}」？（只評意願，不評實際行為。）",
+        "type": "choice",
+        "role": "score",
+        "scale": "profile"
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C14",
+    "constructId": "C14",
+    "blocks": [
+      {
+        "id": "motivation",
+        "title": "行動動機",
+        "prompt": "如果需要決定是否「{{action}}」，你可能會做或不做？你真正考量的因素是什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "identification",
+        "title": "個人認同",
+        "prompt": "你是否認同這項行動所涉及的價值？它對你個人的意義是什麼？怎樣影響你的選擇？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "autonomy",
+        "title": "動機與條件",
+        "prompt": "如果沒有他人要求或獎勵，或遇到不同條件，你會怎麼看待這項行動？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C15",
+    "constructId": "C15",
+    "blocks": [
+      {
+        "id": "confidence",
+        "title": "行動把握",
+        "prompt": "假設「{{challenge}}」，你有多大把握做到「{{action}}」？（這是你自己的把握，不是實際成功率。）",
+        "type": "choice",
+        "role": "score",
+        "scale": "profile"
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C16",
+    "constructId": "C16",
+    "blocks": [
+      {
+        "id": "self",
+        "title": "察覺自己的感受",
+        "prompt": "想像自己在上述情境，你可能有什麼感受、想法、需求或習慣？請寫出你真實或假想的反應。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "selfchoice",
+        "title": "與自己的選擇關係",
+        "prompt": "這些內在感受、想法或需求如何影響你的選擇或反應？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "selfchange",
+        "title": "變化與理解",
+        "prompt": "如果自己的需求或情境有所改變，你的想法或選擇可能有什麼變化？請說明你的理解。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  },
+  {
+    "id": "C17",
+    "constructId": "C17",
+    "blocks": [
+      {
+        "id": "other",
+        "title": "理解他人",
+        "prompt": "情境中的人物：{{other}}。你認為這個人可能有什麼感受或需求？從哪些情境線索推想？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "care",
+        "title": "關懷與理解",
+        "prompt": "你如何理解這個人的立場？如果你在場，會怎樣表達尊重與關懷？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "otherchange",
+        "title": "個別差異",
+        "prompt": "若這個人和你的想法不同，或不希望受到協助，你會如何理解並尊重其感受、需求及自主選擇？為什麼？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "B01",
+      "apa": "Brookhart, S. M. (2018). Appropriate criteria: Key to effective rubrics. Frontiers in Education, 3, Article 22. https://doi.org/10.3389/feduc.2018.00022",
+      "finding": "規準須符合評量目的，表現等級應描述可辨識的品質差異；純評價詞及數字量尺不等同完整rubric。",
+      "scope": "公開期刊全文；本研究將其操作化為描述式規準。"
+    },
+    {
+      "id": "B02",
+      "apa": "Jönsson, A., & Svingby, G. (2007). The use of scoring rubrics: Reliability, validity and educational consequences. Educational Research Review, 2(2), 130–144. https://doi.org/10.1016/j.edurev.2007.05.002",
+      "finding": "分析式、任務特定規準搭配示例與評分者訓練可改善一致性；規準本身不保證有效推論。",
+      "scope": "公開摘要及書目；不宣稱本專案已取得信效度。"
+    },
+    {
+      "id": "A11",
+      "apa": "American Educational Research Association, American Psychological Association, & National Council on Measurement in Education. (2014). Standards for educational and psychological testing. American Educational Research Association. https://www.testingstandards.net/",
+      "finding": "評分解釋與用途需要相應證據；本版以教師審查及試測前草案定位。"
+    },
+    {
+      "id": "L01",
+      "apa": "龍芝寧（2017）。真愛青春頌—性教育教學模組。台灣性學學刊，23（1），107–149。https://doi.org/10.3966/160857872017052301005",
+      "finding": "生活情境與多元評量回饋；沿用工程二書目校正。"
+    },
+    {
+      "id": "L03",
+      "apa": "龍芝寧（n.d.）。情意－藥物情境覺察（藥物教育）。載於國中健康教育評量示例（頁114–131）。",
+      "finding": "工具及規準頁116–117，評量內在想法與影響；正式彙編書名、出版年份與出版者待確認，非完整正式書目。"
+    },
+    {
+      "id": "L04",
+      "apa": "吳佳穎、龍芝寧、洪靜怡（n.d.）。情意－飲食口味習慣覺察。載於國中健康教育評量示例（頁164–175）。",
+      "finding": "工具及規準頁167；共同設計；正式彙編書目待確認。"
+    },
+    {
+      "id": "G02",
+      "apa": "國中健康教育評量示例（n.d.）。［素養導向課室評量資源建置暨推廣計畫教材節錄］。https://dpcca.rcpet.edu.tw/",
+      "finding": "印刷頁114、176健康覺察及206、209健康正向態度五級標準；正式彙編書目待確認。",
+      "scope": "沿用既有教材與研究分析；不公開原規準全文。"
+    }
+  ],
+  "prior_sources": "rules/item_generation_sources.json；工程二其他來源沿用"
+}

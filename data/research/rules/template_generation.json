@@ -1,0 +1,52 @@
+{
+  "version": "1.1",
+  "kb_version": "2.0",
+  "matching_rule_version": "1.1",
+  "status": "design_draft",
+  "authority": "十工具完整分析與原矩陣；龍芝寧老師原設計及直接著述最高實務權重，沿用工程二來源索引；以下規則為本專案操作化。",
+  "steps": [
+    "只接收V1.1已確認媒合交接。暫緩項保留於待開發／暫緩清單，不生成題目，不改構念。",
+    "讀 templates/index.json 及已選T的個別JSON；只使用矩陣非×的構念，保留原適用符號，不因轉化將○△標成◎。",
+    "同一T的多條目共用情境或版面，但逐條建立證據欄位映射。保留核心作答區塊及其相對順序；教師不需的區塊可不計分，不可刪除或偷換原型核心，若無法合理保留則回媒合重新決議。",
+    "替換健康主題、情境、角色、行動、錨點、面向與題數；以本專案原創文字設計，不照抄原教材。核對年齡、時間及健康知識；僅內附或教師提供材料；未知事實待教師提供，不上網或自行補寫。",
+    "依每筆construct_adaptations落實必要證據；○補提問或獨立證據、△實質修改、爭議另審。將新增區塊標為新增並連結item_id，仍保留核心架構；若修改已不屬原型，返回工程三，不假稱原工具。",
+    "形成教師可編輯的學生版草案：作答說明、情境、題目、明確量尺錨點、作答空間；另附教師設計表（item_id、構念、原工具、證據區塊、必要轉化、限制）。不呈現學生答案示範或評分提示造成引導。",
+    "分開主觀方向、理由品質、知識、意向、信心及行動。量尺缺答與零值分離；不以篇幅、人格、私密揭露或資源不足評級。安全、權利、課室可行性須教師核對。",
+    "交教師確認版面、題數及證據映射，才進工程五。僅提供評分證據欄位與原規準疑義；不得新定A–E、量化界線或宣稱信效度。",
+    "列主評量、輔助及新增補證欄位的實際書寫處數、選項數與預估時間（非實測）；優先減少重複作答，保留核心區塊及必要證據，超出課時由教師決議，實質修訂重確認。"
+  ],
+  "draft_contract": {
+    "required": [
+      "topic",
+      "selected_template_id",
+      "student_instructions",
+      "blocks",
+      "evidence_map",
+      "teacher_review_status"
+    ],
+    "block_fields": [
+      "block_id",
+      "source_core_block_id_or_added",
+      "prompt",
+      "response_type",
+      "anchors_if_ordinal",
+      "response_space",
+      "linked_item_ids"
+    ],
+    "evidence_map_fields": [
+      "item_id",
+      "construct_id",
+      "block_ids",
+      "evidence_required",
+      "adaptation_applied",
+      "review_status"
+    ],
+    "handoff": "teacher_confirmed_template_draft；每條都須有獨立可解讀證據、保留教師決議及原始適用性；暫緩項不評分。"
+  },
+  "usage_considerations": {
+    "field": "usage_considerations",
+    "label": "評量工具使用建議注意事項",
+    "purpose": "提示教師與AI如何維持評量工具的功能，以及在設計、施測、評分及解讀時應注意的證據界線；原有實質限制維持不變。",
+    "apply": "生成及審查模板時須讀取所選工具的注意事項；工程五制定評分規準時亦須納入。"
+  }
+}

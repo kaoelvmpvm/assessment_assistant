@@ -1,0 +1,196 @@
+{
+  "template_id": "T04",
+  "version": "1.0",
+  "name": "健康生活習慣認同與理由樣板",
+  "source_tool_name": "味覺之旅",
+  "source": {
+    "analysis_file": "T04_味覺之旅_完整分析.md",
+    "printed_pages": "167",
+    "location": "印刷頁164–175；原PDF頁51–62；工具頁167，規準頁167（原PDF頁54、54）。",
+    "sections": [
+      "一、原始工具資料與結構",
+      "三、核心評量構念與適用性",
+      "四、去情境化與評分機制"
+    ],
+    "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+  },
+  "purpose": "以日常習慣評價及理由理解自我想法",
+  "primary_prototypes": [
+    "P07",
+    "P08"
+  ],
+  "auxiliary_prototypes": [
+    "P01",
+    "P09"
+  ],
+  "core_blocks": [
+    {
+      "id": "S1",
+      "label": "日常習慣情境",
+      "response_type": "stimulus",
+      "prompt": "呈現數個與〔生活習慣〕有關的具體行為。",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "label": "逐題認同評定",
+      "response_type": "ordinal",
+      "prompt": "你對在此情境採取〔具體行動〕的看法如何？",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "label": "個人理由",
+      "response_type": "open",
+      "prompt": "你為什麼這樣評價？這和你的需求、習慣或健康考量有何關係？",
+      "required": true
+    }
+  ],
+  "replaceable_slots": [
+    "生活習慣",
+    "具體行動",
+    "情境數量",
+    "認同錨點",
+    "個人需求與相關健康面向"
+  ],
+  "default_design": "原五個情境、五點評定；新題數按課堂時間與條目決議。",
+  "construct_adaptations": [
+    {
+      "construct_id": "C03",
+      "fit": "△",
+      "source_reason": "可將情境改為自身飲食後發生特定健康問題的可能性，新增風險評定；原認同不是罹患率。",
+      "required_evidence": "個人主觀風險與自身習慣、處境或暴露因素的連結。",
+      "adaptation": "加入個人罹患可能性及自身生活依據的獨立欄。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C04",
+      "fit": "○",
+      "source_reason": "理由可能寫腎臟負擔等健康後果，但未問個人覺得後果多嚴重。",
+      "required_evidence": "具體後果、生活意義、主觀嚴重程度；按目標辨識深廣度。",
+      "adaptation": "加入指定後果的主觀嚴重程度及生活理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C05",
+      "fit": "△",
+      "source_reason": "可補個人風險、嚴重性與整體威脅評估，原題不足以整合威脅。",
+      "required_evidence": "罹患可能性與嚴重程度的整合判斷。",
+      "adaptation": "分別取得可能性和嚴重性，再蒐集整合威脅理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C06",
+      "fit": "○",
+      "source_reason": "理由可包含改選食物及對健康的好處，但未直接問採取保護性飲食行動的預期利益。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "adaptation": "指定健康行動，另問個人預期利益或已感受到的效果，兩者分開。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C07",
+      "fit": "○",
+      "source_reason": "五個情境包含口味喜好、趕補習、嘴饞等可能妨礙健康飲食的因素，未要求辨識自己的實踐障礙。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "adaptation": "指定健康行動，另問具體內外障礙及其影響。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C08",
+      "fit": "◎",
+      "source_reason": "對飲食行為逐題給認同程度及理由，可擷取行為態度；若目標是健康替代行動，須改成直接評定該行動，不把反向認同當已驗證分數。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "adaptation": "S2對準行動本身、S3表達個人理由。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C09",
+      "fit": "△",
+      "source_reason": "須另以明確的健康規範或價值陳述詢問認同，而非直接把口味評價等同價值認同。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "adaptation": "另問單一健康價值的重要性、認同及個人理由。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C10",
+      "fit": "△",
+      "source_reason": "保留飲食情境，增加健康、便利、美味之間的明確選擇、排序及理由。",
+      "required_evidence": "辨識不同價值、比較、取捨及排序理由。",
+      "adaptation": "設合理價值衝突，另問比較、排序、取捨及理由，容許折衷。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C12",
+      "fit": "△",
+      "source_reason": "新增未來一週對特定飲食行動的打算；提出替代方案不等於願意執行。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "adaptation": "另問未來指定時間與情境中採取特定行動的意願。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C15",
+      "fit": "△",
+      "source_reason": "將程度評定改成在便利、口味等障礙下完成健康飲食的把握程度；不是認同分數。",
+      "required_evidence": "對能否做到特定行動的信心，可依難度蒐集。",
+      "adaptation": "另設具體行動、合理障礙及能做到的信心量尺。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C16",
+      "fit": "◎",
+      "source_reason": "題幹要求描述自己的想法，規準納入個人需求或習慣及飲食行為，可蒐集自身想法與習慣證據；不獨立測完整自我覺察。",
+      "required_evidence": "自身內在狀態與行為、選擇的連結。",
+      "adaptation": "S3須連結需求／感受與自身行為，不只陳述健康知識。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    }
+  ],
+  "excluded_constructs": [
+    "C01",
+    "C02",
+    "C11",
+    "C13",
+    "C14",
+    "C17"
+  ],
+  "scoring_handoff": {
+    "historical_logic_and_issue": "原依理由面向覆蓋及完成情況，A欄留白；C08方向與C16覺察分開。",
+    "new_rubric_status": "pending_stage5",
+    "rule": "不得沿用原等級界線；逐條留存證據，不合併構念，不自行設定A–E。"
+  },
+  "original_example": {
+    "topic": "口腔保健",
+    "stimulus": "晚上回家很累，仍需要決定是否完成口腔清潔。",
+    "focus": "對具體健康行動的評價及理由",
+    "c": "C08",
+    "status": "本專案原創示例，僅供示範，非完整學生卷"
+  },
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不得將五點選項直接當覺察總分",
+    "理由句數不等於面向數",
+    "不可補寫原本空白A級"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
+}

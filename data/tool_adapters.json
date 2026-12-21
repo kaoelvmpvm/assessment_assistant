@@ -1,0 +1,468 @@
+[
+  {
+    "id": "T01",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "生活情境",
+        "prompt": "{{situation}} 你在這種情境可能會注意到什麼？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "主觀評價",
+        "prompt": "這個情境給你的感受如何？",
+        "type": "choice",
+        "role": "background",
+        "options": [
+          "很正向",
+          "較正向",
+          "中間",
+          "較負向",
+          "很負向",
+          "尚無法判斷"
+        ]
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "內在想法",
+        "prompt": "你有什麼個人想法？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S4",
+        "sourceBlock": "S4",
+        "title": "影響反思",
+        "prompt": "這些想法可能如何影響自己的生活或選擇？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      }
+    ],
+    "replaceDirectCore": {},
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T02",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "近期個人經驗",
+        "prompt": "{{situation}} 回想或假想一次類似的日常經驗，不必揭露不願分享的事。",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "自身反應",
+        "prompt": "當時或假想情境中的你會有什麼反應？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "因應與主觀效果",
+        "prompt": "你會如何因應？預期或實際感覺效果如何？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S4",
+        "sourceBlock": "S4",
+        "title": "來源與影響程度",
+        "prompt": "這些感受可能來自哪些條件？影響程度如何？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S5",
+        "sourceBlock": "S5",
+        "title": "影響意義及原因",
+        "prompt": "這些影響對你有什麼意義？為什麼？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      }
+    ],
+    "replaceDirectCore": {},
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T03",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "生活現況",
+        "prompt": "{{situation}} 就此主題，你會想留意哪些自己的生活情況？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "未來風險",
+        "prompt": "你如何看待未來遇到「{{problem}}」的可能性？為什麼？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "假想後果",
+        "prompt": "假設真的遇到「{{problem}}」，你預想會有哪些後果？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S4",
+        "sourceBlock": "S4",
+        "title": "生活面向影響",
+        "prompt": "這些後果對自己的生活會有什麼影響？請寫原因及主觀嚴重程度。",
+        "type": "impactTable",
+        "role": "background",
+        "rows": [
+          "心情／情緒",
+          "人際互動",
+          "生活／學習"
+        ],
+        "options": [
+          "非常嚴重",
+          "嚴重",
+          "普通",
+          "不嚴重",
+          "非常不嚴重",
+          "尚無法判斷"
+        ]
+      }
+    ],
+    "replaceDirectCore": {},
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T04",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "日常習慣情境",
+        "prompt": "{{situation}} 你可能有哪些選擇？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "行動認同",
+        "prompt": "你對「{{action}}」的評價如何？",
+        "type": "choice",
+        "role": "background",
+        "options": [
+          "非常認同",
+          "認同",
+          "普通（中間評價）",
+          "不認同",
+          "非常不認同",
+          "目前尚無法判斷"
+        ]
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "個人理由",
+        "prompt": "你為什麼這樣評價？與自己的生活需求有什麼關係？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      }
+    ],
+    "replaceDirectCore": {
+      "C08": "S2"
+    },
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T05",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "價值立場",
+        "prompt": "{{situation}} 你如何看待「{{value}}」這項價值？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "價值重要性",
+        "prompt": "「{{value}}」對你而言有多重要？",
+        "type": "choice",
+        "role": "background",
+        "options": [
+          "非常重要",
+          "重要",
+          "普通（中等重要）",
+          "不太重要",
+          "完全不重要",
+          "目前尚無法判斷"
+        ]
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "多層面反思",
+        "prompt": "你對自己、他人或群體生活有什麼想法？請從自己在意的面向說明。",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      }
+    ],
+    "replaceDirectCore": {
+      "C09": "S2"
+    },
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T06",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "具體行為情境",
+        "prompt": "{{situation}} 你可能有哪些選擇？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "行為認同",
+        "prompt": "你對「{{action}}」的評價如何？",
+        "type": "choice",
+        "role": "background",
+        "options": [
+          "非常認同",
+          "認同",
+          "普通（中間評價）",
+          "不認同",
+          "非常不認同",
+          "目前尚無法判斷"
+        ]
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "理由與觀點",
+        "prompt": "說明你評價的理由及其他相關人物可能的觀點。",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      }
+    ],
+    "replaceDirectCore": {
+      "C08": "S2"
+    },
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T07",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "生活脈絡",
+        "prompt": "{{situation}} 你可能如何看待這個情境？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "價值陳述",
+        "prompt": "「{{value}}」對這個情境有什麼意義？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "價值認同",
+        "prompt": "「{{value}}」對你而言有多重要？",
+        "type": "choice",
+        "role": "background",
+        "options": [
+          "非常重要",
+          "重要",
+          "普通（中等重要）",
+          "不太重要",
+          "完全不重要",
+          "目前尚無法判斷"
+        ]
+      },
+      {
+        "id": "S4",
+        "sourceBlock": "S4",
+        "title": "對應行動意願",
+        "prompt": "未來一個月若遇到類似情境，你有多願意「{{action}}」？",
+        "type": "choice",
+        "role": "background",
+        "options": [
+          "非常願意",
+          "願意",
+          "意願中等",
+          "不太願意",
+          "完全不願意",
+          "目前尚無法判斷"
+        ]
+      }
+    ],
+    "replaceDirectCore": {
+      "C09": "S3",
+      "C12": "S4"
+    },
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T08",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "健康行動與情境",
+        "prompt": "{{situation}} 假設「{{challenge}}」，你注意到什麼情況？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "能力信念對象",
+        "prompt": "面對這個情況，你如何看待自己完成「{{action}}」的能力？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "行動信心程度",
+        "prompt": "假設「{{challenge}}」，你有多大把握做到「{{action}}」？",
+        "type": "choice",
+        "role": "background",
+        "options": [
+          "非常有把握",
+          "有把握",
+          "中等把握",
+          "較沒把握",
+          "完全沒把握",
+          "目前尚無法判斷"
+        ]
+      }
+    ],
+    "replaceDirectCore": {
+      "C15": "S3"
+    },
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T09",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "受影響者處境",
+        "prompt": "{{situation}} 情境中的人物：{{other}}。你注意到什麼線索？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "關懷表達",
+        "prompt": "你想對這個人物說什麼？也可以說明目前的真實想法。",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "具體安全協助",
+        "prompt": "若需要且對方願意接受協助，你可能怎麼做？請尊重對方選擇。",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      }
+    ],
+    "replaceDirectCore": {},
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  },
+  {
+    "id": "T10",
+    "blocks": [
+      {
+        "id": "S1",
+        "sourceBlock": "S1",
+        "title": "具體情境",
+        "prompt": "{{situation}} 你注意到什麼？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S2",
+        "sourceBlock": "S2",
+        "title": "第一想法",
+        "prompt": "你遇到這件事時的第一個想法是什麼？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      },
+      {
+        "id": "S3",
+        "sourceBlock": "S3",
+        "title": "四格行動",
+        "prompt": "用圖或文字呈現你可能的四格行動或思考過程。",
+        "type": "sequence",
+        "role": "background",
+        "count": 4
+      },
+      {
+        "id": "S4",
+        "sourceBlock": "S4",
+        "title": "行動理由",
+        "prompt": "為什麼會這樣想或行動？",
+        "type": "text",
+        "role": "background",
+        "lines": 2
+      }
+    ],
+    "replaceDirectCore": {},
+    "source": "原結構化模板與 KB06；Beta 0.2 候選轉化"
+  }
+]

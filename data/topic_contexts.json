@@ -1,0 +1,222 @@
+[
+  {
+    "id": "Aa",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "社區的跨世代活動",
+        "vars": {
+          "situation": "你和家人參與社區跨世代活動，長者阿和想自己選擇活動方式，但有人直接替他決定。",
+          "problem": "日常活動受限而影響生活自主",
+          "action": "先詢問長者希望如何參與",
+          "challenge": "同行者催你直接替長者決定",
+          "value": "尊重長者的自主決定",
+          "conflict": "快速完成活動",
+          "other": "阿和喜歡自己選擇，但擔心麻煩他人",
+          "participation": "在班級討論中分享一項尊重長者自主的想法",
+          "period": "未來一個月",
+          "topic": "社區的跨世代活動"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Ba",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "放學過馬路",
+        "vars": {
+          "situation": "放學時你和朋友走到路口，朋友想快一點抵達車站，路口有車輛通過。",
+          "problem": "步行時遇到交通事故",
+          "action": "等到確認可安全通行再通過路口",
+          "challenge": "朋友催促你跟著走",
+          "value": "行人通行安全",
+          "conflict": "準時抵達車站",
+          "other": "同伴阿平趕車，卻也對通行感到不安",
+          "participation": "在班級討論中提出一項安全步行想法",
+          "period": "未來一個月",
+          "topic": "放學過馬路"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Bb",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "確認用藥資訊",
+        "vars": {
+          "situation": "假設你收到一份標示讓你看不懂的藥品資訊，有人說不用詢問直接使用就好。",
+          "problem": "因不清楚用藥資訊而發生用藥問題",
+          "action": "先向藥師確認不清楚的用藥資訊",
+          "challenge": "同伴催你不要多問",
+          "value": "確認用藥安全",
+          "conflict": "省時間與避免麻煩",
+          "other": "小禾看不懂資訊又不好意思問",
+          "participation": "在用藥安全討論中提出一個想確認的問題",
+          "period": "未來一個月",
+          "topic": "確認用藥資訊"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Ca",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "戶外活動的空氣品質",
+        "vars": {
+          "situation": "班級原訂戶外活動，教師提醒當天需要先確認空氣品質資訊，有人希望照原計畫活動。",
+          "problem": "因空氣品質不佳而在戶外活動時感到不適",
+          "action": "先查詢老師提供的空氣品質資訊再決定活動方式",
+          "challenge": "同伴不想等查詢結果",
+          "value": "依據資訊維護健康",
+          "conflict": "照原定計畫與同伴活動",
+          "other": "小路想參加活動但擔心身體不適",
+          "participation": "在班級討論中提出一個空氣品質與活動安排的問題",
+          "period": "未來一個月",
+          "topic": "戶外活動的空氣品質"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Da",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "長時間桌前活動",
+        "vars": {
+          "situation": "你在家或教室長時間使用桌椅完成作業，有時注意到身體不舒服，但也想快點完成手邊任務。",
+          "problem": "久坐活動時出現影響生活的身體不適",
+          "action": "在桌前活動時留意身體感受並調整坐姿",
+          "challenge": "手邊作業快到繳交時間",
+          "value": "重視身體舒適與需求",
+          "conflict": "儘快完成作業",
+          "other": "小樹想完成作業，又覺得坐得不舒服",
+          "participation": "在班級討論中分享一項留意身體感受的做法",
+          "period": "未來一個月",
+          "topic": "長時間桌前活動"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Db",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "成長差異與求助",
+        "vars": {
+          "situation": "班級談到青春期，每個人的成長經驗可能不同，有同學聽到比較身體變化的言論而不舒服。",
+          "problem": "成長變化帶來的困擾影響日常生活",
+          "action": "對成長困惑向可信任師長尋求協助",
+          "challenge": "同伴說這種困惑不值得問",
+          "value": "尊重個體成長差異",
+          "conflict": "避免被同伴注意",
+          "other": "小雨想了解身心變化，卻擔心被取笑",
+          "participation": "在不揭露私人經驗的前提下分享一項尊重成長差異的想法",
+          "period": "未來一個月",
+          "topic": "成長差異與求助"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Ea",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "選購包裝食品",
+        "vars": {
+          "situation": "放學後你與同伴選購包裝食品，其中一項食品的標示看不清楚，但價格較低。",
+          "problem": "選購食品時遇到食品安全問題",
+          "action": "選購前先確認食品標示是否清楚",
+          "challenge": "朋友催你選擇便宜的商品",
+          "value": "確認食品安全資訊",
+          "conflict": "省錢與省時間",
+          "other": "小竹想節省零用錢，但對標示感到疑惑",
+          "participation": "在班級討論中提出一項選購食品時想確認的資訊",
+          "period": "未來一個月",
+          "topic": "選購包裝食品"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Eb",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "健康商品資訊",
+        "vars": {
+          "situation": "你看到網路健康產品的推廣訊息，內容看起來很吸引人，朋友說很多人都在買，但沒有提供可靠的資料。",
+          "problem": "受到未經查證的健康產品資訊影響而做出不合適的健康選擇",
+          "action": "先查證健康商品資訊再決定是否購買",
+          "challenge": "同伴說促銷快結束，催你立即決定",
+          "value": "依可靠資訊做健康消費決定",
+          "conflict": "優惠價格與跟上潮流",
+          "other": "小晴很想跟朋友一起買，但不確定資訊可靠性",
+          "participation": "在健康消費討論中提出一項想查證的資訊",
+          "period": "未來一個月",
+          "topic": "健康商品資訊"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Fa",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "面對與同伴的比較",
+        "vars": {
+          "situation": "班級活動中有些同學分享自己的優點，有人因比較而覺得自己不夠好，也有人想保留自己的步調。",
+          "problem": "因反覆自我比較而出現影響生活的困擾",
+          "action": "用自己可以接受的方式辨識並肯定一項個人優點",
+          "challenge": "同伴強調只有得到外界認可才算成功",
+          "value": "尊重個人差異與自我價值",
+          "conflict": "獲得同伴認可",
+          "other": "小星想被肯定，又覺得一直比較很累",
+          "participation": "在班級討論中分享一項尊重個人差異的想法",
+          "period": "未來一個月",
+          "topic": "面對與同伴的比較"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Fb",
+    "status": "original_candidate_context",
+    "scenarios": [
+      {
+        "id": "default",
+        "label": "團體活動的衛生安排",
+        "vars": {
+          "situation": "班級準備團體活動，教師提醒大家活動前可先確認衛生安排；有同學希望不要耽誤活動時間。",
+          "problem": "感染傳染病而影響日常活動",
+          "action": "在團體用餐前清潔雙手",
+          "challenge": "同伴催你跳過清潔直接用餐",
+          "value": "維護自己與他人的健康",
+          "conflict": "省時間並跟上同伴",
+          "other": "小安想與同學一起活動，但擔心影響他人健康",
+          "participation": "在班級討論中提出一項團體活動的預防措施想法",
+          "period": "未來一個月",
+          "topic": "團體活動的衛生安排"
+        }
+      }
+    ]
+  }
+]

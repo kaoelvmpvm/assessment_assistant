@@ -1,0 +1,1881 @@
+{
+  "version": "2.0",
+  "legend": {
+    "◎": "直接適合：原題明確要求相關證據，不等於具備構念效度",
+    "○": "部分適合：已有可能相關證據但未完整要求或獨立評分",
+    "△": "需要轉化：須調整題幹、作答欄位或評分",
+    "×": "不優先推薦：證據不足或需大幅重構"
+  },
+  "items": [
+    {
+      "tool_id": "T01",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "原任務不要求議題現況與趨勢關注。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C02",
+      "fit": "×",
+      "reason": "未獨立蒐集回應或參與意願。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C03",
+      "fit": "○",
+      "reason": "有風險線索，但未要求個人罹患可能性評定。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "矩陣○；原分析部分／轉化，媒合前須教師審核"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C04",
+      "fit": "○",
+      "reason": "有健康後果描述，但未評定嚴重程度。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C05",
+      "fit": "○",
+      "reason": "風險及後果線索不足以完整測量威脅。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "矩陣○；原分析部分／轉化，媒合前須教師審核"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C06",
+      "fit": "○",
+      "reason": "可能出現保護行動利益，但未直接要求。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C07",
+      "fit": "○",
+      "reason": "可能出現人際及心理障礙，但未直接評估阻礙。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C08",
+      "fit": "△",
+      "reason": "須將邀約評價改為特定健康行動評價。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C09",
+      "fit": "△",
+      "reason": "須新增價值認同及理由。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C10",
+      "fit": "△",
+      "reason": "須新增價值衝突、取捨與排序。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "單次情境不足以證明長期價值內化。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C12",
+      "fit": "×",
+      "reason": "未直接測量未來行動意向。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "未要求健康活動本身的興趣或享受。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C14",
+      "fit": "×",
+      "reason": "未辨識自主認同的行動動機。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C15",
+      "fit": "×",
+      "reason": "未要求特定行動及障礙下的信心。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C16",
+      "fit": "◎",
+      "reason": "內在想法及其影響可提供自我覺察證據，原規準不獨立評量。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T01",
+      "construct_id": "C17",
+      "fit": "×",
+      "reason": "他人觀點並非原任務直接要求的證據。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "Q1–Q4均聚焦本人壓力，未詢問本土或國際議題資訊的關注。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C02",
+      "fit": "×",
+      "reason": "課堂有參與活動，但個人評量單未問參與意願或行為。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C03",
+      "fit": "×",
+      "reason": "Q1為已感受到的壓力反應，不問未來罹患健康問題的可能性。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C04",
+      "fit": "○",
+      "reason": "Q3直接評壓力來源對自己的影響程度，Q4問正負；但強烈影響可能是正向，並非明確的健康問題嚴重性。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C05",
+      "fit": "△",
+      "reason": "可保留來源、影響與反思結構，增加未來健康問題的可能性及後果評定；不能將壓力強度當威脅。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C06",
+      "fit": "○",
+      "reason": "Q2請回顧調適方式的效果，提供已感受的益處；未要求預期採取特定保護行動的利益。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C07",
+      "fit": "○",
+      "reason": "Q1與Q3可能提到妨礙調適的因素，但壓力來源並不必然是採取調適行動的障礙。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C08",
+      "fit": "△",
+      "reason": "Q4評壓力影響的正負，非對調適行動的評價；可改成對特定調適行動的評價及理由。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C09",
+      "fit": "△",
+      "reason": "Q4理由可能延伸至個人重視的生活價值，但要新增健康價值認同與理由。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C10",
+      "fit": "×",
+      "reason": "未設相互衝突的價值及取捨，非原回顧任務所欲評量。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "單次書寫不能證明價值長期穩定內化。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C12",
+      "fit": "△",
+      "reason": "Q2是回顧已用方法，可新增未來何時願意採取指定方法，並獨立評分。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "Q2問是否有效，不問對調適活動本身的享受。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C14",
+      "fit": "×",
+      "reason": "Q2不問是出於自主認同、外在要求或其他動機。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C15",
+      "fit": "△",
+      "reason": "可沿用Q2的程度欄改問在指定障礙下能否做到調適方法；效果分數不能當信心。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C16",
+      "fit": "◎",
+      "reason": "Q1明問自身生理、心理、行為，Q3與Q4分析來源與影響，Q2反思因應；規準直接檢視多面向自我覺察。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T02",
+      "construct_id": "C17",
+      "fit": "×",
+      "reason": "全部題目以自我為主，未要求理解他人處境。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "Q1、Q2均針對自己，沒有現況趨勢資訊關注紀錄。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C02",
+      "fit": "×",
+      "reason": "VR與討論是教學活動，不等於評量單測得參與。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C03",
+      "fit": "◎",
+      "reason": "Q1-2直接問本人未來罹患嚴重眼疾的機率及理由，與個人風險信念一致；Q1-1現況不應當罹患率。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C04",
+      "fit": "◎",
+      "reason": "Q2三個生活面向直接問後果及嚴重程度；證據可分項擷取，但原等級主要看說明完整性。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C05",
+      "fit": "◎",
+      "reason": "Q1-2與Q2同時蒐集罹患性與嚴重性，可質性綜合解讀威脅；無獨立威脅總分，也不宜任意相乘。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C06",
+      "fit": "△",
+      "reason": "Q1-2理由可能提保健習慣，若要完整評利益，須問指定視力保健行動可帶來什麼好處。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C07",
+      "fit": "△",
+      "reason": "可新增採取指定保健行動時的困難及程度；危險因子並非行動障礙。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C08",
+      "fit": "×",
+      "reason": "現況與風險評定不是對採取保健行動的正負評價。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C09",
+      "fit": "×",
+      "reason": "未明問健康規範或價值認同。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C10",
+      "fit": "×",
+      "reason": "生涯影響不是要求學生比較價值與取捨。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "一次風險判斷不足以證明長期價值內化。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C12",
+      "fit": "△",
+      "reason": "可在風險與後果評估後加問未來保健行動意願；原題未問。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "未問健康活動的興趣或享受。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C14",
+      "fit": "×",
+      "reason": "未問採取健康行動是否因自己認同其價值。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C15",
+      "fit": "△",
+      "reason": "可沿用五級程度形式測指定保健行動的把握；原選項評的是機率或嚴重程度。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C16",
+      "fit": "◎",
+      "reason": "Q1-1直接要求自我健康狀態與理由，Q2-1問自身可能的情緒及生活影響，可取得健康相關自我覺察的質性證據；非完整SEL測量。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T03",
+      "construct_id": "C17",
+      "fit": "×",
+      "reason": "人際互動後果仍以自己的生活影響為中心，未要求理解他人需求。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "評的是日常飲食情境，未蒐集本土國際飲食健康趨勢的關注。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C02",
+      "fit": "×",
+      "reason": "味覺試驗屬教學活動，學習單未評自發參與。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C03",
+      "fit": "△",
+      "reason": "可將情境改為自身飲食後發生特定健康問題的可能性，新增風險評定；原認同不是罹患率。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C04",
+      "fit": "○",
+      "reason": "理由可能寫腎臟負擔等健康後果，但未問個人覺得後果多嚴重。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C05",
+      "fit": "△",
+      "reason": "可補個人風險、嚴重性與整體威脅評估，原題不足以整合威脅。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C06",
+      "fit": "○",
+      "reason": "理由可包含改選食物及對健康的好處，但未直接問採取保護性飲食行動的預期利益。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C07",
+      "fit": "○",
+      "reason": "五個情境包含口味喜好、趕補習、嘴饞等可能妨礙健康飲食的因素，未要求辨識自己的實踐障礙。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C08",
+      "fit": "◎",
+      "reason": "對飲食行為逐題給認同程度及理由，可擷取行為態度；若目標是健康替代行動，須改成直接評定該行動，不把反向認同當已驗證分數。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C09",
+      "fit": "△",
+      "reason": "須另以明確的健康規範或價值陳述詢問認同，而非直接把口味評價等同價值認同。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C10",
+      "fit": "△",
+      "reason": "保留飲食情境，增加健康、便利、美味之間的明確選擇、排序及理由。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "五個情境的單次評價未提供長期一致的生活實踐證據。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C12",
+      "fit": "△",
+      "reason": "新增未來一週對特定飲食行動的打算；提出替代方案不等於願意執行。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "重口味喜好不等於健康行動本身的興趣及享受。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C14",
+      "fit": "×",
+      "reason": "未問因自主認同健康價值而採取行動的動機來源。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C15",
+      "fit": "△",
+      "reason": "將程度評定改成在便利、口味等障礙下完成健康飲食的把握程度；不是認同分數。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C16",
+      "fit": "◎",
+      "reason": "題幹要求描述自己的想法，規準納入個人需求或習慣及飲食行為，可蒐集自身想法與習慣證據；不獨立測完整自我覺察。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T04",
+      "construct_id": "C17",
+      "fit": "×",
+      "reason": "不以理解他人感受或需求為目標。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "雖原教案列2a-Ⅳ-1，原題沒有本土國際現況趨勢資料或關注行為。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C02",
+      "fit": "×",
+      "reason": "未測學生參與健康促進活動的意願。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C03",
+      "fit": "△",
+      "reason": "可加入在指定關係樣態中個人遭遇健康問題的機率及理由；原題不問可能性程度。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C04",
+      "fit": "○",
+      "reason": "三層面影響可包含心理或社會後果，但沒有嚴重程度評定。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C05",
+      "fit": "△",
+      "reason": "以健康風險情境替換原愛情觀並新增個人可能性與嚴重性；不能由多層面敘述直接推威脅。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C06",
+      "fit": "○",
+      "reason": "認同及影響可能包含建立健康關係的好處，但原題未明確指向特定保護性行動。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C07",
+      "fit": "○",
+      "reason": "他人反對、外界壓力等可能揭露健康抉擇障礙，但未要求描述採取指定健康行動的困難。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C08",
+      "fit": "△",
+      "reason": "認同的是愛情觀而非明確行為；可改為對採取指定健康行動的評價。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C09",
+      "fit": "◎",
+      "reason": "四種價值觀各自直接要求認同程度及影響理由，可蒐集個人價值認同；需注意混合陳述且原規準不以正向價值方向評等。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C10",
+      "fit": "○",
+      "reason": "不同愛情觀可引出價值衝突與比較，但未要求相互排序或在衝突中作選擇。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "單次自陳不能證明價值穩定內化。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C12",
+      "fit": "△",
+      "reason": "可增設在指定關係中未來願意採取何種健康行動；原題不測意向。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "追求浪漫或激情不等於健康行動的內在動機。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C14",
+      "fit": "△",
+      "reason": "可新增「為何自己願意採取指定健康行動」，區分自主價值認同與他人壓力。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C15",
+      "fit": "×",
+      "reason": "未要求對完成健康行動的能力或把握程度評定。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C16",
+      "fit": "◎",
+      "reason": "要求個人認同、期待與自我層面的感受及影響，直接蒐集內在價值及自我反思證據。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T05",
+      "construct_id": "C17",
+      "fit": "○",
+      "reason": "人我與社會面向可能涵蓋伴侶或重要他人的觀點，但原題要求的是對自己的影響，並非直接同理他人。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "關注健康情感要素不等同於關注本土國際議題現況及趨勢。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C02",
+      "fit": "×",
+      "reason": "沒有要求學生參與健康活動或回應公共議題。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C03",
+      "fit": "△",
+      "reason": "若要測個人遭遇指定健康風險的可能性，可更換情境並增加機率提問；追求行為認同並非風險評估。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C04",
+      "fit": "○",
+      "reason": "責任面向可能提到法律、人際或心理後果，但未評其嚴重程度。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C05",
+      "fit": "△",
+      "reason": "可設自身風險與後果兩種評定，原題沒有整合威脅證據。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C06",
+      "fit": "○",
+      "reason": "理由可能說明尊重及適切表達的好處，未直接問採取健康表達的自覺利益。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C07",
+      "fit": "○",
+      "reason": "同儕慫恿與過度追求可能引出健康表達障礙，但原題未問自己做到尊重時的困難。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C08",
+      "fit": "◎",
+      "reason": "直接評定七個追求行為的認同程度並寫理由，可取得行為態度方向；需指定健康行動、勿將不健康行為的反對一律當量尺總分。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C09",
+      "fit": "○",
+      "reason": "理由可表達尊重、責任等價值的肯定，但評的是行為認同及要素數，不一定是對價值本身的認同程度。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C10",
+      "fit": "△",
+      "reason": "可在情境中加設喜歡對方與尊重界線的衝突，要求排序或取捨。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "單次對影片反應不足以證明長期價值內化。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C12",
+      "fit": "△",
+      "reason": "可要求若是追求者，未來願意改採何種指定健康表達行動；原題未直接問。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "未問健康表達活動本身的興趣或享受。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C14",
+      "fit": "△",
+      "reason": "可加問願意尊重對方界線的理由是否為自主認同，而非壓力；原題僅問評價原因。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C15",
+      "fit": "×",
+      "reason": "評的是認同與理由，非在障礙下做到尊重的能力信念。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C16",
+      "fit": "○",
+      "reason": "要求個人認同與原因，可能反映自身想法；但規準重點在四項情感要素，未直接評自身感受如何影響行為。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T06",
+      "construct_id": "C17",
+      "fit": "◎",
+      "reason": "關懷、了解、尊重明確要求關注他人感受、意願與觀點，直接支持情境中的社會覺察；不等同實際同理行為。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "原工具以情感關係價值為對象，未問議題現況趨勢關注。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C02",
+      "fit": "○",
+      "reason": "對關懷等行動表示願意可能反映回應傾向，但沒有實際參與或專門的活動參與提問。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C03",
+      "fit": "×",
+      "reason": "無個人罹患健康問題可能性的評估。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C04",
+      "fit": "×",
+      "reason": "繪本有負向後果，但未要求學生評定其嚴重性。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C05",
+      "fit": "×",
+      "reason": "缺個人風險與後果嚴重性的證據。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C06",
+      "fit": "△",
+      "reason": "可在認同與意願欄後增加採取該健康行動對自己的預期好處；原題未直接問。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C07",
+      "fit": "△",
+      "reason": "可追問願意執行時可能遇到的困難；不由意願低推知障礙。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C08",
+      "fit": "◎",
+      "reason": "如不勉強接受追求、同理關懷等具體行為的自我陳述直接評認同，可支持行為態度；抽象價值題宜另列C09。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C09",
+      "fit": "◎",
+      "reason": "四項正向價值陳述直接詢問認同，且原評分計算認同以上項目數。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C10",
+      "fit": "△",
+      "reason": "增加自尊與關係維繫等競爭價值的明確取捨與理由；原四題互不要求排序。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "認同與意願的一致性不代表長期內化或持續實踐。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C12",
+      "fit": "◎",
+      "reason": "每題直接問願意怎麼做，且原規準評意願與價值的一致性；意向證據不等於行動發生。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "沒有詢問活動本身的樂趣或興趣。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C14",
+      "fit": "△",
+      "reason": "認同重要性並有一致意願仍可能來自外在壓力；需新增自主動機原因，區分認同調節與外控。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C15",
+      "fit": "△",
+      "reason": "可加獨立信心量尺，詢問遇到壓力時有多少把握做到；原意願非能力。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C16",
+      "fit": "○",
+      "reason": "認識自己及維護自尊的認同可提供自我價值線索，未要求描述當下自身感受及其對行為的影響。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T07",
+      "construct_id": "C17",
+      "fit": "○",
+      "reason": "第三項直接問同理與關懷的態度及意願，但未要求理解具體他人感受與需求；可加觀點採擇題。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "問卷不評關注家暴的本土國際現況及趨勢。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C02",
+      "fit": "○",
+      "reason": "第7、8題的願意交友、陪伴可提供回應傾向線索，未測活動參與。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C03",
+      "fit": "×",
+      "reason": "沒有自覺自身遭遇家暴或其他健康問題的可能性題項。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C04",
+      "fit": "×",
+      "reason": "第4題自評能覺察創傷，不問本人認為後果有多嚴重。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C05",
+      "fit": "×",
+      "reason": "未同時詢問自身風險和後果。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C06",
+      "fit": "△",
+      "reason": "可沿用自陳題組，改成協助行動對自己的預期好處及其程度；原把握度非利益。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C07",
+      "fit": "△",
+      "reason": "可新增各項安全協助行動面臨的阻礙及主觀困難度，不由低信心推定障礙內容。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C08",
+      "fit": "△",
+      "reason": "需更換題幹與錨點為對採取指定安全協助行動的正負評價；原信心非態度。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C09",
+      "fit": "○",
+      "reason": "第5、7、8題願意接納與陪伴可能反映關懷價值認同，但未直接評價值認同。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C10",
+      "fit": "×",
+      "reason": "沒有競爭價值比較或排序；須另設任務。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "單次自陳信心不代表持續實踐或價值內化。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C12",
+      "fit": "○",
+      "reason": "第3、5、7、8題我會／我願意是意向措辭，但要求評「把握程度」，不能直接取得清楚的意向分數；應分列意向題及時間。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "未測健康行動本身的興趣或享受。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C14",
+      "fit": "×",
+      "reason": "未問是否因自主認同價值而願意採取行動。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C15",
+      "fit": "◎",
+      "reason": "題首明確要求做到的把握，且第1、4、6題為能／能夠等能力語句，直接蒐集信心；第2、3、5、7、8題混合知識與意向，原總分不能當純自我效能。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C16",
+      "fit": "×",
+      "reason": "未要求辨識自己的情緒、想法或價值與行為關係。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T08",
+      "construct_id": "C17",
+      "fit": "○",
+      "reason": "第1、4、5、6題涉及同理、覺察及傾聽，但評的是自認能／願意做到，非直接呈現理解他人感受的證據。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "原題不問霸凌議題本土、國際現況及關注。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C02",
+      "fit": "○",
+      "reason": "Q2的助人行動可顯示假想回應傾向，但不測實際參與或活動意願程度。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C03",
+      "fit": "×",
+      "reason": "不問本人遭遇霸凌的機率。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C04",
+      "fit": "○",
+      "reason": "Q1關懷可能提受霸凌者心理影響，但沒有學生對自身健康問題嚴重程度的明確評定；只是間接線索。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C05",
+      "fit": "×",
+      "reason": "缺個人風險與後果，不能推自覺威脅。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C06",
+      "fit": "△",
+      "reason": "可加問採取安全協助行動對自己有何利益，原題僅要求方法。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C07",
+      "fit": "△",
+      "reason": "可加問旁觀者想協助時的同儕壓力、害怕報復等個人障礙；原題不問。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C08",
+      "fit": "○",
+      "reason": "關懷語言與協助方法可能反映反霸凌的正向態度，但不是對採取特定行動的明確正負評價。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C09",
+      "fit": "○",
+      "reason": "Q1要求以同理尊重友善為基礎，可見價值表達；因已指定應說什麼，不等於獨立的價值認同程度。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C10",
+      "fit": "△",
+      "reason": "可加入安全、同儕關係與關懷等衝突，要求排序及理由。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "沒有長期一致的反霸凌行為紀錄。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C12",
+      "fit": "◎",
+      "reason": "Q2直接要求假想情境下自己會如何協助，具條件性行動意向證據；因原規準也可能獎勵知道方法，宜增明確願意採取的程度，不能推實際行動。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "未詢問健康活動本身的樂趣。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C14",
+      "fit": "△",
+      "reason": "若需測自主動機，另問願意協助的原因及是否出於自身認同，而非外在要求。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C15",
+      "fit": "○",
+      "reason": "Q2「可以做到」有主觀可行性線索，但不要求信心及障礙下完成能力的判斷；列方法數非自我效能。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C16",
+      "fit": "×",
+      "reason": "題目聚焦他人，未要求學生反思自己的情緒或價值與行為關係。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T09",
+      "construct_id": "C17",
+      "fit": "◎",
+      "reason": "Q1明確要求同理、尊重、友善的關懷語言，直接提供情境中的社會覺察表達證據；非內在同理程度的完整量尺。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C01",
+      "fit": "×",
+      "reason": "未問急救議題本土、國際現況與趨勢關注。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C02",
+      "fit": "○",
+      "reason": "四格作法可顯示危急事件的回應傾向，但未測參與健康促進活動。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C03",
+      "fit": "×",
+      "reason": "情境的傷病者不是本人，未問本人發生健康問題的可能性。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C04",
+      "fit": "○",
+      "reason": "理由可能提生命及時間緊迫等嚴重後果，但未要求對自身健康問題的嚴重度評定。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C05",
+      "fit": "×",
+      "reason": "沒有本人罹患性與後果評估，不能用急救迫切性推自覺威脅。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C06",
+      "fit": "○",
+      "reason": "「自助互助」及行動動機可能呈現急救的預期好處，但未明問採取行動對本人的利益。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C07",
+      "fit": "○",
+      "reason": "第一想法及理由可能寫害怕或擔心能力不足，未直接問採取安全協助的障礙。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C08",
+      "fit": "○",
+      "reason": "動機可能肯定急救行動的價值及正面結果，但未要求明確正負行為態度評定。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C09",
+      "fit": "◎",
+      "reason": "原規準直接分析生命可貴、時間寶貴等信念；行動動機可提供價值肯定質性證據，不能推穩定內化。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C10",
+      "fit": "△",
+      "reason": "可增設自我安全與救助他人的價值衝突，要求在安全前提下作選擇及說明取捨。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C11",
+      "fit": "×",
+      "reason": "單一假想情境不能證明長期價值內化。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C12",
+      "fit": "◎",
+      "reason": "情境直接問「你會怎麼做」，四格作法呈現條件性行動意向；須區別寫出流程與實際執行。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C13",
+      "fit": "×",
+      "reason": "未問急救活動本身的興趣與享受。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C14",
+      "fit": "○",
+      "reason": "「為什麼我會這麼做」可能出現自主認同生命價值等理由；未區分外控與自主認同，不能獨立測得認同調節。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C15",
+      "fit": "○",
+      "reason": "規準以描述自我保護、求援、急救推論有把握做到，但原題未直接問個人能力信念；正確流程與信心不同。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C16",
+      "fit": "◎",
+      "reason": "「我心中第一個想法」及「為什麼我會這麼做」直接要求內在想法及其與行動的關係，可取得情境式自我覺察證據。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    },
+    {
+      "tool_id": "T10",
+      "construct_id": "C17",
+      "fit": "○",
+      "reason": "行動動機可能同理傷病者或家人，但原題未明問他人的觀點及需求。",
+      "source": {
+        "analysis_section": "三、核心評量構念與適用性",
+        "matrix": "00_十工具適用性總表.csv"
+      },
+      "status": "研究者判斷，非測量效度證據"
+    }
+  ]
+}

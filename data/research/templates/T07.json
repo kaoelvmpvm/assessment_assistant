@@ -1,0 +1,205 @@
+{
+  "template_id": "T07",
+  "version": "1.0",
+  "name": "價值認同與行動意向一致性樣板",
+  "source_tool_name": "與愛同行",
+  "source": {
+    "analysis_file": "T07_與愛同行_完整分析.md",
+    "printed_pages": "208–209",
+    "location": "印刷頁206–220；原PDF頁93–107；工具頁208，規準頁209（原PDF頁95、96）。",
+    "sections": [
+      "一、原始工具資料與結構",
+      "三、核心評量構念與適用性",
+      "四、去情境化與評分機制"
+    ],
+    "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+  },
+  "purpose": "分開蒐集健康價值認同及未來行動意向",
+  "primary_prototypes": [
+    "P01",
+    "P05",
+    "P08"
+  ],
+  "auxiliary_prototypes": [
+    "P07",
+    "P06"
+  ],
+  "core_blocks": [
+    {
+      "id": "S1",
+      "label": "生活脈絡",
+      "response_type": "stimulus",
+      "prompt": "以〔故事或生活情境〕呈現健康價值與選擇。",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "label": "單一價值陳述",
+      "response_type": "statement",
+      "prompt": "以第一人稱呈現〔健康價值〕；每列只一個重點。",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "label": "認同程度",
+      "response_type": "ordinal",
+      "prompt": "你對這項價值或指定行動有多認同？",
+      "required": true
+    },
+    {
+      "id": "S4",
+      "label": "對應行動意願",
+      "response_type": "open",
+      "prompt": "在〔指定未來時間與情境〕，你願意採取什麼具體行動？也可表達不願意或尚未決定及理由。",
+      "required": true
+    }
+  ],
+  "replaceable_slots": [
+    "健康價值",
+    "故事或生活情境",
+    "指定健康行動",
+    "未來時間與情境",
+    "條目數",
+    "認同錨點"
+  ],
+  "default_design": "原四列、四級認同；每列認同與意願對應，保留獨立欄位。",
+  "construct_adaptations": [
+    {
+      "construct_id": "C02",
+      "fit": "○",
+      "source_reason": "對關懷等行動表示願意可能反映回應傾向，但沒有實際參與或專門的活動參與提問。",
+      "required_evidence": "願意提出問題、觀點或參與適切活動；若宣稱已參與，須觀察或紀錄。",
+      "adaptation": "獨立蒐集主動回應或參與意願；若目標是實際參與須另有觀察。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C06",
+      "fit": "△",
+      "source_reason": "可在認同與意願欄後增加採取該健康行動對自己的預期好處；原題未直接問。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "adaptation": "指定健康行動，另問個人預期利益或已感受到的效果，兩者分開。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C07",
+      "fit": "△",
+      "source_reason": "可追問願意執行時可能遇到的困難；不由意願低推知障礙。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "adaptation": "指定健康行動，另問具體內外障礙及其影響。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C08",
+      "fit": "◎",
+      "source_reason": "如不勉強接受追求、同理關懷等具體行為的自我陳述直接評認同，可支持行為態度；抽象價值題宜另列C09。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "adaptation": "S3對象改為指定行動而非抽象價值，與S4分開。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C09",
+      "fit": "◎",
+      "source_reason": "四項正向價值陳述直接詢問認同，且原評分計算認同以上項目數。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "adaptation": "S2、S3聚焦價值重要性，另取得個人理由。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C10",
+      "fit": "△",
+      "source_reason": "增加自尊與關係維繫等競爭價值的明確取捨與理由；原四題互不要求排序。",
+      "required_evidence": "辨識不同價值、比較、取捨及排序理由。",
+      "adaptation": "設合理價值衝突，另問比較、排序、取捨及理由，容許折衷。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C12",
+      "fit": "◎",
+      "source_reason": "每題直接問願意怎麼做，且原規準評意願與價值的一致性；意向證據不等於行動發生。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "adaptation": "S4明確時間、情境及行動意願，不能從S3推論。",
+      "review_required": true,
+      "additional_evidence_required": false,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C14",
+      "fit": "△",
+      "source_reason": "認同重要性並有一致意願仍可能來自外在壓力；需新增自主動機原因，區分認同調節與外控。",
+      "required_evidence": "個人重視行動意義，且將其視為自己的選擇理由。",
+      "adaptation": "S4增問自主認同或其他動機，容許混合原因。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C15",
+      "fit": "△",
+      "source_reason": "可加獨立信心量尺，詢問遇到壓力時有多少把握做到；原意願非能力。",
+      "required_evidence": "對能否做到特定行動的信心，可依難度蒐集。",
+      "adaptation": "另設具體行動、合理障礙及能做到的信心量尺。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C16",
+      "fit": "○",
+      "source_reason": "認識自己及維護自尊的認同可提供自我價值線索，未要求描述當下自身感受及其對行為的影響。",
+      "required_evidence": "自身內在狀態與行為、選擇的連結。",
+      "adaptation": "另問內在情緒、想法或價值如何影響自身選擇。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    },
+    {
+      "construct_id": "C17",
+      "fit": "○",
+      "source_reason": "第三項直接問同理與關懷的態度及意願，但未要求理解具體他人感受與需求；可加觀點採擇題。",
+      "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "adaptation": "另問他人觀點、感受、需求及情境依據，容許合理差異。",
+      "review_required": true,
+      "additional_evidence_required": true,
+      "review_flag": null
+    }
+  ],
+  "excluded_constructs": [
+    "C01",
+    "C03",
+    "C04",
+    "C05",
+    "C11",
+    "C13"
+  ],
+  "scoring_handoff": {
+    "historical_logic_and_issue": "原聯合考量認同及相符意向數；新題數改動不得移用等級界線。",
+    "new_rubric_status": "pending_stage5",
+    "rule": "不得沿用原等級界線；逐條留存證據，不合併構念，不自行設定A–E。"
+  },
+  "original_example": {
+    "topic": "拒絕菸品",
+    "stimulus": "同儕邀約時，個人重視自主選擇及健康。",
+    "focus": "未來遇到邀約時的安全拒絕意向",
+    "c": "C12",
+    "status": "本專案原創示例，僅供示範，非完整學生卷"
+  },
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不得合計認同與意願成同一構念分數",
+    "不得將認同即推論已行動",
+    "不得使用連續否定造成誤讀"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
+}
