@@ -131,7 +131,7 @@
     "topicId": "Aa",
     "constructId": "C17",
     "tier": "priority",
-    "description": "理解長者生活感受與需求",
+    "description": "理解長者生活感受與需求（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "KB08 V1.5",
     "moduleStatus": "candidate_available"
   },
@@ -267,7 +267,7 @@
     "topicId": "Ba",
     "constructId": "C17",
     "tier": "extended",
-    "description": "KB08 延伸候選，需教師確認條目",
+    "description": "KB08 延伸候選，需教師確認條目（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "KB08 V1.5",
     "moduleStatus": "candidate_available"
   },
@@ -403,7 +403,7 @@
     "topicId": "Bb",
     "constructId": "C17",
     "tier": "exploratory",
-    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "description": "未列於本主題 KB08 推薦，需確認適用性（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
     "moduleStatus": "exploration_only"
   },
@@ -539,7 +539,7 @@
     "topicId": "Ca",
     "constructId": "C17",
     "tier": "extended",
-    "description": "KB08 延伸候選，需教師確認條目",
+    "description": "KB08 延伸候選，需教師確認條目（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "KB08 V1.5",
     "moduleStatus": "candidate_available"
   },
@@ -675,7 +675,7 @@
     "topicId": "Da",
     "constructId": "C17",
     "tier": "exploratory",
-    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "description": "未列於本主題 KB08 推薦，需確認適用性（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
     "moduleStatus": "exploration_only"
   },
@@ -811,7 +811,7 @@
     "topicId": "Db",
     "constructId": "C17",
     "tier": "priority",
-    "description": "理解他人成長過程的感受與需求",
+    "description": "理解他人成長過程的感受與需求（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "KB08 V1.5",
     "moduleStatus": "candidate_available"
   },
@@ -947,7 +947,7 @@
     "topicId": "Ea",
     "constructId": "C17",
     "tier": "exploratory",
-    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "description": "未列於本主題 KB08 推薦，需確認適用性（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
     "moduleStatus": "exploration_only"
   },
@@ -1083,7 +1083,7 @@
     "topicId": "Eb",
     "constructId": "C17",
     "tier": "exploratory",
-    "description": "未列於本主題 KB08 推薦，需確認適用性",
+    "description": "未列於本主題 KB08 推薦，需確認適用性（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "Beta 0.2 覆蓋狀態（非新增原研究推薦）",
     "moduleStatus": "exploration_only"
   },
@@ -1219,7 +1219,7 @@
     "topicId": "Fa",
     "constructId": "C17",
     "tier": "extended",
-    "description": "KB08 延伸候選，需教師確認條目",
+    "description": "KB08 延伸候選，需教師確認條目（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "KB08 V1.5",
     "moduleStatus": "candidate_available"
   },
@@ -1355,8 +1355,88 @@
     "topicId": "Fb",
     "constructId": "C17",
     "tier": "extended",
-    "description": "KB08 延伸候選，需教師確認條目",
+    "description": "KB08 延伸候選，需教師確認條目（只判讀他人感受、需求與觀點，不判讀關懷立場）",
     "source": "KB08 V1.5",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Aa",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在健康老化情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ba",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在行人交通安全情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Bb",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在用藥安全情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ca",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在空氣污染與健康情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Da",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在健康姿勢情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Db",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在青春期身心變化的調適情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Ea",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在食品安全情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Eb",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在健康產品廣告辨識情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fa",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在自我認同與自我接納情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
+    "moduleStatus": "candidate_available"
+  },
+  {
+    "topicId": "Fb",
+    "constructId": "C18",
+    "tier": "extended",
+    "description": "在傳染病預防情境中重視他人健康、福祉及尊嚴，尊重自主與界線。",
+    "source": "Beta 0.4 新增延伸候選（非 KB08 原推薦）",
     "moduleStatus": "candidate_available"
   }
 ]

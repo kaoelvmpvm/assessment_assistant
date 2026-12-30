@@ -1,5 +1,5 @@
 import {loadData} from './data.mjs';
-import {indexData,validateData,DEFERRED,pilotConstructs,rankSchemes,availableModules,buildDesign,scoreProfile,designChecks,gradeThreshold,quantitativeDetail,changeMechanism,resizeCount,rubricErrors} from './engine.mjs';
+import {indexData,validateData,evidenceRoleEditable,DEFERRED,pilotConstructs,rankSchemes,availableModules,buildDesign,scoreProfile,designChecks,gradeThreshold,quantitativeDetail,changeMechanism,resizeCount,rubricErrors} from './engine.mjs';
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const E=esc;
@@ -17,7 +17,7 @@ const currentScheme=()=>schemes().find(x=>x.id===state.schemeId);
 const design=()=>buildDesign(kb,state);
 const selectedLabels=()=>state.constructIds.map(c=>kb.construct[c].name_zh).join('、');
 function go(step){
- state.step=step;state.furthest=Math.max(state.furthest,step);render();window.scrollTo({top:0,behavior:'instant'});
+ state.step=step;state.furthest=Math.max(state.furthest,step);render();window.scrollTo({top:0,behavior:'instant'});$('#content')?.focus?.();
 }
 function clearAfter(step){
  state.furthest=Math.min(state.furthest,step);
@@ -29,10 +29,10 @@ function clearAfter(step){
 function sidebar(){
  return `<aside class="sidebar" aria-label="設計進度"><div class="side-section">
  <div class="side-heading">評量設計進度 <span class="section-caption" style="float:right">${state.step} / 6</span></div>
- <div class="progress"><div style="width:${state.step/6*100}%"></div></div><nav class="step-list">
+ <div class="progress"><div style="width:${state.step/6*100}%"></div></div><nav class="step-list" aria-label="六關操作">
  ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num">${i+1<state.furthest&&state.step!==i+1?'✓':String(i+1).padStart(2,'0')}</span><span class="step-name">${s}</span></button>`).join('')}
  </nav></div><div class="side-section project"><h3 class="side-heading">本次設計</h3><dl><div><dt>健康主題</dt><dd>${E(topic()?.name||'尚未選擇')}</dd></div><div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></div>
- <div class="side-note"><strong>既有研究資料</strong><br>10 個健康主題 · 17 個構念<br>10 種工具 · 170 筆適配關係<br><strong>Beta 候選模組</strong>：${kb.modules.length} 組<br>涵蓋 ${new Set(kb.modules.map(m=>m.topicId+":"+m.constructId)).size} 組主題 × 構念</div></aside>`;
+ <div class="side-note"><strong>既有研究資料</strong><br>10 個健康主題 · 18 個構念<br>10 種工具 · 180 筆候選適配關係<br><strong>Beta 候選模組</strong>：${kb.modules.length} 組<br>涵蓋 ${new Set(kb.modules.map(m=>m.topicId+":"+m.constructId)).size} 組主題 × 構念</div></aside>`;
 }
 function head(extra=''){return `<div class="page-head"><div><p class="kicker">第 ${String(state.step).padStart(2,'0')} 關</p><h1>${stages[state.step-1]}</h1><p class="subtitle">${subtitles[state.step-1]}</p></div>${extra?'<span class="count-tag">'+E(extra)+'</span>':''}</div>`;}
 function footer(valid,detail,label='確認，下一步'){
@@ -44,16 +44,16 @@ function renderTopics(){
 }
 function constructCard(id,desc,priority){
  const c=kb.construct[id],is=state.constructIds.includes(id),ready=availableModules(kb,state.topicId,id).length>0,blocked=DEFERRED.has(id);
- return `<button type="button" class="construct-card ${is?'selected':''}" data-action="construct" data-value="${E(id)}" aria-pressed="${is}" ${blocked?'disabled':''}><span class="top"><span class="checkbox"></span><b>${E(c.name_zh)}</b><span class="code">${id}</span></span><p>${E(desc||c.purpose)}</p><span class="construct-tags">${priority?tag('優先推薦','neutral'):id==='C02'?tag('參與意願候選','warn'):topic().extended.includes(id)?tag('延伸選擇','neutral'):tag('非本主題推薦','warn')}${blocked?tag('暫緩開發','warn'):ready?tag('可完整生成','good'):tag('可探索媒合')}</span></button>`;
+ return `<button type="button" class="construct-card ${is?'selected':''}" data-action="construct" data-value="${E(id)}" aria-pressed="${is}" ${blocked?'disabled':''}><span class="top"><span class="checkbox"></span><b>${E(c.name_zh)}</b><span class="code">${id}</span></span><p>${E(desc||c.purpose)}</p><span class="construct-tags">${priority?tag('優先推薦','neutral'):id==='C18'?tag('新增延伸候選','warn'):id==='C02'?tag('參與意願候選','warn'):topic().extended.includes(id)?tag('延伸選擇','neutral'):tag('非本主題推薦','warn')}${blocked?tag('暫緩開發','warn'):ready?tag('可完整生成','good'):tag('可探索媒合')}</span></button>`;
 }
 function renderConstructs(){
  const t=topic(),priority=new Set(t.recommended.map(x=>x.id)),ext=new Set(t.extended),pilots=pilotConstructs(kb,t.id);
  const all=state.all?kb.constructs.map(c=>c.id):[...new Set([...priority,...ext,...state.constructIds])];
  const group=domain=>all.filter(id=>kb.construct[id].domain===domain).map(id=>constructCard(id,t.recommended.find(x=>x.id===id)?.description,priority.has(id))).join('');
- return head(t.name)+note(pilots.length?'可完整使用的向度（候選草案）':'此主題目前開放媒合探索',pilots.length?pilots.map(c=>kb.construct[c].name_zh).join('、')+'。KB08 優先及延伸項目可出卷；展開所有構念可查看其他配對。':'目前尚無主題專屬題目模組。可繼續查看工具適切性，但無法生成完整評量草案。',pilots.length?'':'warn')+
+ return head(t.name)+note(pilots.length?'可完整使用的向度（候選草案）':'此主題目前開放媒合探索',pilots.length?pilots.map(c=>kb.construct[c].name_zh).join('、')+'。KB08 優先及延伸與 Beta 新增候選可出卷；展開所有構念可查看其他配對。':'目前尚無主題專屬題目模組。可繼續查看工具適切性，但無法生成完整評量草案。',pilots.length?'':'warn')+
  `<div class="section-header"><h2>選擇評量向度</h2><span class="section-caption">已選 ${state.constructIds.length} 項</span></div>`+
  ['健康覺察','健康正向態度'].map(d=>group(d)?`<div class="section-header"><h3>${d}</h3></div><div class="construct-grid">${group(d)}</div>`:'').join('')+
- `<div class="section-header">${action(state.all?'收合完整構念':'展開所有 17 項構念','all','','small')}<span class="section-caption">依 KB08 推薦；可自選既有構念</span></div>`+
+ `<div class="section-header">${action(state.all?'收合完整構念':'展開所有 18 項構念','all','','small')}<span class="section-caption">依 KB08 推薦及 Beta 新增候選；可自選構念</span></div>`+
  `<details><summary>本主題的使用注意事項</summary><p class="section-caption">${E(t.reminder)}</p></details>`+
  footer(!!state.constructIds.length,state.constructIds.length?'已選定：'+selectedLabels():'請選擇至少一個情意向度');
 }
@@ -92,7 +92,7 @@ function editable(m,path,value,label,kind='textarea'){
  return '<label class="edit-label">'+E(label)+(kind==='number'?'<input type="number" min="0" max="'+m.profile.max+'" value="'+E(value)+'"'+attrs+'>':kind==='input'?'<input type="text" value="'+E(value)+'"'+attrs+'>':'<textarea rows="3"'+attrs+'>'+E(value)+'</textarea>')+'</label>';
 }
 function editDraft(m){
- if(!state.edits[m.editKey])state.edits[m.editKey]={profile:clone(m.profile),blocks:m.blocks.filter(b=>b.id!=='count-evidence').map(b=>({id:b.id,title:b.title,prompt:b.prompt,...(b.options?{options:[...b.options]}:{})}))};
+ if(!state.edits[m.editKey])state.edits[m.editKey]={profile:clone(m.profile),blocks:m.blocks.filter(b=>b.id!=='count-evidence').map(b=>({id:b.id,title:b.title,prompt:b.prompt,role:b.role,...(b.options?{options:[...b.options]}:{})}))};
  return state.edits[m.editKey];
 }
 function invalidateEdit(step){
@@ -102,9 +102,12 @@ function invalidateEdit(step){
  if(step===5)for(const m of design().modules){const result=$('#result-'+m.id);if(result)result.innerHTML='已修改規準；請按「套用文字與更新預覽」再試算。';}
 }
 function editingErrors(){return design().modules.flatMap(m=>rubricErrors(m.profile,m.blocks).map(e=>m.constructName+'：'+e));}
-function editNotice(){return '<div id="edit-status" class="edit-status" role="status">'+(state.editError?E(state.editError):'欄位已填入候選內容；直接修改文字，下一關及成品會同步使用。')+'</div>';}
+function editNotice(){return state.editError?'<div id="edit-status" class="edit-status attention" role="alert" tabindex="-1"><strong>'+E(state.editError)+'</strong></div>':'<div id="edit-status" class="edit-status" role="status">欄位已填入候選內容；直接修改文字，下一關及成品會同步使用。</div>';}
+function moduleJump(d){return d.modules.length>1?'<nav class="module-jump" aria-label="快速定位構念">'+d.modules.map(m=>'<a href="#module-'+E(m.id)+'">'+E(m.constructName)+'</a>').join('')+'</nav>':'';}
 function questionEditors(m){
- return '<div class="questions">'+m.blocks.filter(b=>b.id!=='count-evidence').map((b,i)=>'<div class="edit-question"><div class="edit-heading"><strong>第 '+b.number+' 題</strong>'+tag(b.role==='score'?'計分題':'背景・不計分',b.role==='score'?'good':'')+'</div>'+editable(m,'blocks.'+i+'.title',b.title,'題目標題','input')+editable(m,'blocks.'+i+'.prompt',b.prompt,'題幹與作答指示')+(b.options&&b.role!=='score'?b.options.map((o,j)=>editable(m,'blocks.'+i+'.options.'+j,o,'選項 '+(j+1),'input')).join(''):'')+'</div>').join('')+'</div>';
+ return '<div class="questions">'+m.blocks.filter(b=>b.id!=='count-evidence').map((b,i)=>'<div class="edit-question"><div class="edit-heading"><strong>第 '+b.number+' 題</strong>'+tag(b.role==='score'?(b.sourceRole==='background'?'補充證據':'主要評分證據'):'引導題・不獨立計分',b.role==='score'?'good':'neutral')+'</div><p class="role-explanation">'+E(b.roleReason)+'</p>'+
+ (evidenceRoleEditable(b,m.profile)?'<label class="evidence-toggle"><input type="checkbox" data-evidence-module="'+E(m.id)+'" data-evidence-block="'+E(b.id)+'" '+(b.role==='score'?'checked':'')+'> 納入本構念的共同評分證據（不另加分）</label>':'')+
+ editable(m,'blocks.'+i+'.title',b.title,'題目標題','input')+editable(m,'blocks.'+i+'.prompt',b.prompt,'題幹與作答指示')+(b.options&&(b.role!=='score'||b.sourceRole==='background')?b.options.map((o,j)=>editable(m,'blocks.'+i+'.options.'+j,o,'選項 '+(j+1),'input')).join(''):'')+'</div>').join('')+'</div>';
 }
 function qualitativeEditors(m){
  return '<div class="grade-edit-list">'+m.profile.levels.map((l,i)=>'<div class="grade-edit"><div class="grade-letter grade-'+l.grade+'">'+l.grade+'</div><div class="grade-edit-fields">'+editable(m,'profile.levels.'+i+'.description',l.description,'質性評量規準')+editable(m,'profile.anchors.'+i+'.text',m.profile.anchors[i]?.text||'','學生作答示範（教師參考）')+'</div></div>').join('')+'</div>';
@@ -124,8 +127,8 @@ function quantitativeEditors(m){
 }
 function renderRules(){
  const d=design();
- return head('可編輯的候選內容')+editNotice()+
- d.modules.map(m=>'<section class="panel"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+'</p></div>'+tag(m.mode,'good')+'</div>'+
+ return head('可編輯的候選內容')+editNotice()+note('題目與分數的關係','引導題供情境、理解或回饋，預設不獨立計分。主要與教師指定的補充證據，依同一構念規準合併判讀，不按題數加分。直接量尺不增設評分題。')+moduleJump(d)+
+ d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+'</p></div>'+tag(m.mode,'good')+'</div>'+
  '<div class="module-meta">'+tag(m.toolName)+tag(m.edited?'本次已編修':'主題化候選',m.edited?'good':'warn')+'</div>'+
  '<div class="form-field"><label for="scenario-'+m.id+'">選擇情境版本</label><select id="scenario-'+m.id+'" data-scenario="'+m.id+'">'+m.scenarios.map(x=>'<option value="'+E(x.id)+'" '+(x.id===m.scenarioId?'selected':'')+'>'+E(x.label)+'</option>').join('')+'</select></div>'+
  '<details open><summary>編輯學習單題目</summary>'+questionEditors(m)+'</details>'+
@@ -147,7 +150,7 @@ function simulator(m){
 }
 function renderScoring(){
  const d=design();
- return head('A–E 雙層指引')+editNotice()+d.modules.map(m=>'<section class="panel"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+' · 第 '+m.scoreNumbers.join('、')+' 題</p></div>'+tag(m.profile.mechanismLabel,'good')+'</div>'+
+ return head('A–E 雙層指引')+editNotice()+moduleJump(d)+d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+' · 第 '+m.scoreNumbers.join('、')+' 題</p></div>'+tag(m.profile.mechanismLabel,'good')+'</div>'+
  '<h3>量化條件編修</h3>'+quantitativeEditors(m)+
  '<div class="buttons">'+action('套用文字與更新預覽','preview-edit',m.id,'primary small')+action('還原此情境預設','edit-reset',m.id,'small')+'</div>'+
  '<h3>雙層評分表預覽</h3>'+rubricTable(m.profile,true)+'<h3>分項給分標準</h3>'+renderCriteria(m.profile,m.scoreNumbers)+simulator(m)+
@@ -169,7 +172,7 @@ function studentPaper(d){
  return `<article class="paper"><p class="paper-label">健康教育・學生學習單（候選草案）</p><h2>${E(d.topic.name)} 情意評量</h2><div class="student-meta"><span>班級：________</span><span>座號：______</span><span>姓名：__________</span><span>日期：________</span></div><p>請根據情境寫下自己的真實想法與感受。這些題目沒有標準立場答案，不需要揭露個人不願分享的經驗。選擇題請依題意勾選一項。</p>${d.modules.map((m,i)=>`<section class="paper-section"><h3>第 ${i+1} 部分　${E(m.blocks[0].title)}</h3>${m.blocks.map(questionBlock).join('')}</section>`).join('')}</article>`;
 }
 function teacherPaper(d){
- return `<article class="paper"><p class="paper-label">健康教育・教師評分指引（候選草案）</p><h2>${E(d.topic.name)} 評分指引</h2><p>向度：${E(d.modules.map(m=>m.constructName).join('、'))}｜工具：${E(d.scheme.tools.map(t=>kb.tool[t].name).join('、'))}</p><p class="footnotes">此為研究候選模組，教師須審閱並依實際作答判讀。尚未經正式品質與信效度驗證。</p>${d.modules.map(m=>`<section class="paper-section"><h3>${E(m.constructName)}（評分題號：第 ${m.scoreNumbers.join('、')} 題）</h3><p>${E(m.objective)}　採${E(m.profile.mechanismLabel)}。</p><p class="footnotes">${m.blocks.filter(b=>b.role==='background').length?'背景題號：第 '+m.blocks.filter(b=>b.role==='background').map(b=>b.number).join('、')+' 題，不計分。':''}</p>${rubricTable(m.profile,true)}<h3>逐分給分條件／達成狀態</h3>${renderCriteria(m.profile,m.scoreNumbers)}<div class="rule-box">${m.profile.notes.map(n=>'<p>'+E(n)+'</p>').join('')}<p>缺答、模糊、拒答及無法判明不自動視為 0 分或 E 級。</p></div><h3>${m.profile.anchorStatus==='numeric_only'?'數值測試（語意錨例待建立）':'五級候選錨例'}</h3>${anchors(m.profile)}<p class="footnotes">來源：${E(m.sources.join('；'))}。</p></section>`).join('')}<p class="footnotes">各構念獨立評分，不跨構念自動加總。</p></article>`;
+ return `<article class="paper"><p class="paper-label">健康教育・教師評分指引（候選草案）</p><h2>${E(d.topic.name)} 評分指引</h2><p>向度：${E(d.modules.map(m=>m.constructName).join('、'))}｜工具：${E(d.scheme.tools.map(t=>kb.tool[t].name).join('、'))}</p><p class="footnotes">此為研究候選模組，教師須審閱並依實際作答判讀。尚未經正式品質與信效度驗證。</p>${d.modules.map(m=>`<section class="paper-section"><h3>${E(m.constructName)}（評分題號：第 ${m.scoreNumbers.join('、')} 題）</h3><p>${E(m.objective)}　採${E(m.profile.mechanismLabel)}。</p><p class="footnotes">${m.blocks.filter(b=>b.role==='background').length?'引導題：第 '+m.blocks.filter(b=>b.role==='background').map(b=>b.number).join('、')+' 題，預設不獨立計分。':''}</p><p class="footnotes">依所列評分題號合併判讀構念證據，不逐題加總、不重複計分。直接量尺只依指定選項判等。</p>${rubricTable(m.profile,true)}<h3>逐分給分條件／達成狀態</h3>${renderCriteria(m.profile,m.scoreNumbers)}<div class="rule-box">${m.profile.notes.map(n=>'<p>'+E(n)+'</p>').join('')}<p>缺答、模糊、拒答及無法判明不自動視為 0 分或 E 級。</p></div><h3>${m.profile.anchorStatus==='numeric_only'?'數值測試（語意錨例待建立）':'五級候選錨例'}</h3>${anchors(m.profile)}<p class="footnotes">來源：${E(m.sources.join('；'))}。</p></section>`).join('')}<p class="footnotes">各構念獨立評分，不跨構念自動加總。</p></article>`;
 }
 function qualityPaper(d){
  return `<article class="paper"><h2>結構檢核與人工審查</h2><p>此處僅呈現目前實際執行的程式結構檢查，不宣稱 V01–V15 全部通過。</p>
@@ -182,7 +185,7 @@ function renderOutput(){
  return head('評量成品預覽')+note(state.confirmed?'教師已確認本次設計內容':'待教師確認成品',state.confirmed?'已確認內容不等於品質檢核或信效度通過。可列印或匯出設計紀錄。':'目前生成的是候選草案。請檢閱實際題目、給分標準及結構檢核，再確認本次內容。',state.confirmed?'':'warn')+
  `<div class="output-toolbar"><div class="segmented" role="group" aria-label="切換文件">${[['student','學生學習單'],['teacher','教師評分指引'],['quality','檢核摘要']].map(([id,label])=>`<button type="button" class="${id===tab?'active':''}" data-action="tab" data-value="${id}" aria-pressed="${id===tab}">${label}</button>`).join('')}</div><div class="buttons">${action('匯出設計 JSON','export','','small')+action('返回編修','go','4','small')}${action('列印／另存 PDF','print','','small')}</div></div>
  <div id="paper-preview">${tab==='student'?studentPaper(d):tab==='teacher'?teacherPaper(d):qualityPaper(d)}</div>
- <div class="footer-actions"><span class="footer-detail">${state.confirmed?'教師已確認內容；專業品質待審。':d.questionCount+' 題 · '+d.scoredCount+' 個計分題組'}</span><div class="buttons">${action('← 上一步','prev')}${state.confirmed?action('重新設計','reset','','primary'):action('確認成品內容','confirm','','primary')}</div></div>`;
+ <div class="footer-actions"><span class="footer-detail">${state.confirmed?'教師已確認內容；專業品質待審。':d.questionCount+' 題 · '+d.scoredCount+' 題提供評分證據'}</span><div class="buttons">${action('← 上一步','prev')}${state.confirmed?action('重新設計','reset','','primary'):action('確認成品內容','confirm','','primary')}</div></div>`;
 }
 const catalogueInfo={
  topics:['01 健康主題','topics',()=>kb.topics.map(t=>({...t,context:kb.contexts.find(c=>c.id===t.id),generated:pilotConstructs(kb,t.id).length})),r=>r.name+' · '+r.curriculum],
@@ -199,12 +202,12 @@ function downloadJson(payload,filename){
 function renderCatalogue(){
  const [title,key,getRows,label]=catalogueInfo[catalogTab],rows=getRows(),found=catalogRecord!==null?rows[catalogRecord]:null;
  const stats=Object.fromEntries(['priority','extended','exploratory','deferred'].map(t=>[t,kb.relationships.filter(x=>x.tier===t).length]));
- return '<main class="content catalogue"><div class="page-head"><div><h1>資料庫總覽</h1><p class="subtitle">六大資料庫 · 保留原研究與候選內容的區別</p></div>'+action('返回設計','catalog','','small')+'</div>'+
+ return '<main class="content catalogue" id="content" tabindex="-1"><div class="page-head"><div><h1>資料庫總覽</h1><p class="subtitle">六大資料庫 · 保留原研究與候選內容的區別</p></div>'+action('返回設計','catalog','','small')+'</div>'+
  '<div class="catalog-grid">'+Object.entries(catalogueInfo).map(([id,[name,,get]])=>'<button class="construct-card '+(catalogTab===id?'selected':'')+'" data-action="catalog-tab" data-value="'+id+'"><strong>'+name+'</strong><p>'+get().length+' 筆</p></button>').join('')+'</div>'+
- note('資料涵蓋與使用狀態','工具 × 構念 170 筆原矩陣；主題 × 構念 170 筆：優先 '+stats.priority+'、延伸 '+stats.extended+'、探索 '+stats.exploratory+'、暫緩 '+stats.deferred+'。')+
+ note('資料涵蓋與使用狀態','工具 × 構念 170 筆原矩陣與 180 筆修訂候選；主題 × 構念 180 筆：優先 '+stats.priority+'、延伸 '+stats.extended+'、探索 '+stats.exploratory+'、暫緩 '+stats.deferred+'。')+
  '<section class="panel"><div class="section-header"><h2>'+title+'</h2>'+action('匯出這個資料庫','catalog-export','','small')+'</div>'+
  '<label for="catalog-record">選擇記錄（'+rows.length+' 筆）</label><select id="catalog-record" data-catalog-record><option value="">選擇記錄查看內容</option>'+rows.map((r,i)=>'<option value="'+i+'" '+(catalogRecord===i?'selected':'')+'>'+E(label(r))+'</option>').join('')+'</select>'+
- (catalogTab==='relations'?'<p class="section-caption">原始工具矩陣另可完整匯出：</p>'+action('匯出原始 170 筆工具矩陣','catalog-matrix','','small'):'')+
+ (catalogTab==='relations'?'<p class="section-caption">原始工具矩陣另可完整匯出：</p>'+action('匯出原始 170 筆工具矩陣','catalog-matrix','','small')+action('匯出修訂 180 筆候選矩陣','catalog-revision','','small'):'')+
  (found?'<details open><summary>完整記錄</summary><pre class="catalog-json">'+E(JSON.stringify(found,null,2))+'</pre></details>':'')+
  (catalogTab==='topics'&&found?'<h3>編輯主題情境（本次使用）</h3><p class="section-caption">只可編輯候選情境的文字參數；不修改原課綱、推薦、構念或矩陣。套用後重新組裝候選模組，清除進行中的設計。請另匯出 JSON 保留修改內容。</p><textarea id="context-editor" rows="12" spellcheck="false">'+E(JSON.stringify(found.context.scenarios[0].vars,null,2))+'</textarea><div class="buttons">'+action('套用情境修改','catalog-apply','','primary small')+action('匯出完整情境資料','catalog-contexts','','small')+action('還原預設情境','catalog-restore','','small')+'</div>':'')+
  (catalogNotice?note('情境編輯',catalogNotice):'')+'</section></main>';
@@ -225,7 +228,7 @@ function applyContext(){
 function render(){
  if(catalogOpen){$("#app").innerHTML=renderCatalogue();return;}
  const body=[renderTopics,renderConstructs,renderSchemes,renderRules,renderScoring,renderOutput][state.step-1]();
- $('#app').innerHTML=sidebar()+`<main class="content" id="content">${body}</main>`;
+ $('#app').innerHTML=sidebar()+`<main class="content" id="content" tabindex="-1">${body}</main>`;
 }
 function allowedNext(){
  if(state.step===1)return !!topic();
@@ -247,13 +250,14 @@ document.addEventListener('click',e=>{
  case 'catalog':catalogOpen=!catalogOpen;catalogNotice='';render();return;
  case 'catalog-tab':catalogTab=v;catalogRecord=null;catalogNotice='';break;
  case 'catalog-export':downloadJson(catalogueInfo[catalogTab][2](),catalogueInfo[catalogTab][1]+'.json');return;
- case 'catalog-matrix':downloadJson(kb.matrix,'matching_matrix.json');return;
+ case 'catalog-matrix':downloadJson(kb.originalMatrix,'matching_matrix_original.json');return;
+ case 'catalog-revision':downloadJson(kb.matrix,'matching_matrix_beta04.json');return;
  case 'catalog-contexts':downloadJson(kb.contexts,'topic_contexts.json');return;
  case 'catalog-apply':applyContext();break;
  case 'catalog-restore':kb=baseKB;state=initial();catalogNotice='已還原預設情境。';break;
  case 'go':if(Number(v)<=state.furthest)go(Number(v));return;
  case 'prev':go(Math.max(1,state.step-1));return;
- case 'next':if(allowedNext()){if(state.step>=4){const errors=editingErrors();if(errors.length){state.editError=errors.join('；');render();return;}}go(state.step+1);}return;
+ case 'next':if(allowedNext()){if(state.step>=4){const errors=editingErrors();if(errors.length){state.editError=errors.join('；');render();$('#edit-status')?.focus?.();return;}}go(state.step+1);}return;
  case 'topic':if(state.topicId!==v){clearAfter(1);state.topicId=v;state.all=false;}break;
  case 'construct':if(DEFERRED.has(v))return;state.constructIds=state.constructIds.includes(v)?state.constructIds.filter(x=>x!==v):[...state.constructIds,v];clearAfter(2);break;
  case 'all':state.all=!state.all;break;
@@ -279,6 +283,12 @@ document.addEventListener('change',e=>{
  const el=e.target;
  if(Object.hasOwn(el.dataset,'catalogRecord')){catalogRecord=el.value===''?null:Number(el.value);catalogNotice='';render();return;}
  if(el.dataset.scenario){state.scenarios[el.dataset.scenario]=el.value;clearAfter(4);render();return;}
+ if(el.dataset.evidenceModule){
+  const m=currentModule(el.dataset.evidenceModule),b=m?.blocks.find(b=>b.id===el.dataset.evidenceBlock);
+  if(!m||!b||!evidenceRoleEditable(b,m.profile))return;
+  editDraft(m).blocks.find(x=>x.id===b.id).role=el.checked?'score':'background';
+  invalidateEdit(4);render();document.querySelector('[data-evidence-module="'+m.id+'"][data-evidence-block="'+b.id+'"]')?.focus?.();return;
+ }
  if(el.dataset.mechanism){
   const m=currentModule(el.dataset.mechanism);
   if(!m||el.value===m.profile.mechanism)return;
@@ -307,15 +317,15 @@ document.addEventListener('input',e=>{
  }
  draft.profile.anchorStatus='teacher_candidate';invalidateEdit(state.step);
 });
-const DRAFT_KEY='assessment-assistant-beta03-draft';
+const DRAFT_KEY='assessment-assistant-beta04-draft';
 function saveDraft(){
- try{localStorage.setItem(DRAFT_KEY,JSON.stringify({version:3,state,contexts:kb.contexts}));window.alert('草稿已儲存於目前瀏覽器；不會上傳 GitHub。');}
+ try{localStorage.setItem(DRAFT_KEY,JSON.stringify({version:4,state,contexts:kb.contexts}));window.alert('草稿已儲存於目前瀏覽器；不會上傳 GitHub。');}
  catch(e){window.alert('無法儲存草稿：'+e.message);}
 }
 function loadDraft(){
  try{
-  const raw=localStorage.getItem(DRAFT_KEY);if(!raw){window.alert('目前沒有已儲存草稿。');return;}
-  const data=JSON.parse(raw);if(data.version!==3)throw new Error('草稿版本不相容');
+  const raw=localStorage.getItem(DRAFT_KEY);if(!raw){window.alert('目前沒有 Beta 0.4 草稿。舊版草稿保留於原版本，不會自動轉換 C17 規準。');return;}
+  const data=JSON.parse(raw);if(data.version!==4)throw new Error('草稿版本不相容');
   if(!window.confirm('載入本機草稿並取代目前的設計？'))return;
   const next=indexData({...baseKB,contexts:data.contexts,modules:baseKB.seedModules});
   if(validateData(next).length)throw new Error('草稿的情境資料不合法');

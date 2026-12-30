@@ -53,7 +53,7 @@ test('offline build and six-stage render/interaction smoke',async()=>{
  click('tab','teacher');assert.match(view(),/編修後的交通安全 A 級規準/);assert.match(view(),/編修後的交通安全作答示例/);assert.match(view(),/本主題四項完整並說明條件差異/);
  click('tab','student');assert.match(view(),/行人交通安全/);
  click('save-draft');click('go','1');click('topic','Aa');click('load-draft');assert.match(view(),/本次教師自訂路口題目/);
- click('catalog');assert.match(view(),/資料庫總覽/);assert.match(view(),/533 筆/);
+ click('catalog');assert.match(view(),/資料庫總覽/);assert.match(view(),/593 筆/);
  click('catalog-tab','relations');assert.match(view(),/原始 170 筆工具矩陣/);
  click('catalog-tab','topics');listeners.change({target:{dataset:{catalogRecord:''},value:'1'}});
  assert.match(view(),/編輯主題情境/);

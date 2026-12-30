@@ -119,6 +119,20 @@
         "required_evidence": "自身內在狀態與行為、選擇的連結。",
         "adaptation": "S3與S4明確連結內在狀態和選擇，不只列影響。",
         "review_flag": null
+      },
+      {
+        "construct_id": "C17",
+        "fit": "×",
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "原任務聚焦自身，沒有他人觀點證據。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "×",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "自我任務無他人關懷證據。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -272,6 +286,20 @@
         "required_evidence": "自身內在狀態與行為、選擇的連結。",
         "adaptation": "S2–S5保留反應、因素及因應關係。",
         "review_flag": null
+      },
+      {
+        "construct_id": "C17",
+        "fit": "×",
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "題目以自我為主。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "×",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "自我覺察不直接評關懷。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -411,6 +439,20 @@
         "required_evidence": "自身內在狀態與行為、選擇的連結。",
         "adaptation": "S1增問內在感受或想法如何影響生活習慣；現況選項本身不足。",
         "review_flag": null
+      },
+      {
+        "construct_id": "C17",
+        "fit": "×",
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "人際後果仍以自己的生活影響為中心。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "×",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "自己的後果不直接呈現重視他人。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -564,6 +606,20 @@
         "required_evidence": "自身內在狀態與行為、選擇的連結。",
         "adaptation": "S3須連結需求／感受與自身行為，不只陳述健康知識。",
         "review_flag": null
+      },
+      {
+        "construct_id": "C17",
+        "fit": "×",
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "不以理解他人感受或需求為目標。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "×",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "未明問他人健康與福祉。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -719,9 +775,16 @@
       {
         "construct_id": "C17",
         "fit": "○",
-        "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
-        "adaptation": "另問他人觀點、感受、需求及情境依據，容許合理差異。",
-        "review_flag": null
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "人我與社會面向可延伸至他人處境，需新增觀點提問。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "○",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "人我面向可延伸關懷態度，須新增立場及理由。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -875,9 +938,16 @@
       {
         "construct_id": "C17",
         "fit": "◎",
-        "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
-        "adaptation": "S3必須提供他人觀點、需求與情境依據，不能只寫尊重。",
-        "review_flag": null
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "了解、尊重區塊可直接提供觀點取替及需求線索。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "◎",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "關懷、尊重區塊直接支持關懷立場，須與理解分問。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -1032,9 +1102,16 @@
       {
         "construct_id": "C17",
         "fit": "○",
-        "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
-        "adaptation": "另問他人觀點、感受、需求及情境依據，容許合理差異。",
-        "review_flag": null
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "原題問態度意願，須另問他人觀點與情境線索。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "◎",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "同理關懷態度可媒合，分問重視他人及界線，不以行動意願代替。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -1162,9 +1239,16 @@
       {
         "construct_id": "C17",
         "fit": "○",
-        "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
-        "adaptation": "另設具體當事人觀點與需求開放欄；信心不能證明同理。",
-        "review_flag": null
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "自陳能力信心不等於了解，須另問具體理解。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "○",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "能力信心不等於重視他人，須新增關懷立場提問。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -1315,10 +1399,17 @@
       },
       {
         "construct_id": "C17",
+        "fit": "○",
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "友善語言不必然有觀點理解，須另問情境線索。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
         "fit": "◎",
-        "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
-        "adaptation": "S2蒐集觀點取替、感受及需求依據，不只善意口號。",
-        "review_flag": null
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "關懷語言可提供情境入口，須另問其重視與理由。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [
@@ -1481,9 +1572,16 @@
       {
         "construct_id": "C17",
         "fit": "○",
-        "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
-        "adaptation": "另問他人觀點、感受、需求及情境依據，容許合理差異。",
-        "review_flag": null
+        "required_evidence": "辨識他人在健康情境中的感受、需求及觀點，依情境線索推想並理解差異與不確定性；不以是否關懷、協助或採取行動評分。",
+        "adaptation": "行動動機可能涉及他人，須另問觀點及需求。",
+        "review_flag": "拆分後候選適配值，待審查"
+      },
+      {
+        "construct_id": "C18",
+        "fit": "○",
+        "required_evidence": "表達對他人健康、福祉與尊嚴的重視及關懷立場，尊重其自主與界線；不以推測感受的準確度、幫助方法數量或實際行動評分。",
+        "adaptation": "行動動機可能涉及關懷，須辨別重視他人與外在要求。",
+        "review_flag": "拆分後候選適配值，待審查"
       }
     ],
     "excluded_constructs": [

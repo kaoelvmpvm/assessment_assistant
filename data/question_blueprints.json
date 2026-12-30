@@ -317,30 +317,62 @@
     "blocks": [
       {
         "id": "other",
-        "title": "理解他人",
-        "prompt": "情境中的人物：{{other}}。你認為這個人可能有什麼感受或需求？從哪些情境線索推想？",
+        "title": "辨識他人",
+        "prompt": "情境中的人物：{{other}}。你認為此人可能有什麼感受、需求或觀點？",
         "type": "text",
         "role": "score",
         "lines": 3
       },
       {
-        "id": "care",
-        "title": "關懷與理解",
-        "prompt": "你如何理解這個人的立場？如果你在場，會怎樣表達尊重與關懷？為什麼？",
+        "id": "perspective",
+        "title": "從對方觀點理解",
+        "prompt": "從哪些情境線索推想？站在對方的立場，為何可能有這樣的感受或需求？",
         "type": "text",
         "role": "score",
         "lines": 3
       },
       {
         "id": "otherchange",
-        "title": "個別差異",
-        "prompt": "若這個人和你的想法不同，或不希望受到協助，你會如何理解並尊重其感受、需求及自主選擇？為什麼？",
+        "title": "差異與推測",
+        "prompt": "如果同樣的情境中有人有不同感受，你認為可能是什麼原因？你對自己的推測有何不確定之處？",
         "type": "text",
         "role": "score",
         "lines": 3
       }
     ],
     "status": "candidate",
-    "source": "KB07 V1.5 必要證據；Beta 0.2 原創題幹"
+    "source": "Beta 0.4 拆分後獨立證據題組"
+  },
+  {
+    "id": "C18",
+    "constructId": "C18",
+    "blocks": [
+      {
+        "id": "care",
+        "title": "關懷立場",
+        "prompt": "情境中的人物：{{other}}。在這個健康情境中，你是否在意此人的健康、福祉或尊嚴？為什麼？請寫出自己的真實想法。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "boundary",
+        "title": "尊重與關懷",
+        "prompt": "如果對方的選擇與你不同，你會如何看待他的自主和界線？這和你是否在意對方有什麼關係？",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      },
+      {
+        "id": "limits",
+        "title": "面對限制",
+        "prompt": "假如對方不想接受協助，或你無法親自幫忙，你對他的關懷立場會改變嗎？為什麼？不必提出具體協助行動。",
+        "type": "text",
+        "role": "score",
+        "lines": 3
+      }
+    ],
+    "status": "candidate",
+    "source": "Beta 0.4 拆分後獨立證據題組"
   }
 ]

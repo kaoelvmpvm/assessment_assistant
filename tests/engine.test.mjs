@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {indexData,validateData,pilotConstructs,rankSchemes,buildDesign,gradeFor,scoreProfile,designChecks,DEFERRED,changeMechanism,resizeCount,rubricErrors,gradeThreshold} from '../src/engine.mjs';
 const read=path=>JSON.parse(readFileSync(new URL('../data/'+path,import.meta.url),'utf8'));
-const kb=indexData({topics:read('topics.json'),constructs:read('reference/constructs.json').items,tools:read('reference/assessment_tools.json').items,matrix:read('reference/matching_matrix.json').items,curriculum:read('reference/curriculum.json').items,prototypes:read('reference/prototypes.json').items,profiles:read('scoring_profiles.json'),modules:read('modules.json'),relationships:read('relationships.json'),contexts:read('topic_contexts.json'),templates:read('tool_templates.json'),adapters:read('tool_adapters.json'),blueprints:read('question_blueprints.json'),deferred:read('deferred_constructs.json'),evidence:read('topic_evidence.json')});
+const kb=indexData({topics:read('topics.json'),constructs:read('reference/constructs.json').items,tools:read('reference/assessment_tools.json').items,matrix:read('reference/matching_matrix.json').items,curriculum:read('reference/curriculum.json').items,prototypes:read('reference/prototypes.json').items,profiles:read('scoring_profiles.json'),modules:read('modules.json'),relationships:read('relationships.json'),contexts:read('topic_contexts.json'),templates:read('tool_templates.json'),adapters:read('tool_adapters.json'),blueprints:read('question_blueprints.json'),deferred:read('deferred_constructs.json'),evidence:read('topic_evidence.json'),revision:read('construct_revision.json')});
 test('data contract: unique identities, matrix, modules, scoring',()=>assert.deepEqual(validateData(kb),[]));
 test('closed set and deferred constructs',()=>{assert.equal(rankSchemes(kb,'xyz',['C04']).length,0);for(const c of DEFERRED)assert.equal(rankSchemes(kb,'Fb',[c]).length,0);});
 test('each tool improves at least one dimension in pair; no × in covered schemes',()=>{for(const t of kb.topics){for(const c of t.recommended){const results=rankSchemes(kb,t.id,[c.id]);assert.ok(results.every(r=>r.tools.length===1&&r.vector.every(v=>v.fit!=='×')));}}});
@@ -15,14 +15,14 @@ test('direct scale score, valid minimum and missing responses',()=>{for(const c 
 test('M05 non-dominance uses ordinal comparisons, not weighted average; schemes repeat deterministically',()=>{const a=rankSchemes(kb,'Fb',['C04','C12']);assert.deepEqual(a,rankSchemes(kb,'Fb',['C04','C12']));assert.ok(a.some(x=>x.id==='T03'&&!x.dominated));assert.ok(a.every(x=>x.covered));});
 
 test('source coverage and authored module policy',()=>{
- assert.equal(kb.relationships.length,170);
+ assert.equal(kb.relationships.length,180);
  for(const r of kb.relationships){
   const modules=kb.modules.filter(m=>m.topicId===r.topicId&&m.constructId===r.constructId);
   if(r.tier==='deferred'||(r.tier==='exploratory'&&r.constructId!=='C02'))assert.equal(modules.length,0);
   else assert.ok(modules.length>0);
  }
  assert.ok(kb.modules.filter(m=>m.status==='generated_candidate_requires_review').every(m=>['◎','○'].includes(kb.fit[m.toolId+':'+m.constructId].fit)));
- assert.equal(new Set(kb.modules.map(m=>m.constructId)).size,14);
+ assert.equal(new Set(kb.modules.map(m=>m.constructId)).size,15);
  console.log('candidate module combinations:',kb.modules.length,'topic/construct pairs:',new Set(kb.modules.map(m=>m.topicId+':'+m.constructId)).size);
 });
 
@@ -76,4 +76,29 @@ test('edited design is isolated from source and count questions/thresholds synch
  assert.match(edited.profile.anchors[0].text,/自訂的作答/);
  assert.notEqual(buildDesign(kb,selection).modules[0].blocks[0].prompt,edited.blocks[0].prompt);
  assert.equal(kb.profile.C03.mechanism,'hierarchical');
+});
+test('C17/C18 split is independent; original 17/170 remain intact and overlay is idempotent',()=>{
+ assert.equal(kb.construct.C17.domain,'健康覺察');assert.equal(kb.construct.C18.domain,'健康正向態度');
+ assert.equal(kb.originalConstructs.length,17);assert.equal(kb.originalMatrix.length,170);
+ assert.equal(kb.matrix.length,180);assert.equal(kb.modules.length,593);
+ const next=indexData({...kb,modules:kb.seedModules});assert.deepEqual(validateData(next),[]);assert.equal(next.matrix.length,180);
+ for(const topic of kb.topics){assert.ok(pilotConstructs(kb,topic.id).includes('C18'));const m=buildDesign(kb,{topicId:topic.id,constructIds:['C18'],schemeId:'T06'}).modules[0];assert.match(m.profile.criteria[0].one,/健康、福祉或尊嚴/);assert.ok(m.profile.criteria.every(c=>c.example));}
+ const d=buildDesign(kb,{topicId:'Aa',constructIds:['C17','C18'],schemeId:'T06'});
+ assert.equal(d.modules.length,2);
+ assert.ok(d.modules[0].profile.criteria.every(c=>!c.label.includes('關懷')));
+ assert.ok(d.modules[1].profile.criteria.every(c=>!c.label.includes('推測')));
+ assert.equal(new Set(d.modules.flatMap(m=>m.scoreNumbers)).size,d.scoredCount);
+});
+test('supplementary evidence role changes do not change score thresholds or original data',()=>{
+ const selection={topicId:'Ba',constructIds:['C03'],schemeId:'T03'};
+ const m=buildDesign(kb,selection).modules[0];
+ const b=m.blocks.find(b=>b.role==='background'&&['text','sequence','impactTable','recognitionTable'].includes(b.type));
+ assert.ok(b);
+ const blocks=m.blocks.map(b=>({id:b.id,title:b.title,prompt:b.prompt,role:'score'}));
+ const edited=buildDesign(kb,{...selection,edits:{[m.editKey]:{blocks}}}).modules[0];
+ assert.equal(edited.blocks.find(x=>x.id===b.id).role,'score');assert.equal(edited.profile.max,m.profile.max);
+ assert.equal(buildDesign(kb,selection).modules[0].blocks.find(x=>x.id===b.id).role,'background');
+ const direct={topicId:'Fb',constructIds:['C12'],schemeId:'T10'},dm=buildDesign(kb,direct).modules[0];
+ const db=dm.blocks.map(b=>({id:b.id,title:b.title,prompt:b.prompt,role:'score'}));
+ assert.equal(buildDesign(kb,{...direct,edits:{[dm.editKey]:{blocks:db}}}).modules[0].scoreNumbers.length,1);
 });

@@ -31,8 +31,8 @@ export function compileModules(data){
    modules.push({id,topicId:r.topicId,constructId:r.constructId,toolId,profileId:p.id,objective:r.tier==='priority'?r.description:p.requiredEvidence,
     status:'generated_candidate_requires_review',recommendationTier:r.tier,mode:'完整模式（候選轉化）',
     core:t.core_blocks.map(b=>b.id+' '+b.label),omit:[],
-    added:[adaptation?.adaptation||'依構念必要證據新增獨立提問', '背景欄不計分；主要欄依 KB07 給分。'],
-    sources:['KB02 '+toolId+'×'+r.constructId+' '+fit.fit,'KB06／'+t.researchFile,'KB07 '+r.constructId,'KB08 '+r.tier,'KB09 雙層表','Beta 0.2：參數化候選題目，尚待語意校準'],
+    added:[adaptation?.adaptation||'依構念必要證據新增獨立提問', '引導欄預設不獨立計分；主要證據合併判讀。'],
+    sources:[(['C17','C18'].includes(r.constructId)?'Beta 0.4 候選適配 ':'KB02 ')+toolId+'×'+r.constructId+' '+fit.fit,'KB06／'+t.researchFile,(['C17','C18'].includes(r.constructId)?'Beta 0.4 拆分規準 ':'KB07 ')+r.constructId,r.source+' '+r.tier,'KB09 雙層表','Beta 0.2：參數化候選題目，尚待語意校準'],
     scenarios:context.scenarios,blocks});
    existing.add(id);
   }
@@ -40,7 +40,12 @@ export function compileModules(data){
  return modules;
 }
 export function indexData(data){
- data={...data,seedModules:data.modules,modules:compileModules(data)};
+ const originalConstructs=data.originalConstructs??data.constructs,originalMatrix=data.originalMatrix??data.matrix;
+ if(data.revision){
+  const ids=new Set(data.revision.constructs.map(c=>c.id));
+  data={...data,constructs:[...originalConstructs.filter(c=>!ids.has(c.id)),...data.revision.constructs],matrix:[...originalMatrix.filter(r=>!ids.has(r.construct_id)),...data.revision.matrix]};
+ }
+ data={...data,originalConstructs,originalMatrix,seedModules:data.modules,modules:compileModules(data)};
  const map=(a,k='id')=>Object.fromEntries(a.map(x=>[x[k],x]));
  return {...data, topic:map(data.topics), construct:map(data.constructs), tool:map(data.tools),
    fit:map(data.matrix.map(x=>({...x,id:x.tool_id+':'+x.construct_id}))),
@@ -95,19 +100,19 @@ export function scoreProfile(profile,inputs){
 export function validateData(kb){
  const errors=[],check=(ok,msg)=>{if(!ok)errors.push(msg);};
  check(kb.topics.length===10&&unique(kb.topics.map(x=>x.id)),'固定十主題');
- check(kb.constructs.length===17&&unique(kb.constructs.map(x=>x.id)),'17構念');
+ check(kb.constructs.length===18&&unique(kb.constructs.map(x=>x.id)),'18構念');
  check(kb.tools.length===10&&unique(kb.tools.map(x=>x.id)),'10工具');
  if(kb.evidence)check(kb.evidence.length===10&&unique(kb.evidence.map(e=>e.id))&&kb.topics.every(t=>kb.evidence.some(e=>e.id===t.id)),'十主題內涵示例');
  if(kb.relationships){
-  check(kb.relationships.length===170&&unique(kb.relationships.map(r=>r.topicId+':'+r.constructId)),'170筆主題構念關係');
+  check(kb.relationships.length===180&&unique(kb.relationships.map(r=>r.topicId+':'+r.constructId)),'180筆主題構念關係');
   check(kb.relationships.every(r=>kb.topic[r.topicId]&&kb.construct[r.constructId]&&['priority','extended','exploratory','deferred'].includes(r.tier)&&(DEFERRED.has(r.constructId)===(r.tier==='deferred'))),'主題構念關係合法');
   check(kb.contexts.length===10&&unique(kb.contexts.map(x=>x.id))&&kb.contexts.every(x=>kb.topic[x.id]),'十個情境庫');
   check(kb.templates.length===10&&kb.adapters.length===10&&unique(kb.templates.map(t=>t.id))&&unique(kb.adapters.map(t=>t.id))&&kb.templates.every(t=>kb.tool[t.id]&&kb.adapters.some(a=>a.id===t.id&&t.core_blocks.every(b=>a.blocks.some(x=>x.sourceBlock===b.id)))),'十種工具及所有核心欄');
-  check(kb.profiles.length===14&&kb.blueprints.length===14&&unique(kb.profiles.map(p=>p.id))&&unique(kb.blueprints.map(b=>b.constructId))&&kb.profiles.every(p=>kb.construct[p.id]&&!DEFERRED.has(p.id)&&kb.blueprints.some(b=>b.constructId===p.id)),'14種可用構念計分與題組');
+  check(kb.profiles.length===15&&kb.blueprints.length===15&&unique(kb.profiles.map(p=>p.id))&&unique(kb.blueprints.map(b=>b.constructId))&&kb.profiles.every(p=>kb.construct[p.id]&&!DEFERRED.has(p.id)&&kb.blueprints.some(b=>b.constructId===p.id)),'15種可用構念計分與題組');
   check(kb.deferred.length===3&&kb.deferred.every(p=>DEFERRED.has(p.construct_id)),'3種暫緩規準');
   check(kb.relationships.filter(r=>['priority','extended'].includes(r.tier)||r.constructId==='C02').every(r=>kb.modules.some(m=>m.topicId===r.topicId&&m.constructId===r.constructId)),'推薦、延伸與C02候選覆蓋');
  }
- check(kb.matrix.length===170&&unique(kb.matrix.map(x=>x.tool_id+':'+x.construct_id)),'170筆唯一矩陣');
+ check(kb.matrix.length===180&&unique(kb.matrix.map(x=>x.tool_id+':'+x.construct_id)),'180筆唯一矩陣');
  check(kb.curriculum.length===6&&kb.prototypes.length===12,'6課綱學習表現與12原型');
  for(const row of kb.matrix){
   check(Object.hasOwn(FIT,row.fit)&&!!kb.tool[row.tool_id]&&!!kb.construct[row.construct_id],'矩陣引用 '+row.tool_id+'/'+row.construct_id);
@@ -174,6 +179,9 @@ export function rankSchemes(kb,topicId,constructIds){
  const n=(p,s)=>p.vector.filter(v=>v.fit===s).length;
  return proposals.sort((a,b)=>Number(a.dominated)-Number(b.dominated)||n(b,'◎')-n(a,'◎')||n(b,'○')-n(a,'○')||n(b,'△')-n(a,'△')||a.tools.length-b.tools.length||a.id.localeCompare(b.id));
 }
+export function evidenceRoleEditable(b,profile){
+ return (b.sourceRole??b.role)==='background'&&profile.mechanism!=='direct'&&['text','sequence','impactTable','recognitionTable'].includes(b.type);
+}
 export function buildDesign(kb,selection){
  const {topicId,constructIds,schemeId,scenarios={},edits={}}=selection;
  const scheme=rankSchemes(kb,topicId,constructIds).find(x=>x.id===schemeId);
@@ -189,6 +197,9 @@ export function buildDesign(kb,selection){
   const blocks=m.blocks.map(b=>{
    const patched=edit?.blocks?.find(x=>x.id===b.id);
    const result={...b,number:++no,prompt:substitute(b.prompt,scenario.vars),...(patched?{title:patched.title,prompt:patched.prompt,...(patched.options?{options:patched.options}:{})}:{})};
+   result.sourceRole=b.role;
+   if(evidenceRoleEditable(b,profile)&&patched?.role==='score')result.role='score';
+   result.roleReason=result.role==='score'?(b.role==='score'?'本構念必要證據題，依共同規準合併判讀。':'教師指定納入同一構念的補充證據；不另加分。'):(profile.mechanism==='direct'?'保留情境、反思與理由回饋；直接量尺只以指定選項計分。':'保留原工具結構、情境或作答引導；預設不作獨立計分證據。');
    if(profile.mechanism==='direct'&&result.role==='score')result.options=profile.options.map(o=>o.label);
    return result;
   });
@@ -199,7 +210,7 @@ export function buildDesign(kb,selection){
   }
   return {...m,scenarioId:scenario.id,scenarioName:scenario.label,editKey:key,edited:!!edit,context,originalProfile,profile,blocks,fit:v.fit,toolName:kb.tool[m.toolId].name,constructName:kb.construct[m.constructId].name_zh,scoreNumbers:blocks.filter(b=>b.role==='score').map(b=>b.number)};
  });
- return {version:'0.3.0-beta',topic:kb.topic[topicId],scheme,modules,questionCount:no,scoredCount:modules.flatMap(m=>m.blocks).filter(b=>b.role==='score').length,
+ return {version:'0.4.0-beta',topic:kb.topic[topicId],scheme,modules,questionCount:no,scoredCount:modules.flatMap(m=>m.blocks).filter(b=>b.role==='score').length,
   status:'候選草案／人工品質審查未完成',selection:{topicId,constructIds:[...constructIds],schemeId,scenarios:Object.fromEntries(modules.map(m=>[m.id,m.scenarioId])),edits}};
 }
 export function gradeThreshold(p,level){

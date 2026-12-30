@@ -8,6 +8,12 @@ with sync_playwright() as p:
  page.on('pageerror', lambda e:errors.append(str(e)))
  page.goto(os.environ.get('BETA_URL','http://127.0.0.1:8000/'))
  page.wait_for_selector('[data-action=topic]')
+ def audit(label):
+  if os.environ.get('AXE_PATH'):
+   page.add_script_tag(path=os.environ['AXE_PATH'])
+   result=page.evaluate("async () => (await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations")
+   print('axe-core',label, json.dumps([{'id':v['id'],'impact':v['impact'],'targets':[n['target'] for n in v['nodes']]} for v in result],ensure_ascii=False))
+ audit('主題')
  assert page.locator('[data-action=topic]').count()==10
  page.locator('[data-action=topic][data-value=Fb]').click()
  page.locator('[data-action=next]').click()
@@ -17,6 +23,7 @@ with sync_playwright() as p:
  page.locator('[data-action=scheme][data-value="T03+T10"]').click()
  page.locator('[data-action=next]').click()
  assert page.locator('select[data-scenario]').count()==2
+ audit('編輯規準')
  page.locator('[data-edit-module="Fb-C04-T03"][data-edit-path="blocks.0.prompt"]').fill('教師自訂：疾病對生活會有什麼影響？')
  page.locator('select[data-scenario="Fb-C12-T10"]').select_option('transit')
  page.locator('[data-action=next]').click()
@@ -32,6 +39,7 @@ with sync_playwright() as p:
  assert '教師自訂：疾病對生活會有什麼影響？' in page.locator('#paper-preview').inner_text()
  page.locator('[data-action=tab][data-value=teacher]').click()
  assert page.locator('#paper-preview .rubric-table').count()==2
+ audit('教師指引')
  page.locator('[data-action=tab][data-value=quality]').click()
  assert page.locator('#paper-preview').inner_text().count('結構通過')==8
  page.locator('[data-action=confirm]').click()
