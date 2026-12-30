@@ -7,39 +7,40 @@
 <title>健康教育情意評量設計系統</title>
 <style>
 /*
- * Assessment workspace — light paper-like surfaces and restrained blue accent.
+ * Assessment workspace — guided assessment design with generous whitespace and focused editing.
  * Original application design, inspired by desktop/mobile system UI patterns.
  * Colour tokens also scope the white document preview independently of the workspace.
  */
 :root {
   color-scheme: light;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
-  --bg: #f5f6f8;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-raised: #f1f3f6;
-  --surface-inset: #f8f9fb;
-  --surface-hover: #edf1f6;
+  --surface-raised: #f5f5f7;
+  --surface-inset: #fafafa;
+  --surface-hover: #f0f0f3;
   --toolbar: #ffffff;
-  --ink: #252b36;
-  --muted: #535f70;
-  --faint: #687483;
-  --border: #dce1e7;
-  --soft: #e7ebf0;
-  --accent: #205e9b;
-  --accent-solid: #1765ad;
-  --accent-hover: #12558f;
-  --accent-soft: #eaf2fc;
-  --accent-border: #568fce;
-  --good: #2d694c;
-  --good-bg: #e8f4ec;
-  --warn: #80541a;
-  --warn-bg: #fff3de;
+  --ink: #1d1d1f;
+  --muted: #515157;
+  --faint: #65656e;
+  --border: #e1e1e6;
+  --soft: #ececf0;
+  --accent: #005eb8;
+  --accent-solid: #0066cc;
+  --accent-hover: #0055ad;
+  --accent-soft: #eaf4ff;
+  --accent-border: #0066cc;
+  --good: #28664a;
+  --good-bg: #e9f3ec;
+  --warn: #81541a;
+  --warn-bg: #fff4e3;
   --error: #a5313e;
-  --error-bg: #fff0f1;
-  --focus: #2165b0;
-  --shadow: 0 4px 20px #25354b12;
-  --radius: 12px;
-  --radius-small: 8px;
+  --error-bg: #fff1f2;
+  --focus: #0066cc;
+  --shadow: 0 8px 28px #22223b0e;
+  --radius: 20px;
+  --radius-small: 12px;
+  --content-width: 1130px;
   color: var(--ink);
   background: var(--bg);
   font-size: 15px;
@@ -62,9 +63,9 @@ a:focus-visible, summary:focus-visible {
   outline-offset: 3px;
 }
 h1, h2, h3, p { margin: 0; }
-h1 { font-size: clamp(24px, 2.5vw, 30px); line-height: 1.2; font-weight: 750; letter-spacing: -.8px; margin-bottom: 0; }
-h2 { font-size: 19px; line-height: 1.4; font-weight: 700; }
-h3 { font-size: 16px; font-weight: 700; }
+h1 { font-size: clamp(30px, 3.7vw, 42px); line-height: 1.23; font-weight: 720; letter-spacing: -.055em; margin: 0; }
+h2 { font-size: 23px; line-height: 1.4; font-weight: 700; }
+h3 { font-size: 17px; font-weight: 700; }
 .skip-link {
   position: absolute; z-index: 1000; top: 6px; left: 12px; padding: 12px 18px;
   background: var(--surface-raised); color: var(--ink); border: 2px solid var(--accent-border);
@@ -79,12 +80,12 @@ h3 { font-size: 16px; font-weight: 700; }
 
 }
 .top-inner {
-  max-width: 1450px; margin: auto; display: flex; align-items: center;
-  justify-content: space-between; gap: 15px; padding: 10px 32px;
+  max-width: var(--content-width); margin: auto; display: flex; align-items: center;
+  justify-content: space-between; gap: 15px; padding: 12px 24px;
 }
-.brand { display: flex; align-items: center; gap: 13px; text-decoration: none; color: var(--ink); min-width: 0; }
-.brand-text { font-size: 12px; font-weight: 650; line-height: 1.35; color: var(--muted); }
-.brand-text span { display: block; font-size: 20px; font-weight: 740; color: var(--ink); letter-spacing: -.2px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); min-width: 0; }
+.brand-text { font-size: 12px; font-weight: 650; line-height: 1.3; color: var(--muted); white-space: nowrap; }
+.brand-text span { display: block; font-size: 19px; font-weight: 720; color: var(--ink); letter-spacing: -.035em; }
 .header-right { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
 .text-button {
   border: 1px solid transparent; border-radius: 9px; background: transparent; color: var(--muted);
@@ -92,54 +93,56 @@ h3 { font-size: 16px; font-weight: 700; }
 }
 .text-button:hover { color: var(--ink); background: var(--surface-hover); border-color: var(--border); }
 #reset { color: var(--muted); }
-.team-banner { background: var(--surface-inset); border-top: 1px solid var(--soft); }
-.team-inner { max-width: 1450px; margin: auto; padding: 9px 32px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; }
-.team-inner h2 { flex: 0 0 auto; margin: 0; font-size: 13px; font-weight: 720; color: var(--accent); }
+.team-banner { background: var(--surface-raised); border-top: 1px solid var(--soft); }
+.team-inner { max-width: var(--content-width); margin: auto; padding: 9px 24px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; }
+.team-inner h2 { flex: 0 0 auto; margin: 0; font-size: 13px; font-weight: 720; color: var(--ink); }
 .team-inner ul { display: flex; align-items: center; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; gap: 8px 22px; }
-.team-inner li { font-size: 14px; line-height: 1.6; color: var(--muted); }
+.team-inner li { font-size: 13px; line-height: 1.6; color: var(--muted); }
 .team-inner li strong { color: var(--ink); font-weight: 720; }
 .team-inner li + li { border-left: 1px solid var(--border); padding-left: 22px; }
 
-/* Two-column workspace, grouped navigation and selected-state indicators. */
-.app {
-  max-width: 1450px; min-height: calc(100vh - 108px); margin: auto; padding: 24px 32px 36px;
-  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: start;
-}
-.loading { grid-column: 1 / -1; text-align: center; padding: 100px 20px; color: var(--muted); }
-.sidebar { position: static; display: flex; flex-direction: column; gap: 10px; }
-.side-section { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; }
-.side-heading { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 13px; margin: 0 0 8px; color: var(--ink); }
-.step-list { display: grid; gap: 3px; }
+/* Guided navigation: one horizontal workflow and one expandable design summary. */
+.app { max-width: var(--content-width); margin: 0 auto; padding: 0 24px 48px; min-height: calc(100vh - 108px); }
+.loading { text-align: center; padding: 100px 20px; color: var(--muted); }
+.workflow-nav { margin: 0 0 0; border-bottom: 1px solid var(--border); }
+.step-list { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); align-items: stretch; gap: 4px; }
 .step {
-  position: relative; border: 1px solid transparent; display: flex; align-items: center; gap: 10px;
-  text-align: left; border-radius: 10px; background: transparent; padding: 7px 8px; color: var(--muted); width: 100%; font-size: 14px;
+  position: relative; min-width: 0; display: flex; align-items: center; justify-content: center;
+  gap: 7px; padding: 14px 5px 15px; font-size: 13px; font-weight: 600; color: var(--muted);
+  background: transparent; border: 0; border-bottom: 3px solid transparent; text-align: center; min-height: 62px;
 }
 .step .num {
-  width: 27px; height: 27px; display: grid; place-items: center; border-radius: 8px;
-  background: var(--surface-raised); color: var(--muted); font-size: 12px; font-weight: 700; flex: none; font-variant-numeric: tabular-nums;
+  width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%;
+  flex: none; background: var(--surface-raised); color: var(--muted); font-size: 12px; font-weight: 680;
 }
-.step.active { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); font-weight: 720; }
+.step.active { color: var(--accent); border-bottom-color: var(--accent-solid); font-weight: 730; }
 .step.active .num { color: #fff; background: var(--accent-solid); }
-.step.done .num { background: var(--good-bg); color: var(--good); }
-.step:not(.active):not(:disabled):hover { background: var(--surface-hover); color: var(--ink); }
+.step.done .num { color: var(--good); background: var(--good-bg); }
+.step:not(.active):not(:disabled):hover { color: var(--accent); background: var(--surface-raised); }
 .step:disabled { cursor: default; color: var(--faint); }
-.step:disabled .num { color: var(--faint); background: var(--surface-inset); }
-.project-summary dl { margin: 0; display: grid; gap: 12px; }
-.project-summary dl > div + div { border-top: 1px solid var(--soft); padding-top: 10px; }
-.project-summary dt { font-size: 12px; color: var(--muted); }
-.project-summary dd { margin: 3px 0 0; color: var(--ink); font-size: 13px; font-weight: 620; overflow-wrap: anywhere; }
-.project-summary { margin: 0; background: var(--surface); }
-.project-summary summary { overflow-wrap: anywhere; }
-.summary-topic { display: block; font-size: 13px; color: var(--muted); font-weight: 500; padding: 3px 0 0 16px; }
+.step-name { min-width: 0; overflow-wrap: anywhere; line-height: 1.35; }
+.design-context { display: flex; justify-content: flex-end; margin: 9px 0 0; }
+.design-context[hidden] { display: none; }
+.project-summary { border: 0; padding: 0; margin: 0; background: transparent; max-width: 100%; }
+.project-summary summary { color: var(--muted); font-size: 13px; font-weight: 550; text-align: right; padding: 10px 4px; overflow-wrap: anywhere; }
+.summary-topic { display: inline; margin-left: 9px; color: var(--ink); font-weight: 680; }
+.project-summary[open] { border-radius: 12px; background: var(--surface-raised); padding: 0 14px 13px; min-width: min(340px,100%); max-width: min(600px,100%); }
+.project-summary[open] summary { margin-bottom: 9px; text-align: left; }
+.project-summary dl { margin: 0; display: grid; gap: 9px; }
+.project-summary dl > div { display: grid; grid-template-columns: 70px minmax(0,1fr); align-items: start; gap: 8px; }
+.project-summary dt { color: var(--muted); font-size: 12px; }
+.project-summary dd { margin: 0; font-size: 13px; font-weight: 570; overflow-wrap: anywhere; }
 .content { min-width: 0; }
 .content:focus { outline: none; }
-.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin: 0 0 18px; }
-.subtitle { margin-top: 5px; color: var(--muted); font-size: 14px; max-width: 760px; }
-.section-header { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin: 18px 0 10px; }
+.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin: 17px 0 24px; }
+.stage-1 .page-head, .stage-2 .page-head, .stage-3 .page-head { display: block; text-align: center; margin: 30px 0 30px; }
+.stage-1 .page-head { margin: 44px 0 32px; }
+.subtitle { margin-top: 10px; color: var(--muted); font-size: 15px; }
+.section-header { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin: 24px 0 14px; }
 .section-header:first-child { margin-top: 0; }
-.domain-heading { margin-top: 18px; }
-.domain-heading h2 { font-size: 16px; color: var(--muted); }
-.section-caption { font-size: 12px; color: var(--muted); }
+.domain-group { margin: 0 0 32px; }
+.domain-heading { margin: 0 0 14px; font-size: 23px; letter-spacing: -.035em; color: var(--ink); }
+.section-caption { font-size: 13px; color: var(--muted); line-height: 1.65; }
 .notice { display: flex; align-items: flex-start; gap: 11px; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border); border-radius: 13px; padding: 14px 16px; margin-bottom: 18px; font-size: 13px; }
 .notice strong { display: block; font-weight: 730; margin-bottom: 3px; color: inherit; }
 .notice.warn { color: var(--warn); background: var(--warn-bg); border-color: #e5c797; }
@@ -149,24 +152,36 @@ h3 { font-size: 16px; font-weight: 700; }
 .warn .dot { background: var(--warn); }
 .error .dot { background: var(--error); }
 
-/* Topic cards: neutral curriculum codes, colour reserved for selection. */
-.topic-grid, .construct-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+/* Topic chooser: the icon and label are the entry point, not a dashboard tile. */
+.topic-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 12px 14px; }
 .topic-card, .construct-card, .scheme-card {
-  color: var(--ink); background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius); transition: background .16s ease, border-color .16s ease, box-shadow .16s ease;
+  color: var(--ink); background: var(--surface-raised); border: 1px solid transparent;
+  border-radius: var(--radius); transition: background .18s ease, border-color .18s ease, box-shadow .18s ease;
 }
-.topic-card { position: relative; display: flex; align-items: flex-start; gap: 12px; text-align: left; min-height: 86px; padding: 14px; }
-.topic-card:hover, .construct-card:hover:not(:disabled), .scheme-card.ready:hover { background: var(--surface-hover); border-color: #9aa9bb; }
+.topic-card {
+  position: relative; min-width: 0; display: flex; flex-direction: column; align-items: center;
+  text-align: center; gap: 13px; min-height: 170px; padding: 19px 9px 16px; background: transparent;
+}
+.topic-card:hover { background: var(--surface-raised); }
+.topic-icon-wrap {
+  height: 64px; width: 64px; border-radius: 19px; display: grid; place-items: center;
+  background: var(--surface-raised); color: var(--ink); transition: background .16s ease, color .16s ease;
+}
+.topic-icon { width: 36px; height: 36px; display: block; }
+.topic-card:hover .topic-icon-wrap { background: #eaeaeF; }
+.topic-text { min-width: 0; display: grid; gap: 5px; justify-items: center; }
+.topic-text strong { font-size: 17px; font-weight: 700; line-height: 1.35; }
+.topic-text small { font-size: 12px; color: var(--muted); line-height: 1.45; overflow-wrap: anywhere; }
+.topic-card .tag { justify-self: center; }
+.choice-mark { position: absolute; display: none; top: 10px; right: 10px; width: 20px; height: 20px; border-radius: 50%; color: #fff; }
+.selected .choice-mark { display: grid; place-items: center; background: var(--accent-solid); }
+.selected .choice-mark::after { content: '✓'; font-size: 12px; font-weight: 750; }
 .topic-card.selected, .construct-card.selected, .scheme-card.selected { background: var(--accent-soft); border-color: var(--accent-border); box-shadow: inset 0 0 0 1px var(--accent-border); }
-.topic-code {
-  display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 10px;
-  background: var(--surface-raised); border: 1px solid var(--soft); color: var(--muted); font-weight: 700; font-size: 14px;
-}
-.topic-card.selected .topic-code { background: var(--surface); border-color: var(--accent-border); color: var(--accent); }
-.topic-text { flex: 1; min-width: 0; display: grid; gap: 5px; }
-.topic-text strong { font-size: 17px; font-weight: 720; line-height: 1.4; }
-.topic-text small { color: var(--muted); font-size: 12px; line-height: 1.45; }
-.topic-card .tag { margin-top: 3px; }
+.topic-card.selected .topic-icon-wrap { background: #fff; color: var(--accent); }
+.construct-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.construct-card:hover:not(:disabled), .scheme-card.ready:hover { background: var(--surface-hover); }
+.construct-disclosure { display:flex; justify-content: center; margin: 24px 0 14px; }
+.tag { margin-top: 3px; }
 .choice-mark { width: 21px; height: 21px; border-radius: 50%; border: 1.5px solid #8390a0; flex: none; display: grid; place-items: center; color: #fff; margin-top: 2px; }
 .selected .choice-mark { background: var(--accent-solid); border-color: var(--accent-border); }
 .selected .choice-mark::after { content: '✓'; font-size: 12px; font-weight: 750; }
@@ -175,47 +190,52 @@ h3 { font-size: 16px; font-weight: 700; }
 .tag.warn { background: var(--warn-bg); color: var(--warn); }
 .tag.neutral { background: transparent; color: var(--muted); padding: 0; }
 .tag.priority { background: transparent; color: var(--accent); padding: 0; font-weight: 740; }
-.construct-card { padding: 13px 15px; text-align: left; display: flex; flex-direction: column; align-items: stretch; gap: 6px; min-height: 100px; }
-.construct-card:disabled { background: var(--surface-inset); }
+.construct-card { padding: 17px 18px; text-align: left; display: flex; flex-direction: column; align-items: stretch; gap: 8px; min-height: 126px; }
+.construct-card:disabled { background: var(--surface-inset); border-color: var(--border); }
 .construct-card .top { display: flex; align-items: center; gap: 9px; }
 .construct-card .checkbox { width: 20px; height: 20px; flex: none; border: 1.5px solid #8390a0; border-radius: 6px; display: grid; place-items: center; }
 .construct-card.selected .checkbox { color: #fff; background: var(--accent-solid); border-color: var(--accent-border); }
 .construct-card.selected .checkbox::after { content: '✓'; font-size: 12px; font-weight: 750; }
 .construct-card b { font-size: 16px; }
 .construct-card .code { color: var(--muted); font-size: 11px; font-weight: 650; margin-left: auto; }
-.construct-card p { color: var(--muted); font-size: 13px; line-height: 1.6; }
+.construct-card p { color: var(--muted); font-size: 13px; line-height: 1.55; }
 .construct-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: auto; }
 
 /* Controls and disclosure groups. */
 .btn {
-  color: var(--ink); background: var(--surface-raised); border: 1px solid var(--border); border-radius: 10px;
-  padding: 10px 17px; font-size: 14px; font-weight: 680; line-height: 1.5;
+  color: var(--ink); background: var(--surface-raised); border: 1px solid transparent; border-radius: 12px;
+  padding: 10px 18px; font-size: 14px; font-weight: 680; line-height: 1.5;
   display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; white-space: nowrap;
 }
-.btn:hover:not(:disabled) { background: var(--surface-hover); border-color: #a5b2c0; }
+.btn:hover:not(:disabled) { background: var(--surface-hover); border-color: var(--border); }
 .btn.primary { background: var(--accent-solid); border-color: var(--accent-solid); color: #fff; min-width: 120px; }
 .btn.primary:hover:not(:disabled) { background: var(--accent-hover); border-color: var(--accent-border); }
 .btn:disabled { background: var(--surface-raised); border-color: var(--border); color: var(--faint); }
-.btn.small { font-size: 12px; padding: 8px 12px; }
+.btn.small { font-size: 13px; padding: 8px 14px; }
 .buttons { display: flex; gap: 9px; flex-wrap: wrap; justify-content: flex-end; }
 .footer-actions {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  margin-top: 20px; padding: 15px 0 0; border-top: 1px solid var(--border);
+  margin-top: 32px; padding: 20px 0 0; border-top: 1px solid var(--border);
 }
 .footer-actions .buttons { margin-left: auto; }
 .footer-detail:empty { display: none; }
-.footer-detail { color: var(--muted); font-size: 12px; }
+.footer-detail { color: var(--muted); font-size: 13px; line-height: 1.5; }
 .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 21px; margin-bottom: 16px; min-width: 0; }
 .panel[id] { scroll-margin-top: 16px; }
 .domain-title { color: var(--accent); font-size: 13px; font-weight: 700; border-bottom: 1px solid var(--border); padding-bottom: 7px; margin-bottom: 9px; }
-details { background: var(--surface-inset); border: 1px solid var(--border); border-radius: 12px; padding: 0 15px; margin: 12px 0; }
+details { background: var(--surface-raised); border: 1px solid transparent; border-radius: 12px; padding: 0 16px; margin: 12px 0; }
 details[open] { padding-bottom: 13px; }
-summary { cursor: pointer; font-weight: 700; color: var(--ink); font-size: 13px; line-height: 1.55; padding: 13px 0; }
+summary { cursor: pointer; font-weight: 650; color: var(--ink); font-size: 14px; line-height: 1.55; padding: 13px 0; }
 summary::marker { color: var(--accent); }
 details[open] summary { border-bottom: 1px solid var(--soft); margin-bottom: 13px; }
-.scheme-card { padding: 19px; margin: 13px 0; min-width: 0; }
+.scheme-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.scheme-grid:has(> :only-child) { grid-template-columns: 1fr; }
+.scheme-card { padding: 23px; margin: 0; min-width: 0; border-radius: 20px; display: flex; flex-direction: column; }
+.scheme-disclosure { margin-top: 20px; }
+.scheme-disclosure .scheme-card { background: var(--surface); }
+.scheme-disclosure .scheme-card.selected { background: var(--accent-soft); }
 .scheme-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
-.scheme-top h3 { font-size: 18px; }
+.scheme-top h3 { font-size: 21px; letter-spacing: -.025em; }
 .scheme-tools { color: var(--muted); font-size: 11px; font-weight: 650; letter-spacing: .1px; margin-bottom: 3px; }
 .scheme-row { display: flex; align-items: flex-start; gap: 12px; border-top: 1px solid var(--border); padding: 12px 0; font-size: 13px; }
 .fit { display: grid; place-items: center; flex: none; min-width: 32px; height: 32px; border-radius: 8px; background: var(--error-bg); color: var(--error); font-size: 18px; font-weight: 750; }
@@ -223,21 +243,22 @@ details[open] summary { border-bottom: 1px solid var(--soft); margin-bottom: 13p
 .fit.partial { color: var(--warn); background: var(--warn-bg); }
 .fit.adapt { color: var(--accent); background: var(--accent-soft); }
 .scheme-row b { display: block; }
-.scheme-row p { font-size: 12px; color: var(--muted); margin-top: 3px; }
+.scheme-row p { font-size: 13px; color: var(--muted); margin-top: 3px; }
 .scheme-row .review-flag { color: var(--warn); }
-.scheme-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 11px; margin-top: 4px; border-top: 1px solid var(--border); }
+.scheme-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 11px; margin-top: auto; border-top: 1px solid var(--border); }
 .scheme-bottom small { color: var(--muted); font-size: 12px; }
-.module-title { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-.module-title p { font-size: 13px; color: var(--muted); margin-top: 4px; }
-.module-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 13px; }
+.module-title { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.module-title p { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.module-meta { color: var(--muted); font-size: 13px; margin-bottom: 15px; }
+.mechanism-label { color: var(--accent); font-size: 13px; font-weight: 650; }
 .module-jump { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 18px; }
-.module-jump a { display: inline-flex; align-items: center; padding: 8px 14px; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); color: var(--accent); text-decoration: none; font-weight: 650; }
+.module-jump a { display: inline-flex; align-items: center; padding: 8px 14px; border: 1px solid transparent; border-radius: 12px; background: var(--surface-raised); color: var(--accent); text-decoration: none; font-weight: 650; }
 .module-jump a:hover { background: var(--surface-hover); text-decoration: underline; }
 .form-field { display: flex; flex-direction: column; gap: 6px; margin: 12px 0; }
 .form-field label { font-size: 12px; font-weight: 700; color: var(--muted); }
 select, textarea, input:not([type="checkbox"]):not([type="radio"]) {
-  background: var(--surface-inset); color: var(--ink); border: 1px solid #c8d0db;
-  border-radius: 9px; padding: 10px 12px; max-width: 100%;
+  background: var(--surface); color: var(--ink); border: 1px solid #d4d4dc;
+  border-radius: 12px; padding: 10px 12px; max-width: 100%;
 }
 select:focus, textarea:focus, input:focus { border-color: var(--accent-border); }
 select option { background: var(--surface); color: var(--ink); }
@@ -254,15 +275,32 @@ input::placeholder, textarea::placeholder { color: var(--faint); }
 .questions { margin-top: 12px; }
 
 /* Editing surface and grading tables. */
-.edit-status { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); border-radius: 11px; padding: 12px 14px; margin: 0 0 16px; font-size: 13px; line-height: 1.6; }
+.editor-panel { background: var(--surface-raised); border: 0; padding: 27px; margin: 0 0 24px; border-radius: 22px; }
+.editor-sections { display: flex; flex-direction: column; gap: 1px; border-radius: 15px; background: var(--surface); overflow: clip; }
+.editor-group { padding: 0 20px; margin: 0; border: 0; border-radius: 0; background: var(--surface); }
+.editor-group + .editor-group { border-top: 1px solid var(--soft); }
+.editor-group > summary { font-size: 15px; padding: 17px 0; min-height: 55px; }
+.editor-group[open] { padding-bottom: 19px; }
+.editor-group[open] > summary { margin-bottom: 11px; }
+.editor-group .disclosure-body { min-width: 0; }
+.editor-actions { display: flex; justify-content: flex-end; margin-top: 13px; }
+.scenario-field { margin: 16px 0 17px; }
+.scenario-field select { max-width: 100%; }
+.rubric-preview { background: var(--surface); margin: 19px 0; padding: 19px; border-radius: 14px; scroll-margin-top: 18px; min-width: 0; }
+.rubric-preview h3 { font-size: 17px; margin: 0 0 10px; }
+.rubric-preview .table-wrap { margin-bottom: 0; }
+.edit-status.success { color: var(--good); background: var(--good-bg); border-color: transparent; }
+
+.edit-status { background: var(--surface-raised); color: var(--muted); border: 1px solid transparent; border-radius: 12px; padding: 10px 15px; margin: 0 0 18px; font-size: 13px; line-height: 1.6; }
 .edit-status.attention { border: 2px solid #bd6872; color: var(--error); background: var(--error-bg); padding: 16px; scroll-margin: 16px; }
 .edit-label { display: flex; flex-direction: column; gap: 6px; color: var(--muted); font-size: 12px; font-weight: 650; margin: 10px 0; }
 .edit-label textarea, .edit-label input, .edit-label select { width: 100%; font: inherit; font-size: 14px; font-weight: 400; line-height: 1.55; padding: 10px 12px; }
 .edit-label textarea { resize: vertical; min-height: 72px; }
 .edit-label :is(input, textarea, select):focus { outline: 2px solid var(--accent-border); outline-offset: 1px; }
-.edit-question, .criterion-edit, .grade-edit { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin: 11px 0; }
+.edit-question, .criterion-edit, .grade-edit { background: var(--surface); border: 0; border-bottom: 1px solid var(--soft); border-radius: 0; padding: 14px 0 18px; margin: 0; }
+.edit-question:last-child, .criterion-edit:last-child, .grade-edit:last-child { border-bottom: 0; }
 .edit-heading { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--ink); }
-.grade-edit-list { display: grid; gap: 10px; margin: 12px 0; }
+.grade-edit-list { display: grid; gap: 0; margin: 0; }
 .grade-edit { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 13px; margin: 0; }
 .grade-letter { width: 40px; height: 40px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); border-radius: 10px; font-size: 20px; font-weight: 750; }
 .grade-A { background: var(--good-bg); color: var(--good); }
@@ -292,7 +330,7 @@ thead th, th { background: var(--surface-raised); color: var(--ink); font-weight
 .anchor-text { font-size: 13px; color: var(--ink); padding: 8px 0; border-bottom: 1px solid var(--soft); }
 .anchor-text.muted { color: var(--muted); }
 .anchor-text:last-child { border-bottom: 0; }
-.simulator { border: 1px solid var(--border); border-radius: 12px; background: var(--surface-inset); padding: 16px; margin: 15px 0; }
+.simulator { border: 1px solid var(--border); border-radius: 12px; background: var(--surface-raised); padding: 16px; margin: 0; }
 .simulator h3 { margin-bottom: 3px; }
 .simulator .sim-sub { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
 .sim-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 9px 0; font-size: 13px; }
@@ -304,6 +342,11 @@ thead th, th { background: var(--surface-raised); color: var(--ink); font-weight
 .segmented button.active { background: var(--surface); color: var(--ink); border-color: var(--border); box-shadow: 0 2px 6px #25354b12; }
 .output-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
 
+.stage-6 .output-toolbar { margin: 0 0 16px; padding: 4px 0; }
+.document-canvas { background: var(--surface-raised); padding: 28px; border-radius: 20px; min-width: 0; }
+.document-canvas.student .paper { max-width: 820px; }
+.document-canvas .paper { margin: 0 auto; }
+.stage-6 .notice { margin-bottom: 14px; }
 /* White paper preview for both student and teacher. It retains ink colours in print. */
 .paper {
   color-scheme: light;
@@ -340,60 +383,71 @@ thead th, th { background: var(--surface-raised); color: var(--ink); font-weight
 .catalog-json { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 380px; overflow: auto; background: var(--surface-inset); border: 1px solid var(--border); border-radius: 10px; padding: 14px; font-size: 12px; color: var(--ink); }
 #context-editor { display: block; width: 100%; resize: vertical; padding: 12px; font: 13px/1.6 monospace; margin: 8px 0; }
 
-/* Responsive layout, without hiding credit names or interaction controls. */
-@media (max-width: 1100px) {
-  .app { grid-template-columns: 220px minmax(0, 1fr); gap: 22px; padding: 24px; }
-  .top-inner, .team-inner { padding-left: 24px; padding-right: 24px; }
-  .topic-card { padding: 13px; min-height: 86px; gap: 10px; }
-  .topic-code { width: 39px; height: 39px; border-radius: 10px; }
-  .topic-text strong { font-size: 16px; }
+/* Responsive guided workspace. */
+@media (max-width: 920px) {
+  .step { font-size: 12px; gap: 5px; padding-inline: 3px; }
+  .topic-grid { grid-template-columns: repeat(5,minmax(0,1fr)); gap: 8px; }
+  .topic-card { padding-inline: 6px; min-height: 160px; }
+  .topic-text strong { font-size: 15px; }
+  .construct-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .scheme-card { padding: 18px; }
 }
 @media (max-width: 760px) {
-  .top-inner { padding: 12px 16px; flex-wrap: wrap; gap: 9px; }
-  .brand-text { font-size: 11px; }
-  .brand-text span { font-size: 18px; }
+  .top-inner { padding: 12px 16px; flex-wrap: wrap; gap: 6px; }
+  .brand-text span {font-size: 18px;}
   .header-right { width: 100%; gap: 4px; }
   .text-button { padding: 7px 8px; font-size: 12px; }
-    .team-inner { display: block; padding: 10px 16px; }
-  .team-inner h2 { margin-bottom: 5px; }
-  .team-inner ul { display: grid; gap: 3px; }
-  .team-inner li { font-size: 13px; }
-  .team-inner li + li { border: 0; padding-left: 0; }
-  .app { display: block; padding: 15px 14px 30px; }
-  .sidebar { position: static; display: flex; gap: 8px; margin-bottom: 18px; }
-  .side-section { padding: 11px; border-radius: 13px; }
-  .side-heading { font-size: 13px; margin-bottom: 6px; }
-    .step-list { display: flex; gap: 3px; overflow-x: auto; justify-content: space-between; }
-  .step { flex: 1; min-width: 48px; width: auto; flex-direction: column; gap: 4px; padding: 5px 3px; font-size: 10px; text-align: center; }
-  .step .num { width: 24px; height: 24px; border-radius: 7px; font-size: 10px; }
-  .step-name { white-space: normal; line-height: 1.3; max-width: 70px; overflow-wrap: anywhere; }
-  .page-head { margin-bottom: 17px; }
-  .page-head   .topic-grid, .construct-grid { grid-template-columns: 1fr; gap: 10px; }
-  .topic-card { min-height: 86px; padding: 14px; }
-  .panel { padding: 15px; }
+  .team-inner { padding: 10px 16px; gap: 5px 14px; }
+  .team-inner ul { gap: 3px 12px; }
+  .team-inner li { font-size: 12px; }
+  .team-inner li+li { border: 0; padding-left: 0; }
+  .app { padding: 0 16px 32px; }
+  .step-list { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 2px; }
+  .step { min-height: 47px; font-size: 12px; padding: 8px 3px; }
+  .step .num { width:22px; height:22px; font-size:11px; }
+  .stage-1 .page-head,.stage-2 .page-head,.stage-3 .page-head { margin: 25px 0 20px; }
+  .page-head { margin: 12px 0 20px; }
+  .topic-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+  .topic-card { min-height: 151px; padding: 15px 7px; gap: 9px; }
+  .topic-icon-wrap { width: 57px; height: 57px; border-radius: 16px; }
+  .topic-icon { width: 33px; height: 33px; }
+  .construct-grid,.scheme-grid { grid-template-columns: 1fr; gap: 10px; }
+  .construct-card { min-height: 95px; padding: 14px 15px; }
+  .domain-group { margin-bottom: 23px; }
+  .domain-heading { font-size: 20px; }
+  .panel, .editor-panel { padding: 15px; }
+  .editor-group { padding-inline: 13px; }
+  .editor-group > summary { font-size: 14px; }
+  .rubric-preview { padding: 12px; }
+  .document-canvas { padding: 12px; border-radius: 12px; }
   .paper { padding: 20px 14px; }
   .section-header { align-items: flex-start; }
-  .footer-actions { padding: 12px 0 0; gap: 8px; }
-  .footer-detail { max-width: 42%; font-size: 12px; overflow-wrap: anywhere; }
+  .footer-actions { margin-top: 22px; padding: 13px 0 0; gap: 9px; }
+  .footer-detail { max-width: 45%; font-size: 12px; overflow-wrap: anywhere; }
   .btn { font-size: 13px; padding: 9px 12px; }
   .btn.primary { min-width: 90px; }
   .module-title { flex-direction: column; gap: 6px; }
   .scheme-top { flex-wrap: wrap; }
-  .scheme-top h3 { font-size: 16px; }
+  .scheme-top h3 { font-size: 19px; }
   .sim-row select { width: 132px; }
   .edit-grid { grid-template-columns: 1fr; }
-  .edit-grid.cuts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grade-edit { grid-template-columns: 32px minmax(0, 1fr); gap: 8px; padding: 10px; }
+  .edit-grid.cuts { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .grade-edit { grid-template-columns: 32px minmax(0,1fr); gap: 9px; }
   .grade-letter { width: 30px; height: 32px; font-size: 17px; }
   .module-jump a { font-size: 13px; padding: 8px 10px; }
 }
 @media (max-width: 450px) {
-  .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .topic-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .topic-card { min-height: 145px; }
+  .catalog-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .header-right { flex-wrap: wrap; }
   .footer-actions { align-items: flex-start; }
   .footer-actions .buttons { gap: 5px; }
   .footer-actions .btn { white-space: normal; min-width: 0; }
+  .team-inner ul { display: grid; gap: 2px; }
+  .team-inner { align-items: flex-start; }
   .team-inner li { line-height: 1.5; }
+  .document-canvas { padding: 7px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
@@ -869,9 +923,69 @@ async function loadData(){const kb=indexData(bundledData);const errors=validateD
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const E=esc;
+/* Topic icons from https://github.com/lucide-icons/lucide (paths from the source SVG files).
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+const topicIcons={
+  "Aa": "<path d=\"M14 21a6 6 0 0 0-12 0\" />\n  <path d=\"M22 17a6 6 0 0 0-6-6 4 4 0 1 0-3.2-6.4\" />\n  <circle cx=\"8\" cy=\"11\" r=\"4\" />",
+  "Ba": "<path d=\"M16.05 10.966a5 2.5 0 0 1-8.1 0\" />\n  <path d=\"m16.923 14.049 4.48 2.04a1 1 0 0 1 .001 1.831l-8.574 3.9a2 2 0 0 1-1.66 0l-8.574-3.91a1 1 0 0 1 0-1.83l4.484-2.04\" />\n  <path d=\"M16.949 14.14a5 2.5 0 1 1-9.9 0L10.063 3.5a2 2 0 0 1 3.874 0z\" />\n  <path d=\"M9.194 6.57a5 2.5 0 0 0 5.61 0\" />",
+  "Bb": "<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7\" />\n  <path d=\"m8.5 8.5 7 7\" />",
+  "Ca": "<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\" />\n  <path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\" />\n  <path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\" />",
+  "Da": "<path d=\"M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3\" />\n  <path d=\"M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z\" />\n  <path d=\"M5 18v2\" />\n  <path d=\"M19 18v2\" />",
+  "Db": "<path d=\"M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3\" />\n  <path d=\"M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\" />\n  <path d=\"M5 21h14\" />",
+  "Ea": "<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\" />\n  <path d=\"M7 2v20\" />\n  <path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7\" />",
+  "Eb": "<path d=\"m15 11-1 9\" />\n  <path d=\"m19 11-4-7\" />\n  <path d=\"M2 11h20\" />\n  <path d=\"m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4\" />\n  <path d=\"M4.5 15.5h15\" />\n  <path d=\"m5 11 4-7\" />\n  <path d=\"m9 11 1 9\" />",
+  "Fa": "<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\" />",
+  "Fb": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" />\n  <path d=\"M9 12h6\" />\n  <path d=\"M12 9v6\" />"
+};
+const topicIcon=id=>`<svg class="topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${topicIcons[id]||''}</svg>`;
+
 const stages=['選擇健康主題','選擇情意向度','選擇評量工具','編輯評量規準','編輯計分與判等','生成評量學習單'];
 const initial=()=>({step:1,furthest:1,topicId:null,constructIds:[],schemeId:null,scenarios:{},outputTab:'student',confirmed:false,all:false,expanded:false,sim:{},edits:{},editError:''});
 let state=initial(),kb,baseKB,catalogOpen=false,catalogTab="topics",catalogRecord=null,catalogNotice="";
+const disclosureState=new Map();
 const action=(label,name,value='',style='')=>`<button type="button" class="btn ${style}" data-action="${E(name)}" data-value="${E(value)}">${E(label)}</button>`;
 const tag=(text,cls='')=>`<span class="tag ${cls}">${E(text)}</span>`;
 const note=(title,desc,cls='')=>`<div class="notice ${cls}"><span class="dot"></span><div><strong>${E(title)}</strong>${E(desc)}</div></div>`;
@@ -891,13 +1005,15 @@ function clearAfter(step){
  if(step<=3){state.scenarios={};state.edits={};}
  state.sim={};state.confirmed=false;state.editError='';
 }
-function sidebar(summaryOpen=false){
- return `<aside class="sidebar" aria-label="評量設計導覽"><div class="side-section">
- <div class="side-heading">設計步驟 <span class="section-caption">${state.step} / 6</span></div>
+function disclosure(key,title,body,defaultOpen=false,cls=''){
+ return `<details class="${E(cls)}" data-ui-section="${E(key)}" ${(disclosureState.get(key)??defaultOpen)?'open':''}><summary>${E(title)}</summary><div class="disclosure-body">${body}</div></details>`;
+}
+function navigation(summaryOpen=false){
+ return `<div class="workflow-nav" aria-label="評量設計導覽">
  <nav class="step-list" aria-label="設計步驟">
- ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num">${i+1<state.furthest&&state.step!==i+1?'✓':i+1}</span><span class="step-name">${s}</span></button>`).join('')}
- </nav></div><details class="project-summary" ${summaryOpen?'open':''}><summary>本次設計${topic()?'<span class="summary-topic">'+E(topic().name)+'</span>':''}</summary><dl>${topic()?'':'<div><dt>健康主題</dt><dd>尚未選擇</dd></div>'}<div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></details>
-</aside>`;
+ ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num" aria-hidden="true">${i+1<state.furthest&&state.step!==i+1?'✓':i+1}</span><span class="step-name">${s}</span></button>`).join('')}
+ </nav>
+ </div><div class="design-context" ${state.step===1?'hidden':''}><details class="project-summary" ${summaryOpen?'open':''}><summary>本次設計${topic()?'<span class="summary-topic">'+E(topic().name)+'</span>':''}</summary><dl>${topic()?'':'<div><dt>健康主題</dt><dd>尚未選擇</dd></div>'}<div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></details></div>`;
 }
 function head(){return `<div class="page-head"><div><h1>${stages[state.step-1]}</h1>${state.step===2?'<p class="subtitle">可複選想了解的學生情意表現。</p>':''}</div></div>`;}
 function footer(valid,detail,label='確認，下一步'){
@@ -905,7 +1021,7 @@ function footer(valid,detail,label='確認，下一步'){
 }
 function renderTopics(){
  return head()+
- `<div class="topic-grid">${kb.topics.map(t=>`<button type="button" data-action="topic" data-value="${E(t.id)}" aria-pressed="${state.topicId===t.id}" class="topic-card ${state.topicId===t.id?'selected':''}"><span class="topic-code">${E(t.id)}</span><span class="topic-text"><strong>${E(t.name)}</strong><small>${E(t.curriculum)}</small>${pilotConstructs(kb,t.id).length?'':tag('可探索媒合','warn')}</span><span class="choice-mark"></span></button>`).join('')}</div>`+footer(!!state.topicId,state.topicId?'':'請選擇一個健康主題');
+ `<div class="topic-grid" role="group" aria-label="健康主題">${kb.topics.map(t=>`<button type="button" data-action="topic" data-value="${E(t.id)}" aria-pressed="${state.topicId===t.id}" class="topic-card ${state.topicId===t.id?'selected':''}"><span class="topic-icon-wrap">${topicIcon(t.id)}</span><span class="topic-text"><strong>${E(t.name)}</strong><small>${E(t.id)}・${E(t.curriculum)}</small>${pilotConstructs(kb,t.id).length?'':tag('可探索媒合','warn')}</span><span class="choice-mark" aria-hidden="true"></span></button>`).join('')}</div>`+footer(!!state.topicId,state.topicId?'':'請選擇一個健康主題');
 }
 function constructCard(id,desc,priority){
  const c=kb.construct[id],is=state.constructIds.includes(id),ready=availableModules(kb,state.topicId,id).length>0,blocked=DEFERRED.has(id);
@@ -916,8 +1032,8 @@ function renderConstructs(){
  const all=state.all?kb.constructs.map(c=>c.id):[...new Set([...priority,...ext,...state.constructIds])];
  const group=domain=>all.filter(id=>kb.construct[id].domain===domain).map(id=>constructCard(id,t.recommended.find(x=>x.id===id)?.description,priority.has(id))).join('');
  return head()+
- ['健康覺察','健康正向態度'].map(d=>group(d)?`<div class="section-header domain-heading"><h2>${d}</h2></div><div class="construct-grid">${group(d)}</div>`:'').join('')+
- `<div class="section-header">${action(state.all?'收合完整構念':'展開所有 18 項構念','all','','small')}</div>`+
+ ['健康覺察','健康正向態度'].map(d=>{const cards=group(d);return cards?`<section class="domain-group"><h2 class="domain-heading">${d}</h2><div class="construct-grid">${cards}</div></section>`:'';}).join('')+
+ `<div class="construct-disclosure">${action(state.all?'收合完整構念':'展開所有 18 項構念','all','','small')}</div>`+
  `<details><summary>本主題的使用注意事項</summary><p class="section-caption">${E(t.reminder)}</p></details>`+
  footer(!!state.constructIds.length,state.constructIds.length?'已選 '+state.constructIds.length+' 項':'請至少選擇一項');
 }
@@ -928,11 +1044,11 @@ function schemeCard(s){
  <div class="scheme-bottom"><small>${s.dominated?'原矩陣中有較優方案 · ':''}${s.tools.length} 種工具</small>${s.ready?action(selected?'已選定 ✓':'選擇此方案','scheme',s.id,selected?'primary small':'small'):'<span class="tag">此組合僅供查表</span>'}</div></article>`;
 }
 function renderSchemes(){
- const list=schemes(),ready=list.filter(x=>x.ready),top=list.filter(x=>!x.dominated).slice(0,3).filter(x=>!x.ready),more=list.filter(x=>!ready.includes(x)&&!top.includes(x));
+ const list=schemes(),ready=list.filter(x=>x.ready),recommended=ready.filter(x=>!x.dominated),featured=recommended.length?recommended:ready.slice(0,1),alternatives=ready.filter(x=>!featured.includes(x)),reference=list.filter(x=>!x.ready);
  return head()+
- (ready.length?`<div class="section-header"><h2>可完成評量設計的方案</h2><span class="section-caption">${ready.length} 個</span></div>${ready.map(schemeCard).join('')}`:note('尚無完整評量模組','目前的選擇仍可查看研究適配候選；請返回情意向度，選擇具有 Beta 模組的構念，以體驗後續評量設計。','warn'))+
- (top.length?`<div class="section-header"><h2>其他矩陣優先候選</h2></div>${top.map(schemeCard).join('')}`:'')+
- (more.length?`<details><summary>查看其他 ${more.length} 個可媒合方案（含情境性替代）</summary>${more.map(schemeCard).join('')}</details>`:'')+
+ (featured.length?`<div class="section-header"><h2>${recommended.length?'推薦方案':'可使用的方案'}</h2></div><div class="scheme-grid">${featured.map(schemeCard).join('')}</div>`:note('尚無完整評量模組','目前的選擇仍可查看研究適配候選；請返回情意向度，選擇具有完整模組的構念。','warn'))+
+ (alternatives.length?disclosure('scheme-alt-'+state.topicId+'-'+state.constructIds.join(','),'其他可使用方案（'+alternatives.length+' 個）','<div class="scheme-grid">'+alternatives.map(schemeCard).join('')+'</div>',alternatives.some(x=>x.id===state.schemeId),'scheme-disclosure'):'')+
+ (reference.length?disclosure('scheme-ref-'+state.topicId+'-'+state.constructIds.join(','),'其他媒合參考（'+reference.length+' 個）','<div class="scheme-grid">'+reference.map(schemeCard).join('')+'</div>',false,'scheme-disclosure'):'')+
  (!list.length?note('沒有可涵蓋全部構念的單一或雙工具方案','此組合暫緩，請返回調整構念。','warn'):'')+
  footer(!!currentScheme()?.ready,state.schemeId?'':'請選擇具有完整模組的方案');
 }
@@ -962,11 +1078,12 @@ function editDraft(m){
 function invalidateEdit(step){
  state.confirmed=false;state.furthest=Math.min(state.furthest,step);state.sim={};state.editError='';
  // Do not rebuild inputs on each keystroke. Subsequent navigation reads the draft.
+ for(const btn of document.querySelectorAll?.('.step[data-action="go"]')||[]){if(Number(btn.dataset.value)>state.furthest){btn.disabled=true;btn.classList.remove('done');}}
  const mark=$('#edit-status');if(mark)mark.textContent='已修改本次設計 · 進入下一關即套用；可儲存草稿。';
  if(step===5)for(const m of design().modules){const result=$('#result-'+m.id);if(result)result.innerHTML='已修改規準；請按「套用文字與更新預覽」再試算。';}
 }
 function editingErrors(){return design().modules.flatMap(m=>rubricErrors(m.profile,m.blocks).map(e=>m.constructName+'：'+e));}
-function editNotice(){return state.editError?'<div id="edit-status" class="edit-status attention" role="alert" tabindex="-1"><strong>'+E(state.editError)+'</strong></div>':'<div id="edit-status" class="edit-status" role="status">欄位已填入候選內容；直接修改文字，下一關及成品會同步使用。</div>';}
+function editNotice(){return state.editError?'<div id="edit-status" class="edit-status '+(state.editError==='已更新雙層表與試算。'?'success':'attention')+'" role="'+(state.editError==='已更新雙層表與試算。'?'status':'alert')+'" tabindex="-1"><strong>'+E(state.editError)+'</strong></div>':'<div id="edit-status" class="edit-status" role="status">欄位已填入候選內容；直接修改文字，下一關及成品會同步使用。</div>';}
 function moduleJump(d){return d.modules.length>1?'<nav class="module-jump" aria-label="快速定位構念">'+d.modules.map(m=>'<a href="#module-'+E(m.id)+'">'+E(m.constructName)+'</a>').join('')+'</nav>':'';}
 function questionEditors(m){
  return '<div class="questions">'+m.blocks.filter(b=>b.id!=='count-evidence').map((b,i)=>'<div class="edit-question"><div class="edit-heading"><strong>第 '+b.number+' 題</strong></div>'+
@@ -991,13 +1108,14 @@ function quantitativeEditors(m){
 function renderRules(){
  const d=design();
  return head()+editNotice()+moduleJump(d)+
- d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+'</p></div>'+tag(m.mode,'good')+'</div>'+
- '<div class="module-meta">'+tag(m.toolName)+tag(m.edited?'本次已編修':'主題化候選',m.edited?'good':'warn')+'</div>'+
- '<div class="form-field"><label for="scenario-'+m.id+'">選擇情境版本</label><select id="scenario-'+m.id+'" data-scenario="'+m.id+'">'+m.scenarios.map(x=>'<option value="'+E(x.id)+'" '+(x.id===m.scenarioId?'selected':'')+'>'+E(x.label)+'</option>').join('')+'</select></div>'+
- '<details open><summary>編輯學習單題目</summary>'+questionEditors(m)+'</details>'+
- '<details open><summary>編輯 A–E 質性評分規準及示範答案</summary>'+qualitativeEditors(m)+'</details>'+
- '<div class="buttons">'+action('還原此情境預設','edit-reset',m.id,'small')+'</div>'+
- '<details><summary>原工具結構與研究依據</summary><div class="rule-box"><ul>'+m.core.map(c=>'<li>'+E(c)+'</li>').join('')+'</ul>'+E(m.omit.join('；'))+'<br>'+E(m.added.join('；'))+'</div><ul class="source-list">'+m.sources.map(x=>'<li>'+E(x)+'</li>').join('')+'</ul></details></section>').join('')+footer(true,'修改會同步進入量化規準與最終成品。','確認規準');
+ d.modules.map((m,i)=>'<section class="panel editor-panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+'</p></div></div>'+
+ '<p class="module-meta">'+E(m.toolName)+(m.edited?' · 本次已編修':'')+'</p>'+
+ '<div class="form-field scenario-field"><label for="scenario-'+E(m.id)+'">選擇情境版本</label><select id="scenario-'+E(m.id)+'" data-scenario="'+E(m.id)+'">'+m.scenarios.map(x=>'<option value="'+E(x.id)+'" '+(x.id===m.scenarioId?'selected':'')+'>'+E(x.label)+'</option>').join('')+'</select></div>'+
+ '<div class="editor-sections">'+
+ disclosure('rules-'+m.id+'-questions','編輯學習單題目',questionEditors(m),i===0,'editor-group')+
+ disclosure('rules-'+m.id+'-rubrics','編輯 A–E 質性評分規準及示範答案',qualitativeEditors(m),false,'editor-group')+
+ disclosure('rules-'+m.id+'-sources','原工具結構與研究依據','<div class="rule-box"><ul>'+m.core.map(c=>'<li>'+E(c)+'</li>').join('')+'</ul>'+E(m.omit.join('；'))+'<br>'+E(m.added.join('；'))+'</div><ul class="source-list">'+m.sources.map(x=>'<li>'+E(x)+'</li>').join('')+'</ul>',false,'editor-group')+
+ '</div><div class="editor-actions">'+action('還原此情境預設','edit-reset',m.id,'small')+'</div></section>').join('')+footer(true,'修改會同步進入量化規準與最終成品。','確認規準');
 }
 function simResult(p,id){
  const inputs=state.sim[id]??(p.mechanism==='direct'?'?':Array(p.criteria.length).fill('?'));
@@ -1007,7 +1125,7 @@ function simResult(p,id){
 }
 function simulator(m){
  const p=m.profile,id=m.id,inputs=state.sim[id]??(p.mechanism==='direct'?'?':Array(p.criteria.length).fill('?'));
- return `<div class="simulator"><h3>試算判等</h3><p class="sim-sub">以假設作答或已由教師判讀的證據狀態測試計分規則。</p>
+ return `<div class="simulator"><p class="sim-sub">以假設作答或已由教師判讀的證據狀態測試計分規則。</p>
  ${p.mechanism==='direct'?`<div class="sim-row"><label for="sim-${id}">假設作答選項</label><select id="sim-${id}" data-sim="${id}" style="width:auto"><option value="?">未答</option>${p.options.map(o=>`<option value="${o.score??'unknown'}" ${String(inputs)===String(o.score??'unknown')?'selected':''}>${E(o.label)}</option>`).join('')}</select></div>`:p.criteria.map((c,i)=>`<div class="sim-row"><label for="sim-${id}-${i}">${i+1}. ${E(c.label)}</label><select id="sim-${id}-${i}" data-sim="${id}" data-index="${i}"><option value="?" ${inputs[i]==='?'?'selected':''}>待判讀／未確認</option><option value="1" ${inputs[i]==='1'?'selected':''}>已達成</option><option value="0" ${inputs[i]==='0'?'selected':''}>有效未達成</option></select></div>`).join('')}
  <div id="result-${id}" class="sim-result" role="status">${simResult(p,id)}</div></div>`;
 }
@@ -1018,12 +1136,15 @@ function evidenceEditors(m){
 }
 function renderScoring(){
  const d=design();
- return head()+editNotice()+moduleJump(d)+d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+' · 第 '+m.scoreNumbers.join('、')+' 題</p></div>'+tag(m.profile.mechanismLabel,'good')+'</div>'+
- evidenceEditors(m)+'<h3>量化條件編修</h3>'+quantitativeEditors(m)+
- '<div class="buttons">'+action('套用文字與更新預覽','preview-edit',m.id,'primary small')+action('還原此情境預設','edit-reset',m.id,'small')+'</div>'+
- '<h3>雙層評分表預覽</h3>'+rubricTable(m.profile,true)+'<h3>分項給分標準</h3>'+renderCriteria(m.profile,m.scoreNumbers)+simulator(m)+
- '<details><summary>編輯配合本計分方式的質性規準及示範答案</summary>'+qualitativeEditors(m)+'</details>'+
- '<details><summary>評分及研究注意事項</summary><div class="rule-box">'+m.profile.notes.map(n=>'<p>'+E(n)+'</p>').join('')+'</div></details></section>').join('')+footer(true,'試算須由教師判讀實際作答，不按字數自動給分。','確認計分');
+ return head()+editNotice()+moduleJump(d)+d.modules.map(m=>'<section class="panel editor-panel scoring-panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+' · 第 '+m.scoreNumbers.join('、')+' 題</p></div><span class="mechanism-label">'+E(m.profile.mechanismLabel)+'</span></div>'+
+ '<div class="rubric-preview" id="rubric-'+E(m.id)+'" tabindex="-1"><h3>雙層評分表預覽</h3>'+rubricTable(m.profile,true)+'</div>'+
+ '<div class="editor-sections">'+
+ disclosure('scoring-'+m.id+'-quant','編輯量化條件與計分方式',evidenceEditors(m)+quantitativeEditors(m)+'<div class="buttons">'+action('套用文字與更新預覽','preview-edit',m.id,'primary small')+action('還原此情境預設','edit-reset',m.id,'small')+'</div>',false,'editor-group')+
+ disclosure('scoring-'+m.id+'-criteria','查看分項給分標準',renderCriteria(m.profile,m.scoreNumbers),false,'editor-group')+
+ disclosure('scoring-'+m.id+'-sim','試算判等',simulator(m),false,'editor-group')+
+ disclosure('scoring-'+m.id+'-qual','編輯質性規準及示範答案',qualitativeEditors(m)+'<div class="buttons">'+action('套用文字與更新預覽','preview-edit',m.id,'primary small')+'</div>',false,'editor-group')+
+ disclosure('scoring-'+m.id+'-notes','評分及研究注意事項','<div class="rule-box">'+m.profile.notes.map(n=>'<p>'+E(n)+'</p>').join('')+'</div>',false,'editor-group')+
+ '</div></section>').join('')+footer(true,'試算須由教師判讀實際作答，不按字數自動給分。','確認計分');
 }
 const lines=n=>`<div class="writing-lines">${Array.from({length:n||2},()=>'<span></span>').join('')}</div>`;
 const choiceList=options=>`<div class="paper-choice">${options.map(o=>`<span>□ ${E(o)}</span>`).join('')}</div>`;
@@ -1046,7 +1167,7 @@ function renderOutput(){
  const d=design(),tab=state.outputTab==='teacher'?'teacher':'student';
  return head()+note(state.confirmed?'教師已確認本次設計內容':'待教師確認成品',state.confirmed?'可列印或匯出設計紀錄。':'請檢閱題目與評分標準，再確認本次內容。',state.confirmed?'':'warn')+
  `<div class="output-toolbar"><div class="segmented" role="group" aria-label="切換文件">${[['student','學生學習單'],['teacher','教師評分指引']].map(([id,label])=>`<button type="button" class="${id===tab?'active':''}" data-action="tab" data-value="${id}" aria-pressed="${id===tab}">${label}</button>`).join('')}</div><div class="buttons">${action('匯出設計 JSON','export','','small')+action('返回編修','go','4','small')}${action('列印／另存 PDF','print','','small')}</div></div>
- <div id="paper-preview">${tab==='teacher'?teacherPaper(d):studentPaper(d)}</div>
+ <div id="paper-preview" class="document-canvas ${tab}">${tab==='teacher'?teacherPaper(d):studentPaper(d)}</div>
  <div class="footer-actions"><span class="footer-detail">${state.confirmed?'教師已確認內容。':d.questionCount+' 題 · '+d.scoredCount+' 題提供評分證據'}</span><div class="buttons">${action('← 上一步','prev')}${state.confirmed?action('重新設計','reset'):action('確認成品內容','confirm','','primary')}</div></div>`;
 }
 const catalogueInfo={
@@ -1088,9 +1209,10 @@ function applyContext(){
 }
 
 function render(){
+ for(const section of document.querySelectorAll?.('[data-ui-section]')||[])disclosureState.set(section.dataset.uiSection,section.open);
  if(catalogOpen){$("#app").innerHTML=renderCatalogue();return;}
  const body=[renderTopics,renderConstructs,renderSchemes,renderRules,renderScoring,renderOutput][state.step-1]();
- $('#app').innerHTML=sidebar(!!$('.project-summary')?.open)+`<main class="content" id="content" tabindex="-1">${body}</main>`;
+ $('#app').innerHTML=navigation(!!$('.project-summary')?.open)+`<main class="content stage-${state.step}" id="content" tabindex="-1">${body}</main>`;
 }
 function allowedNext(){
  if(state.step===1)return !!topic();
@@ -1124,7 +1246,7 @@ document.addEventListener('click',e=>{
  case 'construct':if(DEFERRED.has(v))return;state.constructIds=state.constructIds.includes(v)?state.constructIds.filter(x=>x!==v):[...state.constructIds,v];clearAfter(2);break;
  case 'all':state.all=!state.all;break;
  case 'scheme':if(!schemes().find(s=>s.id===v)?.ready)return;if(state.schemeId!==v){clearAfter(3);state.schemeId=v;}break;
- case 'preview-edit':{const errors=editingErrors();state.editError=errors.length?errors.join('；'):'已更新雙層表與試算。';break;}
+ case 'preview-edit':{const errors=editingErrors();state.editError=errors.length?errors.join('；'):'已更新雙層表與試算。';render();const target=errors.length?$('#edit-status'):$('#rubric-'+CSS.escape(v));target?.focus?.({preventScroll:true});target?.scrollIntoView?.({block:'start'});return;}
  case 'edit-reset':{const m=currentModule(v);if(m&&window.confirm('還原這個情境的題目、示範及評分規準？')){delete state.edits[m.editKey];invalidateEdit(state.step);}break;}
  case 'criterion-add':case 'criterion-remove':{
   try{const m=currentModule(v),d=editDraft(m);d.profile=resizeCount(d.profile,a==='criterion-add'?1:-1);invalidateEdit(5);}
@@ -1140,6 +1262,7 @@ document.addEventListener('click',e=>{
  default:return;
  }
  render();
+ if(['topic','construct','scheme','all'].includes(a))document.querySelector('button[data-action="'+CSS.escape(a)+'"][data-value="'+CSS.escape(v||'')+'"]')?.focus?.({preventScroll:true});
 });
 document.addEventListener('change',e=>{
  const el=e.target;
