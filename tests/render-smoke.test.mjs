@@ -21,9 +21,9 @@ test('offline build and six-stage render/interaction smoke',async()=>{
  for(const name of ['製作團隊','龍芝寧','高勳頊','李庭萱'])assert.match(header,new RegExp(name));
  assert.doesNotMatch(html,/依據既有 V1\.5 研究知識庫 · 本機規則運算 · 無生成式 AI API/);
  assert.equal((view().match(/data-action="topic"/g)||[]).length,10);
- click('topic','Fb');click('next');assert.match(view(),/可完整使用的向度/);
- click('construct','C04');click('construct','C12');click('next');assert.match(view(),/T03\+T10/);
- click('scheme','T03+T10');click('next');assert.match(view(),/質性評分規準/);
+ click('topic','Fb');click('next');assert.match(view(),/選擇情意向度/);assert.doesNotMatch(view(),/可完整使用的向度|依 KB08 推薦及 Beta 新增候選/);
+ click('construct','C04');click('construct','C12');click('next');assert.match(view(),/T03\+T10/);assert.doesNotMatch(view(),/適配符號來自原始研究矩陣/);
+ click('scheme','T03+T10');click('next');assert.match(view(),/質性評分規準/);assert.doesNotMatch(view(),/引導題・不獨立計分|主要評分證據|role-explanation|data-evidence-module/);
  listeners.change({target:{dataset:{scenario:'Fb-C12-T10'},value:'transit'}});
  click('next');assert.match(view(),/量化判等門檻/);
  for(let i=0;i<4;i++)listeners.change({target:{dataset:{sim:'Fb-C04-T03',index:String(i)},value:i<2?'1':'0'}});
@@ -31,7 +31,7 @@ test('offline build and six-stage render/interaction smoke',async()=>{
  listeners.change({target:{dataset:{sim:'Fb-C12-T10'},value:'5'}});
  assert.match(get('#result-Fb-C12-T10').innerHTML,/A 級 · 5 分/);
  click('next');assert.match(view(),/大眾運輸/);click('tab','teacher');assert.match(view(),/逐分給分條件/);
- click('tab','quality');assert.equal((view().match(/結構通過/g)||[]).length,8);
+ assert.doesNotMatch(view(),/結構檢核與人工審查|檢核摘要|data-value="quality"/);
  click('confirm');assert.match(view(),/教師已確認本次設計內容/);
  click('go','1');click('topic','Ea');click('next');click('construct','C07');click('construct','C15');click('next');click('scheme','T04+T08');click('next');click('next');click('next');click('tab','teacher');
  assert.match(view(),/中等把握/);assert.doesNotMatch(view(),/一半把握/);
@@ -42,7 +42,7 @@ test('offline build and six-stage render/interaction smoke',async()=>{
  edit('Ba-C03-T03','blocks.0.prompt','本次教師自訂路口題目');
  edit('Ba-C03-T03','profile.levels.0.description','本次教師自訂 A 級規準');
  edit('Ba-C03-T03','profile.anchors.0.text','本次教師自訂 A 級作答');
- click('next');assert.match(view(),/本次教師自訂 A 級規準/);
+ click('next');assert.match(view(),/本次教師自訂 A 級規準/);assert.match(view(),/調整評分題號/);
  listeners.change({target:{dataset:{mechanism:'Ba-C03-T03'},value:'count_advanced'}});
  assert.match(view(),/四項基本證據＋進階證據/);
  edit('Ba-C03-T03','profile.levels.0.description','編修後的交通安全 A 級規準');

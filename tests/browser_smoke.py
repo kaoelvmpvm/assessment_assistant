@@ -40,8 +40,7 @@ with sync_playwright() as p:
  page.locator('[data-action=tab][data-value=teacher]').click()
  assert page.locator('#paper-preview .rubric-table').count()==2
  audit('教師指引')
- page.locator('[data-action=tab][data-value=quality]').click()
- assert page.locator('#paper-preview').inner_text().count('結構通過')==8
+ assert page.locator('[data-action=tab][data-value=quality]').count()==0
  page.locator('[data-action=confirm]').click()
  assert '教師已確認本次設計內容' in page.locator('.notice').inner_text()
  with page.expect_download() as dl:
