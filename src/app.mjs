@@ -32,14 +32,14 @@ function sidebar(){
  <div class="progress"><div style="width:${state.step/6*100}%"></div></div><nav class="step-list" aria-label="六關操作">
  ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num">${i+1<state.furthest&&state.step!==i+1?'✓':String(i+1).padStart(2,'0')}</span><span class="step-name">${s}</span></button>`).join('')}
  </nav></div><div class="side-section project"><h3 class="side-heading">本次設計</h3><dl><div><dt>健康主題</dt><dd>${E(topic()?.name||'尚未選擇')}</dd></div><div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></div>
- <div class="side-note"><strong>既有研究資料</strong><br>10 個健康主題 · 18 個構念<br>10 種工具 · 180 筆候選適配關係<br><strong>Beta 候選模組</strong>：${kb.modules.length} 組<br>涵蓋 ${new Set(kb.modules.map(m=>m.topicId+":"+m.constructId)).size} 組主題 × 構念</div></aside>`;
+</aside>`;
 }
 function head(extra=''){return `<div class="page-head"><div><p class="kicker">第 ${String(state.step).padStart(2,'0')} 關</p><h1>${stages[state.step-1]}</h1><p class="subtitle">${subtitles[state.step-1]}</p></div>${extra?'<span class="count-tag">'+E(extra)+'</span>':''}</div>`;}
 function footer(valid,detail,label='確認，下一步'){
  return `<div class="footer-actions"><span class="footer-detail">${E(detail)}</span><div class="buttons">${state.step>1?action('← 上一步','prev'):''}<button type="button" class="btn primary" data-action="next" ${valid?'':'disabled'}>${E(label)} →</button></div></div>`;
 }
 function renderTopics(){
- return head('10 個主題')+note('十個健康主題均已建置候選評量模組','依既有資料與固定規則組裝學生學習單、質性規準與逐分給分指引。不使用生成式 AI；候選題目尚須教師審閱。')+
+ return head('10 個主題')+
  `<div class="topic-grid">${kb.topics.map(t=>`<button type="button" data-action="topic" data-value="${E(t.id)}" aria-pressed="${state.topicId===t.id}" class="topic-card ${state.topicId===t.id?'selected':''}"><span class="topic-code">${E(t.id)}</span><span class="topic-text"><strong>${E(t.name)}</strong><small>${E(t.curriculum)}</small>${pilotConstructs(kb,t.id).length?tag('可完整體驗','good'):tag('可探索媒合')}</span><span class="choice-mark"></span></button>`).join('')}</div>`+footer(!!state.topicId,state.topicId?'已選定：'+topic().name:'請選擇一個健康主題');
 }
 function constructCard(id,desc,priority){

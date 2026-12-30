@@ -43,8 +43,6 @@ button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{
 .project dl{margin:0;display:grid;gap:12px}
 .project dt{font-size:12px;color:var(--muted)}
 .project dd{margin:2px 0 0;font-weight:650;font-size:13px;word-break:break-word}
-.side-note{font-size:12px;line-height:1.7;color:var(--muted);padding:0 4px}
-.side-note strong{color:var(--ink)}
 .content{min-width:0}
 .page-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin:1px 0 24px}
 .kicker{color:var(--teal);font-weight:750;font-size:12px;margin:0 0 4px}
@@ -182,11 +180,10 @@ thead th,th{background:#edf3ef;font-weight:750;color:#2e5147}
 .check-row p{font-size:12px;color:var(--muted);margin-top:2px}
 .check-row:last-child{border-bottom:0}
 .source-list{font-size:12px;color:var(--muted);padding-left:19px;margin:8px 0}
-.site-foot{text-align:center;font-size:11px;color:#75847d;padding:12px 20px 24px}
 #print-area{display:none}
 @media(max-width:1100px){.app{grid-template-columns:218px minmax(0,1fr);gap:23px;padding:24px}.top-inner{padding:14px 24px}.topic-card{padding:13px;min-height:106px}.topic-card.selected{padding:12px}.topic-code{min-width:35px;height:35px}.topic-text strong{font-size:16px}.content{min-width:0}}
-@media(max-width:760px){.top-inner{padding:12px 16px;gap:8px}.brand-icon{width:36px;height:36px}.brand-text span{font-size:16px}.brand-text{font-size:11px}.header-right{gap:5px}.text-button{font-size:11px;padding:6px}.beta{font-size:10px;padding:4px 7px}.app{display:block;padding:12px 15px 22px}.sidebar{position:static;display:block;margin-bottom:20px}.side-section{padding:10px 11px;border-radius:10px}.sidebar .project,.side-note{display:none}.side-heading{font-size:12px;margin-bottom:4px}.progress{margin:5px 0 7px}.step-list{display:flex;gap:4px;overflow-x:auto;justify-content:space-between}.step{width:auto;min-width:43px;flex:1;flex-direction:column;gap:4px;padding:5px 3px;font-size:10px;white-space:nowrap}.step .num{width:23px;height:23px;font-size:10px}.step-name{max-width:70px;overflow:hidden;text-overflow:ellipsis}.page-head{margin-bottom:15px}.topic-grid,.construct-grid{grid-template-columns:1fr}.topic-card{min-height:74px}.topic-card .tag{margin-top:2px}.topic-card.selected{padding:12px}.topic-text strong{font-size:16px}.panel{padding:15px}.paper{padding:17px 13px}.page-head .count-tag{display:none}.section-header{align-items:flex-start}.footer-detail{max-width:43%;font-size:11px}.btn{font-size:13px;padding:9px 12px}.btn.primary{min-width:90px}.module-title{flex-direction:column;gap:5px}.scheme-top h3{font-size:16px}.sim-row select{width:125px}.paper .table-wrap{overflow-x:auto}.site-foot{font-size:10px}}
-@media print{body{background:#fff}.topbar,.app,.site-foot{display:none!important}#print-area{display:block}.paper{border:none;box-shadow:none;padding:0;margin:0;max-width:none;font-size:12px}.paper .table-wrap{overflow:visible}.paper .rubric-table{min-width:0;font-size:10px}.paper .rubric-table th:first-child{width:70px}.paper table{font-size:10px}.paper .paper-section{break-before:auto}.paper .paper-question,.paper table,.paper .rule-box,.paper .sequence-grid{break-inside:avoid}.paper h2{font-size:20px}.paper th,.paper td{padding:6px}.paper .writing-lines{gap:6px}.paper .writing-lines span{height:16px}.paper .sequence-grid div{height:48px}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{size:A4;margin:13mm}}
+@media(max-width:760px){.top-inner{padding:12px 16px;gap:8px}.brand-icon{width:36px;height:36px}.brand-text span{font-size:16px}.brand-text{font-size:11px}.header-right{gap:5px}.text-button{font-size:11px;padding:6px}.beta{font-size:10px;padding:4px 7px}.app{display:block;padding:12px 15px 22px}.sidebar{position:static;display:block;margin-bottom:20px}.side-section{padding:10px 11px;border-radius:10px}.sidebar .project{display:none}.side-heading{font-size:12px;margin-bottom:4px}.progress{margin:5px 0 7px}.step-list{display:flex;gap:4px;overflow-x:auto;justify-content:space-between}.step{width:auto;min-width:43px;flex:1;flex-direction:column;gap:4px;padding:5px 3px;font-size:10px;white-space:nowrap}.step .num{width:23px;height:23px;font-size:10px}.step-name{max-width:70px;overflow:hidden;text-overflow:ellipsis}.page-head{margin-bottom:15px}.topic-grid,.construct-grid{grid-template-columns:1fr}.topic-card{min-height:74px}.topic-card .tag{margin-top:2px}.topic-card.selected{padding:12px}.topic-text strong{font-size:16px}.panel{padding:15px}.paper{padding:17px 13px}.page-head .count-tag{display:none}.section-header{align-items:flex-start}.footer-detail{max-width:43%;font-size:11px}.btn{font-size:13px;padding:9px 12px}.btn.primary{min-width:90px}.module-title{flex-direction:column;gap:5px}.scheme-top h3{font-size:16px}.sim-row select{width:125px}.paper .table-wrap{overflow-x:auto}}
+@media print{body{background:#fff}.topbar,.app{display:none!important}#print-area{display:block}.paper{border:none;box-shadow:none;padding:0;margin:0;max-width:none;font-size:12px}.paper .table-wrap{overflow:visible}.paper .rubric-table{min-width:0;font-size:10px}.paper .rubric-table th:first-child{width:70px}.paper table{font-size:10px}.paper .paper-section{break-before:auto}.paper .paper-question,.paper table,.paper .rule-box,.paper .sequence-grid{break-inside:avoid}.paper h2{font-size:20px}.paper th,.paper td{padding:6px}.paper .writing-lines{gap:6px}.paper .writing-lines span{height:16px}.paper .sequence-grid div{height:48px}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{size:A4;margin:13mm}}
 /* Database catalog and local draft editor. */
 .catalogue { grid-column: 1/-1; width:100%; max-width:1100px; margin-inline:auto; }
 .catalog-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:14px 0; }
@@ -229,10 +226,20 @@ input:focus-visible,textarea:focus-visible,button:focus-visible,select:focus-vis
 .evidence-toggle{display:flex;align-items:center;gap:9px;padding:8px 12px;min-height:44px;border:1px solid #c4d9cc;border-radius:8px;background:#eef7f1;margin:0 0 10px;font-size:14px;font-weight:600;cursor:pointer}
 .evidence-toggle input{accent-color:var(--teal);width:20px;height:20px;flex:none}
 .edit-status.attention{border:2px solid #ae392e;color:#8e2d24;background:#fff6f4;padding:16px;scroll-margin:16px}
-.site-foot .team{display:flex;justify-content:center;gap:8px 20px;flex-wrap:wrap;color:var(--ink);margin-bottom:6px}.site-foot .team strong{color:var(--dark)}.site-foot{padding:20px 18px}
-@media(max-width:680px){.footer-actions{padding:10px;gap:8px}.footer-detail{font-size:12px}.site-foot .team{flex-direction:column;gap:4px}.header-right{gap:4px;flex-wrap:wrap}.module-jump a{font-size:13px;padding:8px 10px}}
+@media(max-width:680px){.footer-actions{padding:10px;gap:8px}.footer-detail{font-size:12px}.header-right{gap:4px;flex-wrap:wrap}.module-jump a{font-size:13px;padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-@media print{.skip-link,.module-jump,.footer-actions,.site-foot{display:none!important}}
+@media print{.skip-link,.module-jump,.footer-actions{display:none!important}}
+
+/* Visible, responsive project credits in the page header. */
+.team-banner{background:#eaf3ef;border-top:1px solid #d9e6df;color:#124d4b}
+.team-inner{max-width:1380px;margin:auto;padding:12px 36px;display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
+.team-inner h2{flex:0 0 auto;margin:0;font-size:15px;font-weight:750;letter-spacing:.04em}
+.team-inner ul{display:flex;align-items:center;flex-wrap:wrap;list-style:none;margin:0;padding:0;gap:8px 24px}
+.team-inner li{font-size:14px;line-height:1.6;color:#294b43}
+.team-inner li strong{font-weight:750;color:#124d4b}
+.team-inner li+li{border-left:1px solid #b9cec4;padding-left:24px}
+@media(max-width:1100px){.team-inner{padding:12px 24px;align-items:flex-start}}
+@media(max-width:760px){.team-inner{padding:12px 16px;display:block}.team-inner h2{margin-bottom:5px}.team-inner ul{display:grid;gap:3px}.team-inner li+li{border-left:0;padding-left:0}}
 
 </style>
 </head>
@@ -246,10 +253,15 @@ input:focus-visible,textarea:focus-visible,button:focus-visible,select:focus-vis
   </a>
   <div class="header-right"><span class="beta">Beta 0.4</span><button class="text-button" data-action="catalog">資料庫總覽</button><button class="text-button" data-action="save-draft">儲存草稿</button><button class="text-button" data-action="load-draft">載入草稿</button><button id="reset" class="text-button">重新設計</button></div>
  </div>
+ <section class="team-banner" aria-label="製作團隊">
+  <div class="team-inner">
+   <h2>製作團隊</h2>
+   <ul><li>積穗國中 <strong>龍芝寧</strong> 主任</li><li>板橋國中 <strong>高勳頊</strong> 老師</li><li>台灣師範大學 <strong>李庭萱</strong> 研究生</li></ul>
+  </div>
+ </section>
 </header>
 <div id="app" class="app" ><div class="loading">正在讀取評量資料…</div></div>
 <div id="print-area"></div>
-<footer class="site-foot"><div class="team"><strong>製作團隊</strong><span>積穗國中 龍芝寧 主任</span><span>板橋國中 高勳頊 老師</span><span>台灣師範大學 李庭萱 研究生</span></div><p>依據既有 V1.5 研究知識庫 · 本機規則運算 · 無生成式 AI API</p></footer>
 <script type="module">
 /** Context-specific candidate descriptions and examples. These are not validated student answers. */
 const copy=v=>JSON.parse(JSON.stringify(v));
@@ -710,14 +722,14 @@ function sidebar(){
  <div class="progress"><div style="width:${state.step/6*100}%"></div></div><nav class="step-list" aria-label="六關操作">
  ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num">${i+1<state.furthest&&state.step!==i+1?'✓':String(i+1).padStart(2,'0')}</span><span class="step-name">${s}</span></button>`).join('')}
  </nav></div><div class="side-section project"><h3 class="side-heading">本次設計</h3><dl><div><dt>健康主題</dt><dd>${E(topic()?.name||'尚未選擇')}</dd></div><div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></div>
- <div class="side-note"><strong>既有研究資料</strong><br>10 個健康主題 · 18 個構念<br>10 種工具 · 180 筆候選適配關係<br><strong>Beta 候選模組</strong>：${kb.modules.length} 組<br>涵蓋 ${new Set(kb.modules.map(m=>m.topicId+":"+m.constructId)).size} 組主題 × 構念</div></aside>`;
+</aside>`;
 }
 function head(extra=''){return `<div class="page-head"><div><p class="kicker">第 ${String(state.step).padStart(2,'0')} 關</p><h1>${stages[state.step-1]}</h1><p class="subtitle">${subtitles[state.step-1]}</p></div>${extra?'<span class="count-tag">'+E(extra)+'</span>':''}</div>`;}
 function footer(valid,detail,label='確認，下一步'){
  return `<div class="footer-actions"><span class="footer-detail">${E(detail)}</span><div class="buttons">${state.step>1?action('← 上一步','prev'):''}<button type="button" class="btn primary" data-action="next" ${valid?'':'disabled'}>${E(label)} →</button></div></div>`;
 }
 function renderTopics(){
- return head('10 個主題')+note('十個健康主題均已建置候選評量模組','依既有資料與固定規則組裝學生學習單、質性規準與逐分給分指引。不使用生成式 AI；候選題目尚須教師審閱。')+
+ return head('10 個主題')+
  `<div class="topic-grid">${kb.topics.map(t=>`<button type="button" data-action="topic" data-value="${E(t.id)}" aria-pressed="${state.topicId===t.id}" class="topic-card ${state.topicId===t.id?'selected':''}"><span class="topic-code">${E(t.id)}</span><span class="topic-text"><strong>${E(t.name)}</strong><small>${E(t.curriculum)}</small>${pilotConstructs(kb,t.id).length?tag('可完整體驗','good'):tag('可探索媒合')}</span><span class="choice-mark"></span></button>`).join('')}</div>`+footer(!!state.topicId,state.topicId?'已選定：'+topic().name:'請選擇一個健康主題');
 }
 function constructCard(id,desc,priority){

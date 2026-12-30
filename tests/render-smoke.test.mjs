@@ -16,6 +16,10 @@ test('offline build and six-stage render/interaction smoke',async()=>{
  const click=(action,value='')=>listeners.click({target:{closest(){return {dataset:{action,value},disabled:false};}}});
  const view=()=>get('#app').innerHTML;
  assert.match(view(),/選擇健康主題/);
+ assert.doesNotMatch(view(),/既有研究資料|十個健康主題均已建置候選評量模組/);
+ const header=html.match(/<header class="topbar">([\s\S]*?)<\/header>/)[1];
+ for(const name of ['製作團隊','龍芝寧','高勳頊','李庭萱'])assert.match(header,new RegExp(name));
+ assert.doesNotMatch(html,/依據既有 V1\.5 研究知識庫 · 本機規則運算 · 無生成式 AI API/);
  assert.equal((view().match(/data-action="topic"/g)||[]).length,10);
  click('topic','Fb');click('next');assert.match(view(),/可完整使用的向度/);
  click('construct','C04');click('construct','C12');click('next');assert.match(view(),/T03\+T10/);
