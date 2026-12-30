@@ -3,43 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#24262d">
-<title>健康教育情意評量設計系統｜Beta</title>
+<meta name="theme-color" content="#ffffff">
+<title>健康教育情意評量設計系統</title>
 <style>
 /*
- * Assessment workspace — graphite surfaces and cool blue accent.
+ * Assessment workspace — light paper-like surfaces and restrained blue accent.
  * Original application design, inspired by desktop/mobile system UI patterns.
  * Colour tokens also scope the white document preview independently of the workspace.
  */
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
-  --bg: #181a1f;
-  --surface: #24272e;
-  --surface-raised: #2b2f37;
-  --surface-inset: #1d2026;
-  --surface-hover: #303640;
-  --toolbar: #24262ded;
-  --ink: #f1f3f7;
-  --muted: #abb3c0;
-  --faint: #8993a3;
-  --border: #3b414c;
-  --soft: #313640;
-  --accent: #82baff;
-  --accent-solid: #1263c6;
-  --accent-hover: #1a70d4;
-  --accent-soft: #263a54;
-  --accent-border: #6da9f0;
-  --good: #92d5aa;
-  --good-bg: #263d32;
-  --warn: #f1c47b;
-  --warn-bg: #443824;
-  --error: #ffb3b4;
-  --error-bg: #462d32;
-  --focus: #a6d0ff;
-  --shadow: 0 12px 32px #00000032;
-  --radius: 16px;
-  --radius-small: 10px;
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-raised: #f1f3f6;
+  --surface-inset: #f8f9fb;
+  --surface-hover: #edf1f6;
+  --toolbar: #ffffff;
+  --ink: #252b36;
+  --muted: #535f70;
+  --faint: #687483;
+  --border: #dce1e7;
+  --soft: #e7ebf0;
+  --accent: #205e9b;
+  --accent-solid: #1765ad;
+  --accent-hover: #12558f;
+  --accent-soft: #eaf2fc;
+  --accent-border: #568fce;
+  --good: #2d694c;
+  --good-bg: #e8f4ec;
+  --warn: #80541a;
+  --warn-bg: #fff3de;
+  --error: #a5313e;
+  --error-bg: #fff0f1;
+  --focus: #2165b0;
+  --shadow: 0 4px 20px #25354b12;
+  --radius: 12px;
+  --radius-small: 8px;
   color: var(--ink);
   background: var(--bg);
   font-size: 15px;
@@ -50,7 +50,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   min-height: 100vh;
-  background: radial-gradient(ellipse at 94% 0%, #253246 0%, transparent 42%), var(--bg);
+  background: var(--bg);
 }
 button, input, select, textarea { font: inherit; }
 button { cursor: pointer; }
@@ -62,7 +62,7 @@ a:focus-visible, summary:focus-visible {
   outline-offset: 3px;
 }
 h1, h2, h3, p { margin: 0; }
-h1 { font-size: clamp(29px, 3.2vw, 38px); line-height: 1.2; font-weight: 750; letter-spacing: -.8px; margin-bottom: 9px; }
+h1 { font-size: clamp(24px, 2.5vw, 30px); line-height: 1.2; font-weight: 750; letter-spacing: -.8px; margin-bottom: 0; }
 h2 { font-size: 19px; line-height: 1.4; font-weight: 700; }
 h3 { font-size: 16px; font-weight: 700; }
 .skip-link {
@@ -76,34 +76,24 @@ h3 { font-size: 16px; font-weight: 700; }
 .topbar {
   background: var(--toolbar);
   border-bottom: 1px solid var(--border);
-  -webkit-backdrop-filter: saturate(130%) blur(20px);
-  backdrop-filter: saturate(130%) blur(20px);
-  box-shadow: 0 4px 18px #00000016;
+
 }
 .top-inner {
   max-width: 1450px; margin: auto; display: flex; align-items: center;
-  justify-content: space-between; gap: 15px; padding: 15px 36px;
+  justify-content: space-between; gap: 15px; padding: 10px 32px;
 }
 .brand { display: flex; align-items: center; gap: 13px; text-decoration: none; color: var(--ink); min-width: 0; }
-.brand-icon {
-  width: 46px; height: 46px; flex: none; border-radius: 13px;
-  background: linear-gradient(155deg, #398fed, #1554ac); color: #fff;
-  border: 1px solid #ffffff30; box-shadow: 0 4px 12px #00000025, inset 0 1px 0 #ffffff35;
-  display: grid; place-items: center;
-}
-.brand-icon svg { width: 29px; height: 29px; }
 .brand-text { font-size: 12px; font-weight: 650; line-height: 1.35; color: var(--muted); }
 .brand-text span { display: block; font-size: 20px; font-weight: 740; color: var(--ink); letter-spacing: -.2px; }
 .header-right { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
-.beta { color: var(--accent); background: var(--accent-soft); border: 1px solid #39587b; padding: 4px 10px; font-size: 12px; border-radius: 999px; font-weight: 650; white-space: nowrap; margin-right: 4px; }
 .text-button {
   border: 1px solid transparent; border-radius: 9px; background: transparent; color: var(--muted);
   font-size: 13px; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; padding: 7px 10px;
 }
 .text-button:hover { color: var(--ink); background: var(--surface-hover); border-color: var(--border); }
-#reset { color: var(--accent); }
-.team-banner { background: #1d2026b8; border-top: 1px solid var(--soft); }
-.team-inner { max-width: 1450px; margin: auto; padding: 11px 36px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; }
+#reset { color: var(--muted); }
+.team-banner { background: var(--surface-inset); border-top: 1px solid var(--soft); }
+.team-inner { max-width: 1450px; margin: auto; padding: 9px 32px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; }
 .team-inner h2 { flex: 0 0 auto; margin: 0; font-size: 13px; font-weight: 720; color: var(--accent); }
 .team-inner ul { display: flex; align-items: center; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; gap: 8px 22px; }
 .team-inner li { font-size: 14px; line-height: 1.6; color: var(--muted); }
@@ -112,99 +102,89 @@ h3 { font-size: 16px; font-weight: 700; }
 
 /* Two-column workspace, grouped navigation and selected-state indicators. */
 .app {
-  max-width: 1450px; min-height: calc(100vh - 128px); margin: auto; padding: 30px 36px 42px;
-  display: grid; grid-template-columns: 258px minmax(0, 1fr); gap: 30px; align-items: start;
+  max-width: 1450px; min-height: calc(100vh - 108px); margin: auto; padding: 24px 32px 36px;
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: start;
 }
 .loading { grid-column: 1 / -1; text-align: center; padding: 100px 20px; color: var(--muted); }
-.sidebar { position: sticky; top: 20px; display: flex; flex-direction: column; gap: 13px; }
-.side-section { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 15px; }
-.side-heading { font-weight: 710; font-size: 14px; margin: 0 0 13px; color: var(--ink); }
-.progress { height: 5px; background: var(--surface-inset); border-radius: 999px; overflow: hidden; margin: 4px 0 13px; }
-.progress div { height: 100%; background: var(--accent); border-radius: inherit; transition: width .25s ease; }
+.sidebar { position: static; display: flex; flex-direction: column; gap: 10px; }
+.side-section { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; }
+.side-heading { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 13px; margin: 0 0 8px; color: var(--ink); }
 .step-list { display: grid; gap: 3px; }
 .step {
   position: relative; border: 1px solid transparent; display: flex; align-items: center; gap: 10px;
-  text-align: left; border-radius: 10px; background: transparent; padding: 8px 9px; color: var(--muted); width: 100%; font-size: 14px;
+  text-align: left; border-radius: 10px; background: transparent; padding: 7px 8px; color: var(--muted); width: 100%; font-size: 14px;
 }
 .step .num {
   width: 27px; height: 27px; display: grid; place-items: center; border-radius: 8px;
-  background: var(--surface-inset); color: var(--muted); font-size: 12px; font-weight: 700; flex: none; font-variant-numeric: tabular-nums;
+  background: var(--surface-raised); color: var(--muted); font-size: 12px; font-weight: 700; flex: none; font-variant-numeric: tabular-nums;
 }
-.step.active { background: var(--accent-soft); border-color: #42648b; color: #e4efff; font-weight: 720; }
+.step.active { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); font-weight: 720; }
 .step.active .num { color: #fff; background: var(--accent-solid); }
 .step.done .num { background: var(--good-bg); color: var(--good); }
 .step:not(.active):not(:disabled):hover { background: var(--surface-hover); color: var(--ink); }
 .step:disabled { cursor: default; color: var(--faint); }
 .step:disabled .num { color: var(--faint); background: var(--surface-inset); }
-.project dl { margin: 0; display: grid; gap: 12px; }
-.project dl > div + div { border-top: 1px solid var(--soft); padding-top: 10px; }
-.project dt { font-size: 12px; color: var(--muted); }
-.project dd { margin: 3px 0 0; color: var(--ink); font-size: 13px; font-weight: 620; overflow-wrap: anywhere; }
+.project-summary dl { margin: 0; display: grid; gap: 12px; }
+.project-summary dl > div + div { border-top: 1px solid var(--soft); padding-top: 10px; }
+.project-summary dt { font-size: 12px; color: var(--muted); }
+.project-summary dd { margin: 3px 0 0; color: var(--ink); font-size: 13px; font-weight: 620; overflow-wrap: anywhere; }
+.project-summary { margin: 0; background: var(--surface); }
+.project-summary summary { overflow-wrap: anywhere; }
+.summary-topic { display: block; font-size: 13px; color: var(--muted); font-weight: 500; padding: 3px 0 0 16px; }
 .content { min-width: 0; }
 .content:focus { outline: none; }
-.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin: 0 0 24px; }
-.kicker { color: var(--accent); font-weight: 730; font-size: 13px; letter-spacing: .04em; margin: 0 0 7px; }
-.subtitle { color: var(--muted); font-size: 14px; max-width: 760px; }
-.count-tag { background: var(--surface-raised); border: 1px solid var(--border); color: var(--muted); border-radius: 999px; padding: 6px 12px; font-size: 12px; flex: none; white-space: nowrap; }
-.section-header { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin: 23px 0 13px; }
+.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin: 0 0 18px; }
+.subtitle { margin-top: 5px; color: var(--muted); font-size: 14px; max-width: 760px; }
+.section-header { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin: 18px 0 10px; }
 .section-header:first-child { margin-top: 0; }
+.domain-heading { margin-top: 18px; }
+.domain-heading h2 { font-size: 16px; color: var(--muted); }
 .section-caption { font-size: 12px; color: var(--muted); }
-.notice { display: flex; align-items: flex-start; gap: 11px; color: #c8def9; background: var(--accent-soft); border: 1px solid #42648b; border-radius: 13px; padding: 14px 16px; margin-bottom: 18px; font-size: 13px; }
+.notice { display: flex; align-items: flex-start; gap: 11px; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border); border-radius: 13px; padding: 14px 16px; margin-bottom: 18px; font-size: 13px; }
 .notice strong { display: block; font-weight: 730; margin-bottom: 3px; color: inherit; }
-.notice.warn { color: var(--warn); background: var(--warn-bg); border-color: #705638; }
-.notice.error { color: var(--error); background: var(--error-bg); border-color: #91515b; }
+.notice.warn { color: var(--warn); background: var(--warn-bg); border-color: #e5c797; }
+.notice.error { color: var(--error); background: var(--error-bg); border-color: #e1a3ab; }
 .notice small { display: block; color: inherit; font-size: 12px; margin-top: 4px; }
 .dot { flex: none; width: 8px; height: 8px; background: var(--accent); border-radius: 50%; margin-top: 6px; }
 .warn .dot { background: var(--warn); }
 .error .dot { background: var(--error); }
 
-/* Topic cards: subtle category colours, no copied system icons. */
+/* Topic cards: neutral curriculum codes, colour reserved for selection. */
 .topic-grid, .construct-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .topic-card, .construct-card, .scheme-card {
   color: var(--ink); background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); transition: background .16s ease, border-color .16s ease, box-shadow .16s ease;
 }
-.topic-card { position: relative; display: flex; align-items: flex-start; gap: 14px; text-align: left; min-height: 110px; padding: 18px; }
-.topic-card:hover, .construct-card:hover:not(:disabled), .scheme-card.ready:hover { background: var(--surface-hover); border-color: #58687c; }
+.topic-card { position: relative; display: flex; align-items: flex-start; gap: 12px; text-align: left; min-height: 86px; padding: 14px; }
+.topic-card:hover, .construct-card:hover:not(:disabled), .scheme-card.ready:hover { background: var(--surface-hover); border-color: #9aa9bb; }
 .topic-card.selected, .construct-card.selected, .scheme-card.selected { background: var(--accent-soft); border-color: var(--accent-border); box-shadow: inset 0 0 0 1px var(--accent-border); }
 .topic-code {
-  --category: #a1caff; --category-bg: #28415e;
-  display: grid; place-items: center; flex: none; width: 45px; height: 45px; border-radius: 12px;
-  background: var(--category-bg); border: 1px solid #ffffff17; color: var(--category); font-weight: 750; font-size: 15px;
-  letter-spacing: .15px; box-shadow: inset 0 1px 0 #ffffff0c;
+  display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 10px;
+  background: var(--surface-raised); border: 1px solid var(--soft); color: var(--muted); font-weight: 700; font-size: 14px;
 }
-.topic-card[data-value="Aa"] .topic-code { --category:#cbb8ff; --category-bg:#43385c; }
-.topic-card[data-value="Ba"] .topic-code { --category:#f6ce8b; --category-bg:#514029; }
-.topic-card[data-value="Bb"] .topic-code { --category:#acd9ff; --category-bg:#2a415a; }
-.topic-card[data-value="Ca"] .topic-code { --category:#96dcc2; --category-bg:#29483e; }
-.topic-card[data-value="Da"] .topic-code { --category:#99d0ed; --category-bg:#294556; }
-.topic-card[data-value="Db"] .topic-code { --category:#ffc0d1; --category-bg:#583a4a; }
-.topic-card[data-value="Ea"] .topic-code { --category:#bfdb9a; --category-bg:#394b2c; }
-.topic-card[data-value="Eb"] .topic-code { --category:#eac6a1; --category-bg:#4e4035; }
-.topic-card[data-value="Fa"] .topic-code { --category:#c8b8f8; --category-bg:#453959; }
-.topic-card[data-value="Fb"] .topic-code { --category:#91dfd6; --category-bg:#284c4b; }
-.topic-card.selected .topic-code { border-color: var(--accent-border); }
+.topic-card.selected .topic-code { background: var(--surface); border-color: var(--accent-border); color: var(--accent); }
 .topic-text { flex: 1; min-width: 0; display: grid; gap: 5px; }
 .topic-text strong { font-size: 17px; font-weight: 720; line-height: 1.4; }
 .topic-text small { color: var(--muted); font-size: 12px; line-height: 1.45; }
 .topic-card .tag { margin-top: 3px; }
-.choice-mark { width: 21px; height: 21px; border-radius: 50%; border: 1.5px solid #778292; flex: none; display: grid; place-items: center; color: #fff; margin-top: 2px; }
+.choice-mark { width: 21px; height: 21px; border-radius: 50%; border: 1.5px solid #8390a0; flex: none; display: grid; place-items: center; color: #fff; margin-top: 2px; }
 .selected .choice-mark { background: var(--accent-solid); border-color: var(--accent-border); }
 .selected .choice-mark::after { content: '✓'; font-size: 12px; font-weight: 750; }
-.tag { display: inline-flex; align-items: center; align-self: start; justify-self: start; border-radius: 6px; padding: 3px 7px; color: #c5ccd7; background: var(--surface-raised); font-size: 11px; line-height: 1.5; font-weight: 650; white-space: normal; }
+.tag { display: inline-flex; align-items: center; align-self: start; justify-self: start; border-radius: 6px; padding: 3px 7px; color: var(--muted); background: var(--surface-raised); font-size: 11px; line-height: 1.5; font-weight: 650; white-space: normal; }
 .tag.good { background: var(--good-bg); color: var(--good); }
 .tag.warn { background: var(--warn-bg); color: var(--warn); }
-.tag.neutral { background: var(--accent-soft); color: var(--accent); }
-.construct-card { padding: 17px; text-align: left; display: flex; flex-direction: column; align-items: stretch; gap: 10px; min-height: 123px; }
-.construct-card:disabled { opacity: .65; }
+.tag.neutral { background: transparent; color: var(--muted); padding: 0; }
+.tag.priority { background: transparent; color: var(--accent); padding: 0; font-weight: 740; }
+.construct-card { padding: 13px 15px; text-align: left; display: flex; flex-direction: column; align-items: stretch; gap: 6px; min-height: 100px; }
+.construct-card:disabled { background: var(--surface-inset); }
 .construct-card .top { display: flex; align-items: center; gap: 9px; }
-.construct-card .checkbox { width: 20px; height: 20px; flex: none; border: 1.5px solid #778292; border-radius: 6px; display: grid; place-items: center; }
+.construct-card .checkbox { width: 20px; height: 20px; flex: none; border: 1.5px solid #8390a0; border-radius: 6px; display: grid; place-items: center; }
 .construct-card.selected .checkbox { color: #fff; background: var(--accent-solid); border-color: var(--accent-border); }
 .construct-card.selected .checkbox::after { content: '✓'; font-size: 12px; font-weight: 750; }
 .construct-card b { font-size: 16px; }
 .construct-card .code { color: var(--muted); font-size: 11px; font-weight: 650; margin-left: auto; }
 .construct-card p { color: var(--muted); font-size: 13px; line-height: 1.6; }
-.construct-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.construct-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: auto; }
 
 /* Controls and disclosure groups. */
 .btn {
@@ -212,18 +192,18 @@ h3 { font-size: 16px; font-weight: 700; }
   padding: 10px 17px; font-size: 14px; font-weight: 680; line-height: 1.5;
   display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; white-space: nowrap;
 }
-.btn:hover:not(:disabled) { background: var(--surface-hover); border-color: #626c7b; }
-.btn.primary { background: var(--accent-solid); border-color: #3580dc; color: #fff; min-width: 120px; }
+.btn:hover:not(:disabled) { background: var(--surface-hover); border-color: #a5b2c0; }
+.btn.primary { background: var(--accent-solid); border-color: var(--accent-solid); color: #fff; min-width: 120px; }
 .btn.primary:hover:not(:disabled) { background: var(--accent-hover); border-color: var(--accent-border); }
 .btn:disabled { background: var(--surface-raised); border-color: var(--border); color: var(--faint); }
 .btn.small { font-size: 12px; padding: 8px 12px; }
 .buttons { display: flex; gap: 9px; flex-wrap: wrap; justify-content: flex-end; }
 .footer-actions {
-  display: flex; position: sticky; bottom: 0; z-index: 5; align-items: center; justify-content: space-between; gap: 12px;
-  margin-top: 24px; padding: 13px 16px; border: 1px solid var(--border); border-radius: 14px 14px 0 0;
-  background: #292d35ef; box-shadow: 0 -6px 22px #00000025;
-  -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin-top: 20px; padding: 15px 0 0; border-top: 1px solid var(--border);
 }
+.footer-actions .buttons { margin-left: auto; }
+.footer-detail:empty { display: none; }
 .footer-detail { color: var(--muted); font-size: 12px; }
 .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 21px; margin-bottom: 16px; min-width: 0; }
 .panel[id] { scroll-margin-top: 16px; }
@@ -256,7 +236,7 @@ details[open] summary { border-bottom: 1px solid var(--soft); margin-bottom: 13p
 .form-field { display: flex; flex-direction: column; gap: 6px; margin: 12px 0; }
 .form-field label { font-size: 12px; font-weight: 700; color: var(--muted); }
 select, textarea, input:not([type="checkbox"]):not([type="radio"]) {
-  background: var(--surface-inset); color: var(--ink); border: 1px solid #505967;
+  background: var(--surface-inset); color: var(--ink); border: 1px solid #c8d0db;
   border-radius: 9px; padding: 10px 12px; max-width: 100%;
 }
 select:focus, textarea:focus, input:focus { border-color: var(--accent-border); }
@@ -274,8 +254,8 @@ input::placeholder, textarea::placeholder { color: var(--faint); }
 .questions { margin-top: 12px; }
 
 /* Editing surface and grading tables. */
-.edit-status { background: var(--accent-soft); color: #d3e6ff; border: 1px solid #42648b; border-radius: 11px; padding: 12px 14px; margin: 0 0 16px; font-size: 13px; line-height: 1.6; }
-.edit-status.attention { border: 2px solid #c87884; color: var(--error); background: var(--error-bg); padding: 16px; scroll-margin: 16px; }
+.edit-status { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); border-radius: 11px; padding: 12px 14px; margin: 0 0 16px; font-size: 13px; line-height: 1.6; }
+.edit-status.attention { border: 2px solid #bd6872; color: var(--error); background: var(--error-bg); padding: 16px; scroll-margin: 16px; }
 .edit-label { display: flex; flex-direction: column; gap: 6px; color: var(--muted); font-size: 12px; font-weight: 650; margin: 10px 0; }
 .edit-label textarea, .edit-label input, .edit-label select { width: 100%; font: inherit; font-size: 14px; font-weight: 400; line-height: 1.55; padding: 10px 12px; }
 .edit-label textarea { resize: vertical; min-height: 72px; }
@@ -312,16 +292,16 @@ thead th, th { background: var(--surface-raised); color: var(--ink); font-weight
 .anchor-text { font-size: 13px; color: var(--ink); padding: 8px 0; border-bottom: 1px solid var(--soft); }
 .anchor-text.muted { color: var(--muted); }
 .anchor-text:last-child { border-bottom: 0; }
-.simulator { border: 1px solid #4a607e; border-radius: 12px; background: var(--surface-inset); padding: 16px; margin: 15px 0; }
+.simulator { border: 1px solid var(--border); border-radius: 12px; background: var(--surface-inset); padding: 16px; margin: 15px 0; }
 .simulator h3 { margin-bottom: 3px; }
 .simulator .sim-sub { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
 .sim-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 9px 0; font-size: 13px; }
 .sim-row select { width: 180px; flex: none; font-size: 12px; padding: 7px 9px; }
-.sim-result { margin-top: 12px; border-radius: 10px; border: 1px solid #42648b; background: var(--accent-soft); padding: 12px; font-size: 13px; }
+.sim-result { margin-top: 12px; border-radius: 10px; border: 1px solid var(--accent-border); background: var(--accent-soft); padding: 12px; font-size: 13px; }
 .sim-result strong { font-size: 18px; color: var(--accent); }
 .segmented { display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: var(--surface-inset); border: 1px solid var(--border); border-radius: 12px; }
 .segmented button { border: 1px solid transparent; background: transparent; color: var(--muted); border-radius: 8px; font-size: 13px; font-weight: 650; padding: 8px 17px; }
-.segmented button.active { background: var(--surface-raised); color: var(--ink); border-color: #59636f; box-shadow: 0 2px 6px #00000026; }
+.segmented button.active { background: var(--surface); color: var(--ink); border-color: var(--border); box-shadow: 0 2px 6px #25354b12; }
 .output-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
 
 /* White paper preview for both student and teacher. It retains ink colours in print. */
@@ -330,7 +310,7 @@ thead th, th { background: var(--surface-raised); color: var(--ink); font-weight
   --ink: #232b35; --muted: #56616f; --faint: #647282;
   --surface: #fff; --surface-raised: #f0f3f7; --surface-inset: #fff; --surface-hover: #e8edf4;
   --border: #cbd3de; --soft: #e0e5ec; --accent: #17599f; --accent-soft: #eaf2fc;
-  color: var(--ink); background: #fff; border: 1px solid #fff; box-shadow: var(--shadow); border-radius: 5px;
+  color: var(--ink); background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow); border-radius: 5px;
   padding: 32px 36px; max-width: 100%; margin: 0 auto 20px; font-size: 14px;
 }
 .paper h2 { font-size: 22px; margin-bottom: 5px; color: #182536; letter-spacing: .1px; }
@@ -364,42 +344,37 @@ thead th, th { background: var(--surface-raised); color: var(--ink); font-weight
 @media (max-width: 1100px) {
   .app { grid-template-columns: 220px minmax(0, 1fr); gap: 22px; padding: 24px; }
   .top-inner, .team-inner { padding-left: 24px; padding-right: 24px; }
-  .topic-card { padding: 14px; min-height: 108px; gap: 10px; }
+  .topic-card { padding: 13px; min-height: 86px; gap: 10px; }
   .topic-code { width: 39px; height: 39px; border-radius: 10px; }
   .topic-text strong { font-size: 16px; }
 }
 @media (max-width: 760px) {
   .top-inner { padding: 12px 16px; flex-wrap: wrap; gap: 9px; }
-  .brand-icon { width: 39px; height: 39px; border-radius: 11px; }
   .brand-text { font-size: 11px; }
   .brand-text span { font-size: 18px; }
   .header-right { width: 100%; gap: 4px; }
   .text-button { padding: 7px 8px; font-size: 12px; }
-  .beta { font-size: 10px; padding: 4px 8px; }
-  .team-inner { display: block; padding: 10px 16px; }
+    .team-inner { display: block; padding: 10px 16px; }
   .team-inner h2 { margin-bottom: 5px; }
   .team-inner ul { display: grid; gap: 3px; }
   .team-inner li { font-size: 13px; }
   .team-inner li + li { border: 0; padding-left: 0; }
   .app { display: block; padding: 15px 14px 30px; }
-  .sidebar { position: static; display: block; margin-bottom: 23px; }
-  .sidebar .project { display: none; }
+  .sidebar { position: static; display: flex; gap: 8px; margin-bottom: 18px; }
   .side-section { padding: 11px; border-radius: 13px; }
   .side-heading { font-size: 13px; margin-bottom: 6px; }
-  .progress { margin: 5px 0 8px; }
-  .step-list { display: flex; gap: 3px; overflow-x: auto; justify-content: space-between; }
+    .step-list { display: flex; gap: 3px; overflow-x: auto; justify-content: space-between; }
   .step { flex: 1; min-width: 48px; width: auto; flex-direction: column; gap: 4px; padding: 5px 3px; font-size: 10px; text-align: center; }
   .step .num { width: 24px; height: 24px; border-radius: 7px; font-size: 10px; }
   .step-name { white-space: normal; line-height: 1.3; max-width: 70px; overflow-wrap: anywhere; }
   .page-head { margin-bottom: 17px; }
-  .page-head .count-tag { display: none; }
-  .topic-grid, .construct-grid { grid-template-columns: 1fr; gap: 10px; }
+  .page-head   .topic-grid, .construct-grid { grid-template-columns: 1fr; gap: 10px; }
   .topic-card { min-height: 86px; padding: 14px; }
   .panel { padding: 15px; }
   .paper { padding: 20px 14px; }
   .section-header { align-items: flex-start; }
-  .footer-actions { padding: 10px; gap: 8px; }
-  .footer-detail { max-width: 42%; font-size: 11px; overflow-wrap: anywhere; }
+  .footer-actions { padding: 12px 0 0; gap: 8px; }
+  .footer-detail { max-width: 42%; font-size: 12px; overflow-wrap: anywhere; }
   .btn { font-size: 13px; padding: 9px 12px; }
   .btn.primary { min-width: 90px; }
   .module-title { flex-direction: column; gap: 6px; }
@@ -450,10 +425,9 @@ thead th, th { background: var(--surface-raised); color: var(--ink); font-weight
 <header class="topbar">
  <div class="top-inner">
   <a href="" class="brand" aria-label="返回評量設計首頁">
-   <div class="brand-icon" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M8 5h9l4 4v14H7V5h1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M17 5v5h4M10 13h8M10 17h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="m11 20 1.3 1.3L15 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
    <div class="brand-text">健康教育<span>情意評量設計系統</span></div>
   </a>
-  <div class="header-right"><span class="beta">Beta 0.4</span><button class="text-button" data-action="catalog">資料庫總覽</button><button class="text-button" data-action="save-draft">儲存草稿</button><button class="text-button" data-action="load-draft">載入草稿</button><button id="reset" class="text-button">重新設計</button></div>
+  <div class="header-right"><button class="text-button" data-action="catalog">資料庫總覽</button><button class="text-button" data-action="save-draft">儲存草稿</button><button class="text-button" data-action="load-draft">載入草稿</button><button id="reset" class="text-button">重新設計</button></div>
  </div>
  <section class="team-banner" aria-label="製作團隊">
   <div class="team-inner">
@@ -896,7 +870,6 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const E=esc;
 const stages=['選擇健康主題','選擇情意向度','選擇評量工具','編輯評量規準','編輯計分與判等','生成評量學習單'];
-const subtitles=['從課綱對應的十個主題開始，確定這次評量想探討的健康議題。','依選定主題選擇要了解的學生情意表現，可複選。','查詢既有工具與情意向度的適配關係，選擇可用的方案。','確認實際情境、學習單區塊及各等級質性表現。','檢視每一分的取得條件、計分公式與 A–E 的實際門檻。','預覽學生卷與教師評分指引，確認內容後列印或匯出設計。'];
 const initial=()=>({step:1,furthest:1,topicId:null,constructIds:[],schemeId:null,scenarios:{},outputTab:'student',confirmed:false,all:false,expanded:false,sim:{},edits:{},editError:''});
 let state=initial(),kb,baseKB,catalogOpen=false,catalogTab="topics",catalogRecord=null,catalogNotice="";
 const action=(label,name,value='',style='')=>`<button type="button" class="btn ${style}" data-action="${E(name)}" data-value="${E(value)}">${E(label)}</button>`;
@@ -909,7 +882,7 @@ const currentScheme=()=>schemes().find(x=>x.id===state.schemeId);
 const design=()=>buildDesign(kb,state);
 const selectedLabels=()=>state.constructIds.map(c=>kb.construct[c].name_zh).join('、');
 function go(step){
- state.step=step;state.furthest=Math.max(state.furthest,step);render();window.scrollTo({top:0,behavior:'instant'});$('#content')?.focus?.();
+ state.step=step;state.furthest=Math.max(state.furthest,step);render();$('#content')?.focus?.({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});
 }
 function clearAfter(step){
  state.furthest=Math.min(state.furthest,step);
@@ -918,51 +891,50 @@ function clearAfter(step){
  if(step<=3){state.scenarios={};state.edits={};}
  state.sim={};state.confirmed=false;state.editError='';
 }
-function sidebar(){
- return `<aside class="sidebar" aria-label="設計進度"><div class="side-section">
- <div class="side-heading">評量設計進度 <span class="section-caption" style="float:right">${state.step} / 6</span></div>
- <div class="progress"><div style="width:${state.step/6*100}%"></div></div><nav class="step-list" aria-label="六關操作">
- ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num">${i+1<state.furthest&&state.step!==i+1?'✓':String(i+1).padStart(2,'0')}</span><span class="step-name">${s}</span></button>`).join('')}
- </nav></div><div class="side-section project"><h3 class="side-heading">本次設計</h3><dl><div><dt>健康主題</dt><dd>${E(topic()?.name||'尚未選擇')}</dd></div><div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></div>
+function sidebar(summaryOpen=false){
+ return `<aside class="sidebar" aria-label="評量設計導覽"><div class="side-section">
+ <div class="side-heading">設計步驟 <span class="section-caption">${state.step} / 6</span></div>
+ <nav class="step-list" aria-label="設計步驟">
+ ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num">${i+1<state.furthest&&state.step!==i+1?'✓':i+1}</span><span class="step-name">${s}</span></button>`).join('')}
+ </nav></div><details class="project-summary" ${summaryOpen?'open':''}><summary>本次設計${topic()?'<span class="summary-topic">'+E(topic().name)+'</span>':''}</summary><dl>${topic()?'':'<div><dt>健康主題</dt><dd>尚未選擇</dd></div>'}<div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></details>
 </aside>`;
 }
-function head(extra=''){return `<div class="page-head"><div><p class="kicker">第 ${String(state.step).padStart(2,'0')} 關</p><h1>${stages[state.step-1]}</h1><p class="subtitle">${subtitles[state.step-1]}</p></div>${extra?'<span class="count-tag">'+E(extra)+'</span>':''}</div>`;}
+function head(){return `<div class="page-head"><div><h1>${stages[state.step-1]}</h1>${state.step===2?'<p class="subtitle">可複選想了解的學生情意表現。</p>':''}</div></div>`;}
 function footer(valid,detail,label='確認，下一步'){
  return `<div class="footer-actions"><span class="footer-detail">${E(detail)}</span><div class="buttons">${state.step>1?action('← 上一步','prev'):''}<button type="button" class="btn primary" data-action="next" ${valid?'':'disabled'}>${E(label)} →</button></div></div>`;
 }
 function renderTopics(){
- return head('10 個主題')+
- `<div class="topic-grid">${kb.topics.map(t=>`<button type="button" data-action="topic" data-value="${E(t.id)}" aria-pressed="${state.topicId===t.id}" class="topic-card ${state.topicId===t.id?'selected':''}"><span class="topic-code">${E(t.id)}</span><span class="topic-text"><strong>${E(t.name)}</strong><small>${E(t.curriculum)}</small>${pilotConstructs(kb,t.id).length?tag('可完整體驗','good'):tag('可探索媒合')}</span><span class="choice-mark"></span></button>`).join('')}</div>`+footer(!!state.topicId,state.topicId?'已選定：'+topic().name:'請選擇一個健康主題');
+ return head()+
+ `<div class="topic-grid">${kb.topics.map(t=>`<button type="button" data-action="topic" data-value="${E(t.id)}" aria-pressed="${state.topicId===t.id}" class="topic-card ${state.topicId===t.id?'selected':''}"><span class="topic-code">${E(t.id)}</span><span class="topic-text"><strong>${E(t.name)}</strong><small>${E(t.curriculum)}</small>${pilotConstructs(kb,t.id).length?'':tag('可探索媒合','warn')}</span><span class="choice-mark"></span></button>`).join('')}</div>`+footer(!!state.topicId,state.topicId?'':'請選擇一個健康主題');
 }
 function constructCard(id,desc,priority){
  const c=kb.construct[id],is=state.constructIds.includes(id),ready=availableModules(kb,state.topicId,id).length>0,blocked=DEFERRED.has(id);
- return `<button type="button" class="construct-card ${is?'selected':''}" data-action="construct" data-value="${E(id)}" aria-pressed="${is}" ${blocked?'disabled':''}><span class="top"><span class="checkbox"></span><b>${E(c.name_zh)}</b><span class="code">${id}</span></span><p>${E(desc||c.purpose)}</p><span class="construct-tags">${priority?tag('優先推薦','neutral'):id==='C18'?tag('新增延伸候選','warn'):id==='C02'?tag('參與意願候選','warn'):topic().extended.includes(id)?tag('延伸選擇','neutral'):tag('非本主題推薦','warn')}${blocked?tag('暫緩開發','warn'):ready?tag('可完整生成','good'):tag('可探索媒合')}</span></button>`;
+ return `<button type="button" class="construct-card ${is?'selected':''}" data-action="construct" data-value="${E(id)}" aria-pressed="${is}" ${blocked?'disabled':''}><span class="top"><span class="checkbox"></span><b>${E(c.name_zh)}</b><span class="code">${id}</span></span><p>${E(desc||c.purpose)}</p><span class="construct-tags">${priority?tag('優先推薦','priority'):topic().extended.includes(id)?tag('延伸選擇','neutral'):tag('其他向度','neutral')}${blocked?tag('暫緩開發','warn'):ready?'':tag('尚無完整模組','warn')}</span></button>`;
 }
 function renderConstructs(){
  const t=topic(),priority=new Set(t.recommended.map(x=>x.id)),ext=new Set(t.extended);
  const all=state.all?kb.constructs.map(c=>c.id):[...new Set([...priority,...ext,...state.constructIds])];
  const group=domain=>all.filter(id=>kb.construct[id].domain===domain).map(id=>constructCard(id,t.recommended.find(x=>x.id===id)?.description,priority.has(id))).join('');
- return head(t.name)+
- `<div class="section-header"><h2>選擇評量向度</h2><span class="section-caption">已選 ${state.constructIds.length} 項</span></div>`+
- ['健康覺察','健康正向態度'].map(d=>group(d)?`<div class="section-header"><h3>${d}</h3></div><div class="construct-grid">${group(d)}</div>`:'').join('')+
+ return head()+
+ ['健康覺察','健康正向態度'].map(d=>group(d)?`<div class="section-header domain-heading"><h2>${d}</h2></div><div class="construct-grid">${group(d)}</div>`:'').join('')+
  `<div class="section-header">${action(state.all?'收合完整構念':'展開所有 18 項構念','all','','small')}</div>`+
  `<details><summary>本主題的使用注意事項</summary><p class="section-caption">${E(t.reminder)}</p></details>`+
- footer(!!state.constructIds.length,state.constructIds.length?'已選定：'+selectedLabels():'請選擇至少一個情意向度');
+ footer(!!state.constructIds.length,state.constructIds.length?'已選 '+state.constructIds.length+' 項':'請至少選擇一項');
 }
 function schemeCard(s){
  const selected=state.schemeId===s.id;
- return `<article class="scheme-card ${s.ready?'ready':''} ${selected?'selected':''}"><div class="scheme-top"><div><p class="scheme-tools">${s.tools.join(' ＋ ')}</p><h3>${s.tools.map(t=>E(kb.tool[t].name)).join(' ＋ ')}</h3></div><div>${s.ready?tag('可生成草案','good'):tag('模板待建置')}${s.dominated?' '+tag('情境性替代','warn'):''}</div></div>
+ return `<article class="scheme-card ${s.ready?'ready':''} ${selected?'selected':''}"><div class="scheme-top"><div><p class="scheme-tools">${s.tools.join(' ＋ ')}</p><h3>${s.tools.map(t=>E(kb.tool[t].name)).join(' ＋ ')}</h3></div><div>${s.ready?'':tag('模板待建置','warn')}${s.dominated?' '+tag('情境性替代','warn'):''}</div></div>
  ${s.vector.map(v=>`<div class="scheme-row"><span class="fit ${fitClass(v.fit)}">${E(v.fit)}</span><div><b>${E(kb.construct[v.constructId].name_zh)} · ${E(kb.tool[v.toolId].name)}</b><p>${E(v.reason)}</p>${v.fit==='○'?'<p>需另設補充提問或獨立證據。</p>':v.fit==='△'?'<p>需要實質轉化後方可使用。</p>':''}${v.reviewFlag?'<p class="review-flag">'+E(v.reviewFlag)+'</p>':''}</div></div>`).join('')}
- <div class="scheme-bottom"><small>${s.dominated?'原矩陣中有較優方案':'原矩陣非支配候選'} · ${s.tools.length} 種工具</small>${s.ready?action(selected?'已選定 ✓':'選擇此方案','scheme',s.id,selected?'primary small':'small'):'<span class="tag">此組合僅供查表</span>'}</div></article>`;
+ <div class="scheme-bottom"><small>${s.dominated?'原矩陣中有較優方案 · ':''}${s.tools.length} 種工具</small>${s.ready?action(selected?'已選定 ✓':'選擇此方案','scheme',s.id,selected?'primary small':'small'):'<span class="tag">此組合僅供查表</span>'}</div></article>`;
 }
 function renderSchemes(){
  const list=schemes(),ready=list.filter(x=>x.ready),top=list.filter(x=>!x.dominated).slice(0,3).filter(x=>!x.ready),more=list.filter(x=>!ready.includes(x)&&!top.includes(x));
- return head(topic().name)+
+ return head()+
  (ready.length?`<div class="section-header"><h2>可完成評量設計的方案</h2><span class="section-caption">${ready.length} 個</span></div>${ready.map(schemeCard).join('')}`:note('尚無完整評量模組','目前的選擇仍可查看研究適配候選；請返回情意向度，選擇具有 Beta 模組的構念，以體驗後續評量設計。','warn'))+
  (top.length?`<div class="section-header"><h2>其他矩陣優先候選</h2></div>${top.map(schemeCard).join('')}`:'')+
  (more.length?`<details><summary>查看其他 ${more.length} 個可媒合方案（含情境性替代）</summary>${more.map(schemeCard).join('')}</details>`:'')+
  (!list.length?note('沒有可涵蓋全部構念的單一或雙工具方案','此組合暫緩，請返回調整構念。','warn'):'')+
- footer(!!currentScheme()?.ready,state.schemeId?'已選定工具方案':'須選擇具有完整模組的方案');
+ footer(!!currentScheme()?.ready,state.schemeId?'':'請選擇具有完整模組的方案');
 }
 function rubricTable(p,full){
  return `<div class="table-wrap"><table class="rubric-table"><thead><tr><th>評分指引</th>${p.levels.map(l=>`<th>${l.grade}</th>`).join('')}</tr></thead><tbody><tr><th>質性表現描述</th>${p.levels.map(l=>`<td>${E(l.description)}</td>`).join('')}</tr>${full?`<tr class="score-row"><th>量化判等門檻</th>${p.levels.map(l=>`<td>${E(gradeThreshold(p,l))}${quantitativeDetail(p,l)?'<small class="quant-detail">'+E(quantitativeDetail(p,l))+'</small>':''}</td>`).join('')}</tr>`:''}</tbody></table></div>`;
@@ -1018,7 +990,7 @@ function quantitativeEditors(m){
 }
 function renderRules(){
  const d=design();
- return head('可編輯的候選內容')+editNotice()+moduleJump(d)+
+ return head()+editNotice()+moduleJump(d)+
  d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+'</p></div>'+tag(m.mode,'good')+'</div>'+
  '<div class="module-meta">'+tag(m.toolName)+tag(m.edited?'本次已編修':'主題化候選',m.edited?'good':'warn')+'</div>'+
  '<div class="form-field"><label for="scenario-'+m.id+'">選擇情境版本</label><select id="scenario-'+m.id+'" data-scenario="'+m.id+'">'+m.scenarios.map(x=>'<option value="'+E(x.id)+'" '+(x.id===m.scenarioId?'selected':'')+'>'+E(x.label)+'</option>').join('')+'</select></div>'+
@@ -1046,7 +1018,7 @@ function evidenceEditors(m){
 }
 function renderScoring(){
  const d=design();
- return head('A–E 雙層指引')+editNotice()+moduleJump(d)+d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+' · 第 '+m.scoreNumbers.join('、')+' 題</p></div>'+tag(m.profile.mechanismLabel,'good')+'</div>'+
+ return head()+editNotice()+moduleJump(d)+d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+' · 第 '+m.scoreNumbers.join('、')+' 題</p></div>'+tag(m.profile.mechanismLabel,'good')+'</div>'+
  evidenceEditors(m)+'<h3>量化條件編修</h3>'+quantitativeEditors(m)+
  '<div class="buttons">'+action('套用文字與更新預覽','preview-edit',m.id,'primary small')+action('還原此情境預設','edit-reset',m.id,'small')+'</div>'+
  '<h3>雙層評分表預覽</h3>'+rubricTable(m.profile,true)+'<h3>分項給分標準</h3>'+renderCriteria(m.profile,m.scoreNumbers)+simulator(m)+
@@ -1072,10 +1044,10 @@ function teacherPaper(d){
 }
 function renderOutput(){
  const d=design(),tab=state.outputTab==='teacher'?'teacher':'student';
- return head('評量成品預覽')+note(state.confirmed?'教師已確認本次設計內容':'待教師確認成品',state.confirmed?'可列印或匯出設計紀錄。':'請檢閱題目與評分標準，再確認本次內容。',state.confirmed?'':'warn')+
+ return head()+note(state.confirmed?'教師已確認本次設計內容':'待教師確認成品',state.confirmed?'可列印或匯出設計紀錄。':'請檢閱題目與評分標準，再確認本次內容。',state.confirmed?'':'warn')+
  `<div class="output-toolbar"><div class="segmented" role="group" aria-label="切換文件">${[['student','學生學習單'],['teacher','教師評分指引']].map(([id,label])=>`<button type="button" class="${id===tab?'active':''}" data-action="tab" data-value="${id}" aria-pressed="${id===tab}">${label}</button>`).join('')}</div><div class="buttons">${action('匯出設計 JSON','export','','small')+action('返回編修','go','4','small')}${action('列印／另存 PDF','print','','small')}</div></div>
  <div id="paper-preview">${tab==='teacher'?teacherPaper(d):studentPaper(d)}</div>
- <div class="footer-actions"><span class="footer-detail">${state.confirmed?'教師已確認內容。':d.questionCount+' 題 · '+d.scoredCount+' 題提供評分證據'}</span><div class="buttons">${action('← 上一步','prev')}${state.confirmed?action('重新設計','reset','','primary'):action('確認成品內容','confirm','','primary')}</div></div>`;
+ <div class="footer-actions"><span class="footer-detail">${state.confirmed?'教師已確認內容。':d.questionCount+' 題 · '+d.scoredCount+' 題提供評分證據'}</span><div class="buttons">${action('← 上一步','prev')}${state.confirmed?action('重新設計','reset'):action('確認成品內容','confirm','','primary')}</div></div>`;
 }
 const catalogueInfo={
  topics:['01 健康主題','topics',()=>kb.topics.map(t=>({...t,context:kb.contexts.find(c=>c.id===t.id),generated:pilotConstructs(kb,t.id).length})),r=>r.name+' · '+r.curriculum],
@@ -1118,7 +1090,7 @@ function applyContext(){
 function render(){
  if(catalogOpen){$("#app").innerHTML=renderCatalogue();return;}
  const body=[renderTopics,renderConstructs,renderSchemes,renderRules,renderScoring,renderOutput][state.step-1]();
- $('#app').innerHTML=sidebar()+`<main class="content" id="content" tabindex="-1">${body}</main>`;
+ $('#app').innerHTML=sidebar(!!$('.project-summary')?.open)+`<main class="content" id="content" tabindex="-1">${body}</main>`;
 }
 function allowedNext(){
  if(state.step===1)return !!topic();

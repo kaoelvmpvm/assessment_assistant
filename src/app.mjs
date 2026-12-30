@@ -4,7 +4,6 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const E=esc;
 const stages=['選擇健康主題','選擇情意向度','選擇評量工具','編輯評量規準','編輯計分與判等','生成評量學習單'];
-const subtitles=['從課綱對應的十個主題開始，確定這次評量想探討的健康議題。','依選定主題選擇要了解的學生情意表現，可複選。','查詢既有工具與情意向度的適配關係，選擇可用的方案。','確認實際情境、學習單區塊及各等級質性表現。','檢視每一分的取得條件、計分公式與 A–E 的實際門檻。','預覽學生卷與教師評分指引，確認內容後列印或匯出設計。'];
 const initial=()=>({step:1,furthest:1,topicId:null,constructIds:[],schemeId:null,scenarios:{},outputTab:'student',confirmed:false,all:false,expanded:false,sim:{},edits:{},editError:''});
 let state=initial(),kb,baseKB,catalogOpen=false,catalogTab="topics",catalogRecord=null,catalogNotice="";
 const action=(label,name,value='',style='')=>`<button type="button" class="btn ${style}" data-action="${E(name)}" data-value="${E(value)}">${E(label)}</button>`;
@@ -17,7 +16,7 @@ const currentScheme=()=>schemes().find(x=>x.id===state.schemeId);
 const design=()=>buildDesign(kb,state);
 const selectedLabels=()=>state.constructIds.map(c=>kb.construct[c].name_zh).join('、');
 function go(step){
- state.step=step;state.furthest=Math.max(state.furthest,step);render();window.scrollTo({top:0,behavior:'instant'});$('#content')?.focus?.();
+ state.step=step;state.furthest=Math.max(state.furthest,step);render();$('#content')?.focus?.({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});
 }
 function clearAfter(step){
  state.furthest=Math.min(state.furthest,step);
@@ -26,51 +25,50 @@ function clearAfter(step){
  if(step<=3){state.scenarios={};state.edits={};}
  state.sim={};state.confirmed=false;state.editError='';
 }
-function sidebar(){
- return `<aside class="sidebar" aria-label="設計進度"><div class="side-section">
- <div class="side-heading">評量設計進度 <span class="section-caption" style="float:right">${state.step} / 6</span></div>
- <div class="progress"><div style="width:${state.step/6*100}%"></div></div><nav class="step-list" aria-label="六關操作">
- ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num">${i+1<state.furthest&&state.step!==i+1?'✓':String(i+1).padStart(2,'0')}</span><span class="step-name">${s}</span></button>`).join('')}
- </nav></div><div class="side-section project"><h3 class="side-heading">本次設計</h3><dl><div><dt>健康主題</dt><dd>${E(topic()?.name||'尚未選擇')}</dd></div><div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></div>
+function sidebar(summaryOpen=false){
+ return `<aside class="sidebar" aria-label="評量設計導覽"><div class="side-section">
+ <div class="side-heading">設計步驟 <span class="section-caption">${state.step} / 6</span></div>
+ <nav class="step-list" aria-label="設計步驟">
+ ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num">${i+1<state.furthest&&state.step!==i+1?'✓':i+1}</span><span class="step-name">${s}</span></button>`).join('')}
+ </nav></div><details class="project-summary" ${summaryOpen?'open':''}><summary>本次設計${topic()?'<span class="summary-topic">'+E(topic().name)+'</span>':''}</summary><dl>${topic()?'':'<div><dt>健康主題</dt><dd>尚未選擇</dd></div>'}<div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></details>
 </aside>`;
 }
-function head(extra=''){return `<div class="page-head"><div><p class="kicker">第 ${String(state.step).padStart(2,'0')} 關</p><h1>${stages[state.step-1]}</h1><p class="subtitle">${subtitles[state.step-1]}</p></div>${extra?'<span class="count-tag">'+E(extra)+'</span>':''}</div>`;}
+function head(){return `<div class="page-head"><div><h1>${stages[state.step-1]}</h1>${state.step===2?'<p class="subtitle">可複選想了解的學生情意表現。</p>':''}</div></div>`;}
 function footer(valid,detail,label='確認，下一步'){
  return `<div class="footer-actions"><span class="footer-detail">${E(detail)}</span><div class="buttons">${state.step>1?action('← 上一步','prev'):''}<button type="button" class="btn primary" data-action="next" ${valid?'':'disabled'}>${E(label)} →</button></div></div>`;
 }
 function renderTopics(){
- return head('10 個主題')+
- `<div class="topic-grid">${kb.topics.map(t=>`<button type="button" data-action="topic" data-value="${E(t.id)}" aria-pressed="${state.topicId===t.id}" class="topic-card ${state.topicId===t.id?'selected':''}"><span class="topic-code">${E(t.id)}</span><span class="topic-text"><strong>${E(t.name)}</strong><small>${E(t.curriculum)}</small>${pilotConstructs(kb,t.id).length?tag('可完整體驗','good'):tag('可探索媒合')}</span><span class="choice-mark"></span></button>`).join('')}</div>`+footer(!!state.topicId,state.topicId?'已選定：'+topic().name:'請選擇一個健康主題');
+ return head()+
+ `<div class="topic-grid">${kb.topics.map(t=>`<button type="button" data-action="topic" data-value="${E(t.id)}" aria-pressed="${state.topicId===t.id}" class="topic-card ${state.topicId===t.id?'selected':''}"><span class="topic-code">${E(t.id)}</span><span class="topic-text"><strong>${E(t.name)}</strong><small>${E(t.curriculum)}</small>${pilotConstructs(kb,t.id).length?'':tag('可探索媒合','warn')}</span><span class="choice-mark"></span></button>`).join('')}</div>`+footer(!!state.topicId,state.topicId?'':'請選擇一個健康主題');
 }
 function constructCard(id,desc,priority){
  const c=kb.construct[id],is=state.constructIds.includes(id),ready=availableModules(kb,state.topicId,id).length>0,blocked=DEFERRED.has(id);
- return `<button type="button" class="construct-card ${is?'selected':''}" data-action="construct" data-value="${E(id)}" aria-pressed="${is}" ${blocked?'disabled':''}><span class="top"><span class="checkbox"></span><b>${E(c.name_zh)}</b><span class="code">${id}</span></span><p>${E(desc||c.purpose)}</p><span class="construct-tags">${priority?tag('優先推薦','neutral'):id==='C18'?tag('新增延伸候選','warn'):id==='C02'?tag('參與意願候選','warn'):topic().extended.includes(id)?tag('延伸選擇','neutral'):tag('非本主題推薦','warn')}${blocked?tag('暫緩開發','warn'):ready?tag('可完整生成','good'):tag('可探索媒合')}</span></button>`;
+ return `<button type="button" class="construct-card ${is?'selected':''}" data-action="construct" data-value="${E(id)}" aria-pressed="${is}" ${blocked?'disabled':''}><span class="top"><span class="checkbox"></span><b>${E(c.name_zh)}</b><span class="code">${id}</span></span><p>${E(desc||c.purpose)}</p><span class="construct-tags">${priority?tag('優先推薦','priority'):topic().extended.includes(id)?tag('延伸選擇','neutral'):tag('其他向度','neutral')}${blocked?tag('暫緩開發','warn'):ready?'':tag('尚無完整模組','warn')}</span></button>`;
 }
 function renderConstructs(){
  const t=topic(),priority=new Set(t.recommended.map(x=>x.id)),ext=new Set(t.extended);
  const all=state.all?kb.constructs.map(c=>c.id):[...new Set([...priority,...ext,...state.constructIds])];
  const group=domain=>all.filter(id=>kb.construct[id].domain===domain).map(id=>constructCard(id,t.recommended.find(x=>x.id===id)?.description,priority.has(id))).join('');
- return head(t.name)+
- `<div class="section-header"><h2>選擇評量向度</h2><span class="section-caption">已選 ${state.constructIds.length} 項</span></div>`+
- ['健康覺察','健康正向態度'].map(d=>group(d)?`<div class="section-header"><h3>${d}</h3></div><div class="construct-grid">${group(d)}</div>`:'').join('')+
+ return head()+
+ ['健康覺察','健康正向態度'].map(d=>group(d)?`<div class="section-header domain-heading"><h2>${d}</h2></div><div class="construct-grid">${group(d)}</div>`:'').join('')+
  `<div class="section-header">${action(state.all?'收合完整構念':'展開所有 18 項構念','all','','small')}</div>`+
  `<details><summary>本主題的使用注意事項</summary><p class="section-caption">${E(t.reminder)}</p></details>`+
- footer(!!state.constructIds.length,state.constructIds.length?'已選定：'+selectedLabels():'請選擇至少一個情意向度');
+ footer(!!state.constructIds.length,state.constructIds.length?'已選 '+state.constructIds.length+' 項':'請至少選擇一項');
 }
 function schemeCard(s){
  const selected=state.schemeId===s.id;
- return `<article class="scheme-card ${s.ready?'ready':''} ${selected?'selected':''}"><div class="scheme-top"><div><p class="scheme-tools">${s.tools.join(' ＋ ')}</p><h3>${s.tools.map(t=>E(kb.tool[t].name)).join(' ＋ ')}</h3></div><div>${s.ready?tag('可生成草案','good'):tag('模板待建置')}${s.dominated?' '+tag('情境性替代','warn'):''}</div></div>
+ return `<article class="scheme-card ${s.ready?'ready':''} ${selected?'selected':''}"><div class="scheme-top"><div><p class="scheme-tools">${s.tools.join(' ＋ ')}</p><h3>${s.tools.map(t=>E(kb.tool[t].name)).join(' ＋ ')}</h3></div><div>${s.ready?'':tag('模板待建置','warn')}${s.dominated?' '+tag('情境性替代','warn'):''}</div></div>
  ${s.vector.map(v=>`<div class="scheme-row"><span class="fit ${fitClass(v.fit)}">${E(v.fit)}</span><div><b>${E(kb.construct[v.constructId].name_zh)} · ${E(kb.tool[v.toolId].name)}</b><p>${E(v.reason)}</p>${v.fit==='○'?'<p>需另設補充提問或獨立證據。</p>':v.fit==='△'?'<p>需要實質轉化後方可使用。</p>':''}${v.reviewFlag?'<p class="review-flag">'+E(v.reviewFlag)+'</p>':''}</div></div>`).join('')}
- <div class="scheme-bottom"><small>${s.dominated?'原矩陣中有較優方案':'原矩陣非支配候選'} · ${s.tools.length} 種工具</small>${s.ready?action(selected?'已選定 ✓':'選擇此方案','scheme',s.id,selected?'primary small':'small'):'<span class="tag">此組合僅供查表</span>'}</div></article>`;
+ <div class="scheme-bottom"><small>${s.dominated?'原矩陣中有較優方案 · ':''}${s.tools.length} 種工具</small>${s.ready?action(selected?'已選定 ✓':'選擇此方案','scheme',s.id,selected?'primary small':'small'):'<span class="tag">此組合僅供查表</span>'}</div></article>`;
 }
 function renderSchemes(){
  const list=schemes(),ready=list.filter(x=>x.ready),top=list.filter(x=>!x.dominated).slice(0,3).filter(x=>!x.ready),more=list.filter(x=>!ready.includes(x)&&!top.includes(x));
- return head(topic().name)+
+ return head()+
  (ready.length?`<div class="section-header"><h2>可完成評量設計的方案</h2><span class="section-caption">${ready.length} 個</span></div>${ready.map(schemeCard).join('')}`:note('尚無完整評量模組','目前的選擇仍可查看研究適配候選；請返回情意向度，選擇具有 Beta 模組的構念，以體驗後續評量設計。','warn'))+
  (top.length?`<div class="section-header"><h2>其他矩陣優先候選</h2></div>${top.map(schemeCard).join('')}`:'')+
  (more.length?`<details><summary>查看其他 ${more.length} 個可媒合方案（含情境性替代）</summary>${more.map(schemeCard).join('')}</details>`:'')+
  (!list.length?note('沒有可涵蓋全部構念的單一或雙工具方案','此組合暫緩，請返回調整構念。','warn'):'')+
- footer(!!currentScheme()?.ready,state.schemeId?'已選定工具方案':'須選擇具有完整模組的方案');
+ footer(!!currentScheme()?.ready,state.schemeId?'':'請選擇具有完整模組的方案');
 }
 function rubricTable(p,full){
  return `<div class="table-wrap"><table class="rubric-table"><thead><tr><th>評分指引</th>${p.levels.map(l=>`<th>${l.grade}</th>`).join('')}</tr></thead><tbody><tr><th>質性表現描述</th>${p.levels.map(l=>`<td>${E(l.description)}</td>`).join('')}</tr>${full?`<tr class="score-row"><th>量化判等門檻</th>${p.levels.map(l=>`<td>${E(gradeThreshold(p,l))}${quantitativeDetail(p,l)?'<small class="quant-detail">'+E(quantitativeDetail(p,l))+'</small>':''}</td>`).join('')}</tr>`:''}</tbody></table></div>`;
@@ -126,7 +124,7 @@ function quantitativeEditors(m){
 }
 function renderRules(){
  const d=design();
- return head('可編輯的候選內容')+editNotice()+moduleJump(d)+
+ return head()+editNotice()+moduleJump(d)+
  d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+'</p></div>'+tag(m.mode,'good')+'</div>'+
  '<div class="module-meta">'+tag(m.toolName)+tag(m.edited?'本次已編修':'主題化候選',m.edited?'good':'warn')+'</div>'+
  '<div class="form-field"><label for="scenario-'+m.id+'">選擇情境版本</label><select id="scenario-'+m.id+'" data-scenario="'+m.id+'">'+m.scenarios.map(x=>'<option value="'+E(x.id)+'" '+(x.id===m.scenarioId?'selected':'')+'>'+E(x.label)+'</option>').join('')+'</select></div>'+
@@ -154,7 +152,7 @@ function evidenceEditors(m){
 }
 function renderScoring(){
  const d=design();
- return head('A–E 雙層指引')+editNotice()+moduleJump(d)+d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+' · 第 '+m.scoreNumbers.join('、')+' 題</p></div>'+tag(m.profile.mechanismLabel,'good')+'</div>'+
+ return head()+editNotice()+moduleJump(d)+d.modules.map(m=>'<section class="panel" id="module-'+E(m.id)+'"><div class="module-title"><div><h2>'+E(m.constructName)+'</h2><p>'+E(m.profile.contextTarget||m.objective)+' · 第 '+m.scoreNumbers.join('、')+' 題</p></div>'+tag(m.profile.mechanismLabel,'good')+'</div>'+
  evidenceEditors(m)+'<h3>量化條件編修</h3>'+quantitativeEditors(m)+
  '<div class="buttons">'+action('套用文字與更新預覽','preview-edit',m.id,'primary small')+action('還原此情境預設','edit-reset',m.id,'small')+'</div>'+
  '<h3>雙層評分表預覽</h3>'+rubricTable(m.profile,true)+'<h3>分項給分標準</h3>'+renderCriteria(m.profile,m.scoreNumbers)+simulator(m)+
@@ -180,10 +178,10 @@ function teacherPaper(d){
 }
 function renderOutput(){
  const d=design(),tab=state.outputTab==='teacher'?'teacher':'student';
- return head('評量成品預覽')+note(state.confirmed?'教師已確認本次設計內容':'待教師確認成品',state.confirmed?'可列印或匯出設計紀錄。':'請檢閱題目與評分標準，再確認本次內容。',state.confirmed?'':'warn')+
+ return head()+note(state.confirmed?'教師已確認本次設計內容':'待教師確認成品',state.confirmed?'可列印或匯出設計紀錄。':'請檢閱題目與評分標準，再確認本次內容。',state.confirmed?'':'warn')+
  `<div class="output-toolbar"><div class="segmented" role="group" aria-label="切換文件">${[['student','學生學習單'],['teacher','教師評分指引']].map(([id,label])=>`<button type="button" class="${id===tab?'active':''}" data-action="tab" data-value="${id}" aria-pressed="${id===tab}">${label}</button>`).join('')}</div><div class="buttons">${action('匯出設計 JSON','export','','small')+action('返回編修','go','4','small')}${action('列印／另存 PDF','print','','small')}</div></div>
  <div id="paper-preview">${tab==='teacher'?teacherPaper(d):studentPaper(d)}</div>
- <div class="footer-actions"><span class="footer-detail">${state.confirmed?'教師已確認內容。':d.questionCount+' 題 · '+d.scoredCount+' 題提供評分證據'}</span><div class="buttons">${action('← 上一步','prev')}${state.confirmed?action('重新設計','reset','','primary'):action('確認成品內容','confirm','','primary')}</div></div>`;
+ <div class="footer-actions"><span class="footer-detail">${state.confirmed?'教師已確認內容。':d.questionCount+' 題 · '+d.scoredCount+' 題提供評分證據'}</span><div class="buttons">${action('← 上一步','prev')}${state.confirmed?action('重新設計','reset'):action('確認成品內容','confirm','','primary')}</div></div>`;
 }
 const catalogueInfo={
  topics:['01 健康主題','topics',()=>kb.topics.map(t=>({...t,context:kb.contexts.find(c=>c.id===t.id),generated:pilotConstructs(kb,t.id).length})),r=>r.name+' · '+r.curriculum],
@@ -226,7 +224,7 @@ function applyContext(){
 function render(){
  if(catalogOpen){$("#app").innerHTML=renderCatalogue();return;}
  const body=[renderTopics,renderConstructs,renderSchemes,renderRules,renderScoring,renderOutput][state.step-1]();
- $('#app').innerHTML=sidebar()+`<main class="content" id="content" tabindex="-1">${body}</main>`;
+ $('#app').innerHTML=sidebar(!!$('.project-summary')?.open)+`<main class="content" id="content" tabindex="-1">${body}</main>`;
 }
 function allowedNext(){
  if(state.step===1)return !!topic();
