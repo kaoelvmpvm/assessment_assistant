@@ -88,14 +88,18 @@ function clearAfter(step){
 function disclosure(key,title,body,defaultOpen=false,cls=''){
  return `<details class="${E(cls)}" data-ui-section="${E(key)}" ${(disclosureState.get(key)??defaultOpen)?'open':''}><summary>${E(title)}</summary><div class="disclosure-body">${body}</div></details>`;
 }
-function navigation(summaryOpen=false){
+function navigation(){
  return `<div class="workflow-nav" aria-label="評量設計導覽">
  <nav class="step-list" aria-label="設計步驟">
  ${stages.map((s,i)=>`<button type="button" class="step ${state.step===i+1?'active':i+1<state.furthest?'done':''}" ${i+1>state.furthest?'disabled':''} data-action="go" data-value="${i+1}" ${state.step===i+1?'aria-current="step"':''}><span class="num" aria-hidden="true">${i+1<state.furthest&&state.step!==i+1?'✓':i+1}</span><span class="step-name">${s}</span></button>`).join('')}
  </nav>
- </div><div class="design-context" ${state.step===1?'hidden':''}><details class="project-summary" ${summaryOpen?'open':''}><summary>本次設計${topic()?'<span class="summary-topic">'+E(topic().name)+'</span>':''}</summary><dl>${topic()?'':'<div><dt>健康主題</dt><dd>尚未選擇</dd></div>'}<div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></details></div>`;
+ </div>`;
 }
-function head(){return `<div class="page-head"><div><h1>${stages[state.step-1]}</h1>${state.step===2?'<p class="subtitle">可複選想了解的學生情意表現。</p>':''}</div></div>`;}
+function designContext(){
+ const summaryOpen=!!$('.project-summary')?.open;
+ return `<div class="design-context" ${state.step===1?'hidden':''}><details class="project-summary" ${summaryOpen?'open':''}><summary>本次設計${topic()?'<span class="summary-topic">'+E(topic().name)+'</span>':''}</summary><dl>${topic()?'':'<div><dt>健康主題</dt><dd>尚未選擇</dd></div>'}<div><dt>情意向度</dt><dd>${E(selectedLabels()||'尚未選擇')}</dd></div><div><dt>評量工具</dt><dd>${E(currentScheme()?.tools.map(t=>kb.tool[t].name).join(' ＋ ')||'尚未選擇')}</dd></div></dl></details></div>`;
+}
+function head(){return `<div class="page-head"><div><h1>${stages[state.step-1]}</h1>${state.step===2?'<p class="subtitle">可複選想了解的學生情意表現。</p>':''}</div>${designContext()}</div>`;}
 function footer(valid,detail,label='確認，下一步'){
  return `<div class="footer-actions"><span class="footer-detail">${E(detail)}</span><div class="buttons">${state.step>1?action('← 上一步','prev'):''}<button type="button" class="btn primary" data-action="next" ${valid?'':'disabled'}>${E(label)} →</button></div></div>`;
 }
@@ -292,7 +296,7 @@ function render(){
  for(const section of document.querySelectorAll?.('[data-ui-section]')||[])disclosureState.set(section.dataset.uiSection,section.open);
  if(catalogOpen){$("#app").innerHTML=renderCatalogue();return;}
  const body=[renderTopics,renderConstructs,renderSchemes,renderRules,renderScoring,renderOutput][state.step-1]();
- $('#app').innerHTML=navigation(!!$('.project-summary')?.open)+`<main class="content stage-${state.step}" id="content" tabindex="-1">${body}</main>`;
+ $('#app').innerHTML=navigation()+`<main class="content stage-${state.step}" id="content" tabindex="-1">${body}</main>`;
 }
 function allowedNext(){
  if(state.step===1)return !!topic();
