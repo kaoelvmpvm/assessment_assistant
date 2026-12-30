@@ -14,8 +14,8 @@ const script=read('src/rubrics.mjs').replace(/^export /gm,'')+'\n'+read('src/eng
  '\nconst bundledData = '+JSON.stringify(data).replaceAll('<','\\u003c')+';\n'+
  'async function loadData(){const kb=indexData(bundledData);const errors=validateData(kb);if(errors.length)throw new Error(errors.join("、"));return kb;}\n'+
  read('src/app.mjs').replace(/^import .*;\s*$/gm,'');
-const html=read('index.html').replace('<link rel="stylesheet" href="src/style.css">','<style>\n'+read('src/style.css')+'\n</style>')
+const html=read('index.html').replace(/<link rel="stylesheet" href="src\/style\.css(?:\?[^" ]*)?">/,'<style>\n'+read('src/style.css')+'\n</style>')
  .replace('<a href="./" class="brand"','<a href="" class="brand"')
- .replace('<script type="module" src="src/app.mjs"></script>',()=>'<script type="module">\n'+script.replaceAll('</script','<\\/script')+'\n</script>');
+ .replace(/<script type="module" src="src\/app\.mjs(?:\?[^" ]*)?"><\/script>/,()=>'<script type="module">\n'+script.replaceAll('</script','<\\/script')+'\n</script>');
 writeFileSync(new URL('beta-preview.html',root),html);
 console.log('Built beta-preview.html: '+Buffer.byteLength(html)+' bytes');
