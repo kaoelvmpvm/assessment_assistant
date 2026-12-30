@@ -165,7 +165,7 @@ h3 { font-size: 17px; font-weight: 700; }
 .topic-card:hover { background: var(--surface-raised); }
 .topic-icon-wrap {
   height: 64px; width: 64px; border-radius: 19px; display: grid; place-items: center;
-  background: var(--surface-raised); color: var(--ink); transition: background .16s ease, color .16s ease;
+  background: var(--surface-raised); color: var(--accent-solid); transition: background .16s ease, color .16s ease;
 }
 .topic-icon { width: 36px; height: 36px; display: block; }
 .topic-card:hover .topic-icon-wrap { background: #eaeaeF; }
@@ -177,7 +177,7 @@ h3 { font-size: 17px; font-weight: 700; }
 .selected .choice-mark { display: grid; place-items: center; background: var(--accent-solid); }
 .selected .choice-mark::after { content: '✓'; font-size: 12px; font-weight: 750; }
 .topic-card.selected, .construct-card.selected, .scheme-card.selected { background: var(--accent-soft); border-color: var(--accent-border); box-shadow: inset 0 0 0 1px var(--accent-border); }
-.topic-card.selected .topic-icon-wrap { background: #fff; color: var(--accent); }
+.topic-card.selected .topic-icon-wrap { background: #fff; color: var(--accent-solid); }
 .construct-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
 .construct-card:hover:not(:disabled), .scheme-card.ready:hover { background: var(--surface-hover); }
 .construct-disclosure { display:flex; justify-content: center; margin: 24px 0 14px; }
